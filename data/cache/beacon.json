@@ -201,7 +201,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/girl-with-hyacinths": {
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-29",
     "data": {
       "directors": [
         "Hasse Ekman"
@@ -211,7 +211,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/it-happened-one-night": {
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-29",
     "data": {
       "directors": [
         "Frank Capra"
@@ -283,7 +283,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/2046": {
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-29",
     "data": {
       "directors": [
         "Wong Kar-wai"
@@ -293,7 +293,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife": {
-    "fetched": "2026-11-22",
+    "fetched": "2026-11-29",
     "data": {
       "directors": [
         "Ernst Lubitsch"
@@ -370,6 +370,26 @@
       ],
       "year": 1989,
       "runtime_min": 89
+    }
+  },
+  "https://thebeacon.film/calendar/movie/midnight": {
+    "fetched": "2026-11-29",
+    "data": {
+      "directors": [
+        "Mitchell Leisen"
+      ],
+      "year": 1939,
+      "runtime_min": 94
+    }
+  },
+  "https://thebeacon.film/calendar/movie/tv-party-the-box-of-delights": {
+    "fetched": "2026-11-29",
+    "data": {
+      "directors": [
+        "Renny Rye"
+      ],
+      "year": 1984,
+      "runtime_min": 180
     }
   }
 }

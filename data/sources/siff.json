@@ -1,193 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-11-28T18:20:16-08:00",
+  "scraped_at": "2026-11-29T00:22:03-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-11-21|godzilla-minus-zero",
-      "venue_id": "siff-downtown",
-      "date": "2026-11-21",
-      "title": "Godzilla Minus Zero",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Takashi Yamazaki"
-      ],
-      "year": 2026,
-      "runtime_min": 135,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/godzilla-minus-zero"
-    },
-    {
-      "id": "siff-film-center|2026-11-21|disorder-现实是过去的未来",
-      "venue_id": "siff-film-center",
-      "date": "2026-11-21",
-      "title": "Disorder (现实是过去的未来)",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Huang Weikai"
-      ],
-      "year": 2009,
-      "runtime_min": 58,
-      "format": null,
-      "notes": [
-        "SIFF year-round passes and vouchers are not valid for this screening."
-      ],
-      "url": "https://www.siff.net/cinema/in-theaters/disorder-(现实是过去的未来)"
-    },
-    {
-      "id": "siff-uptown|2026-11-21|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-21",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-11-21|raise-the-red-lantern",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-21",
-      "title": "Raise the Red Lantern",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Zhang Yimou"
-      ],
-      "year": 1991,
-      "runtime_min": 125,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/raise-the-red-lantern"
-    },
-    {
-      "id": "siff-uptown|2026-11-21|the-kidnapping-of-arabella",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-21",
-      "title": "The Kidnapping of Arabella",
-      "showtimes": [
-        {
-          "time": "17:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Cinema Italian Style 2026",
-      "directors": [
-        "Carolina Cavalli"
-      ],
-      "year": 2025,
-      "runtime_min": 107,
-      "format": null,
-      "notes": [
-        "SIFF year-round passes and vouchers are not valid for this screening."
-      ],
-      "url": "https://www.siff.net/programs-and-events/cinema-italian-style-2026/the-kidnapping-of-arabella"
-    },
-    {
-      "id": "siff-uptown|2026-11-21|wild-horse-nine",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-21",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 118,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
-    },
-    {
-      "id": "siff-uptown|2026-11-21|love-fits-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-21",
-      "title": "Love Fits Everything",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Cinema Italian Style 2026",
-      "directors": [
-        "Giampaolo Morelli"
-      ],
-      "year": 2026,
-      "runtime_min": 96,
-      "format": null,
-      "notes": [
-        "SIFF year-round passes and vouchers are not valid for this screening."
-      ],
-      "url": "https://www.siff.net/programs-and-events/cinema-italian-style-2026/love-fits-everything"
-    },
     {
       "id": "siff-downtown|2026-11-22|godzilla-minus-zero",
       "venue_id": "siff-downtown",
@@ -3127,6 +2941,78 @@
         "SIFF year-round passes and vouchers are not valid for this screening."
       ],
       "url": "https://www.siff.net/cinema/in-theaters/christmas-pop-up"
+    },
+    {
+      "id": "siff-downtown|2026-12-20|dune-part-three",
+      "venue_id": "siff-downtown",
+      "date": "2026-12-20",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2026-12-20|all-of-a-sudden",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-20",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "11:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 196,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
     }
   ]
 }
