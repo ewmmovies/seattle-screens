@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-11-28T12:01:49-08:00",
+  "scraped_at": "2026-11-28T18:20:12-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-11-21|the-hunger-games-sunrise-on-the-reaping",
@@ -97,12 +97,6 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "showtimes": [
         {
-          "time": "15:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-saturday-nov-28th-7pm",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:00",
           "ticket_url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-saturday-nov-28th-7pm46",
           "note": null,
@@ -116,7 +110,7 @@
       "runtime_min": 159,
       "format": null,
       "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-saturday-nov-28th-7pm"
+      "url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-saturday-nov-28th-7pm46"
     },
     {
       "id": "north-bend|2026-11-29|the-way-out-matchstick-productions",
