@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-11-29T12:03:55-08:00",
+  "scraped_at": "2026-11-29T18:28:46-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-11-22|godzilla-minus-zero",
@@ -1070,18 +1070,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "12:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "18:00",
           "ticket_url": null,
           "note": null,
@@ -1106,18 +1094,6 @@
       "title": "Hen",
       "showtimes": [
         {
-          "time": "12:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "18:00",
           "ticket_url": null,
           "note": null,
@@ -1136,48 +1112,11 @@
       "url": "https://www.siff.net/cinema/in-theaters/hen"
     },
     {
-      "id": "siff-uptown|2026-11-29|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-29",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "12:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
       "id": "siff-uptown|2026-11-29|paper-tiger",
       "venue_id": "siff-uptown",
       "date": "2026-11-29",
       "title": "Paper Tiger",
       "showtimes": [
-        {
-          "time": "13:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:00",
           "ticket_url": null,
@@ -1203,36 +1142,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
-      "id": "siff-uptown|2026-11-29|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-29",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "15:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
       "id": "siff-uptown|2026-11-29|wild-horse-nine",
       "venue_id": "siff-uptown",
       "date": "2026-11-29",
@@ -1255,6 +1164,55 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-11-29|you-can-see-everything",
+      "venue_id": "siff-uptown",
+      "date": "2026-11-29",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 175,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
+    },
+    {
+      "id": "siff-uptown|2026-11-29|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-11-29",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
     },
     {
       "id": "siff-downtown|2026-11-30|elsinore",

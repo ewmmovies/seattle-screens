@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-11-29T12:03:49-08:00",
+  "scraped_at": "2026-11-29T18:28:40-08:00",
   "screenings": [
     {
       "id": "beacon|2026-11-24|buffalo-66",
@@ -122,54 +122,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/perdita-durango"
-    },
-    {
-      "id": "beacon|2026-11-29|all-i-desire",
-      "venue_id": "beacon",
-      "date": "2026-11-29",
-      "title": "All I Desire",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/all-i-desire?showtime=VY76PAJXUVVZ6DEA3JMEZSB2",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Douglas Sirk"
-      ],
-      "year": 1953,
-      "runtime_min": 80,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/all-i-desire"
-    },
-    {
-      "id": "beacon|2026-11-29|baxter-vera-baxter",
-      "venue_id": "beacon",
-      "date": "2026-11-29",
-      "title": "Baxter. Vera Baxter",
-      "showtimes": [
-        {
-          "time": "17:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/baxter-vera-baxter?showtime=XBWFV4WQHLNJVAHVATLTXKS2",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Marguerite Duras"
-      ],
-      "year": 1977,
-      "runtime_min": 95,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/baxter-vera-baxter"
     },
     {
       "id": "beacon|2026-11-30|all-i-desire",

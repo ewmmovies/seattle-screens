@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-11-29T12:03:51-08:00",
+  "scraped_at": "2026-11-29T18:28:42-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-11-22|the-hunger-games-sunrise-on-the-reaping",
@@ -89,28 +89,6 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-saturday-nov-28th-7pm46"
-    },
-    {
-      "id": "north-bend|2026-11-29|the-way-out-matchstick-productions",
-      "venue_id": "north-bend",
-      "date": "2026-11-29",
-      "title": "The Way Out- Matchstick Productions",
-      "showtimes": [
-        {
-          "time": "15:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-way-out--matchstick-productions-sunday-november-29th-3pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Mountain Film Festival",
-      "directors": [],
-      "year": null,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-way-out--matchstick-productions-sunday-november-29th-3pm"
     },
     {
       "id": "north-bend|2026-11-29|the-hunger-games-sunrise-on-the-reaping",
