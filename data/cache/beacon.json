@@ -221,7 +221,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/blindfold": {
-    "fetched": "2026-11-23",
+    "fetched": "2026-11-30",
     "data": {
       "directors": [
         "????"
@@ -303,7 +303,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/hardware": {
-    "fetched": "2026-11-23",
+    "fetched": "2026-11-30",
     "data": {
       "directors": [
         "Richard Stanley"
@@ -390,6 +390,16 @@
       ],
       "year": 1984,
       "runtime_min": 180
+    }
+  },
+  "https://thebeacon.film/calendar/movie/the-day-of-the-beast": {
+    "fetched": "2026-11-30",
+    "data": {
+      "directors": [
+        "Álex de la Iglesia"
+      ],
+      "year": 1995,
+      "runtime_min": 103
     }
   }
 }

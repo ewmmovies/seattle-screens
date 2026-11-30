@@ -1,418 +1,10 @@
 {
-  "generated_at": "2026-11-29T18:29:25-08:00",
+  "generated_at": "2026-11-30T00:56:18-08:00",
   "range": {
-    "start": "2026-11-22",
-    "end": "2026-12-20"
+    "start": "2026-11-23",
+    "end": "2026-12-21"
   },
   "screenings": [
-    {
-      "id": "majestic-bay|2026-11-22|you-can-see-everything",
-      "venue_id": "majestic-bay",
-      "date": "2026-11-22",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "11:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36767?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36770?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36773?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-11-22|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "majestic-bay",
-      "date": "2026-11-22",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "12:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36769?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36771?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36774?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Lawrence"
-      ],
-      "year": 2026,
-      "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-11-22|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-11-22",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36772?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36775?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 131,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "north-bend|2026-11-22|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "north-bend",
-      "date": "2026-11-22",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-sunday-nov-22nd-7pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [],
-      "year": 2026,
-      "runtime_min": 159,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-sunday-nov-22nd-7pm"
-    },
-    {
-      "id": "nwff|2026-11-22|love-streams",
-      "venue_id": "nwff",
-      "date": "2026-11-22",
-      "title": "Love Streams",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6a206600823a0bf897418220",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6a206600823a0bf897418220",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Unstreamable",
-      "directors": [
-        "John Cassavetes"
-      ],
-      "year": 1984,
-      "runtime_min": 140,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/unstreamable-love-streams/"
-    },
-    {
-      "id": "nwff|2026-11-22|my-brothers-wedding",
-      "venue_id": "nwff",
-      "date": "2026-11-22",
-      "title": "My Brother's Wedding",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6ac59417a8f4c4355ebf3d0c",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6ac59417a8f4c4355ebf3d0c",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Charles Burnett"
-      ],
-      "year": 1983,
-      "runtime_min": 81,
-      "format": null,
-      "notes": [
-        "4K restoration"
-      ],
-      "url": "https://nwfilmforum.org/films/my-brothers-wedding-4k-restoration/"
-    },
-    {
-      "id": "siff-downtown|2026-11-22|godzilla-minus-zero",
-      "venue_id": "siff-downtown",
-      "date": "2026-11-22",
-      "title": "Godzilla Minus Zero",
-      "showtimes": [
-        {
-          "time": "18:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Takashi Yamazaki"
-      ],
-      "year": 2026,
-      "runtime_min": 135,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/godzilla-minus-zero"
-    },
-    {
-      "id": "siff-uptown|2026-11-22|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-22",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
-      "id": "siff-uptown|2026-11-22|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-22",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-11-22|god-forgives-everyone",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-22",
-      "title": "God Forgives Everyone",
-      "showtimes": [
-        {
-          "time": "17:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Cinema Italian Style 2026",
-      "directors": [
-        "Pif"
-      ],
-      "year": 2026,
-      "runtime_min": 113,
-      "format": null,
-      "notes": [
-        "SIFF year-round passes and vouchers are not valid for this screening."
-      ],
-      "url": "https://www.siff.net/programs-and-events/cinema-italian-style-2026/god-forgives-everyone"
-    },
-    {
-      "id": "tasveer|2026-11-22|i-play-rocky",
-      "venue_id": "tasveer",
-      "date": "2026-11-22",
-      "title": "I Play Rocky",
-      "showtimes": [
-        {
-          "time": "13:10",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        },
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Peter Farrelly"
-      ],
-      "year": 2026,
-      "runtime_min": 128,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/i-play-rocky-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-11-22|wild-horse-nine",
-      "venue_id": "tasveer",
-      "date": "2026-11-22",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "13:20",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        },
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 117,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
-    },
-    {
-      "id": "tasveer|2026-11-22|naza",
-      "venue_id": "tasveer",
-      "date": "2026-11-22",
-      "title": "Naza",
-      "showtimes": [
-        {
-          "time": "13:30",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Rachel Szor",
-        "Yuval Abraham"
-      ],
-      "year": 2026,
-      "runtime_min": 80,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/naza-2026-hebrewenglish-subtitled-in-english/"
-    },
-    {
-      "id": "tasveer|2026-11-22|you-can-see-everything",
-      "venue_id": "tasveer",
-      "date": "2026-11-22",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/you-can-see-everything-2026-usa/"
-    },
     {
       "id": "majestic-bay|2026-11-23|you-can-see-everything",
       "venue_id": "majestic-bay",
@@ -8106,6 +7698,199 @@
         },
         {
           "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 196,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
+    },
+    {
+      "id": "beacon|2026-12-21|midnight",
+      "venue_id": "beacon",
+      "date": "2026-12-21",
+      "title": "Midnight",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/midnight?showtime=5PSMFNYCKVGIDK5W3GIRONQS",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mitchell Leisen"
+      ],
+      "year": 1939,
+      "runtime_min": 94,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/midnight"
+    },
+    {
+      "id": "beacon|2026-12-21|the-day-of-the-beast",
+      "venue_id": "beacon",
+      "date": "2026-12-21",
+      "title": "The Day of the Beast",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast?showtime=57FJPIB7T7LV5AODIEIKPEP4",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Álex de la Iglesia"
+      ],
+      "year": 1995,
+      "runtime_min": 103,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast"
+    },
+    {
+      "id": "majestic-bay|2026-12-21|avengers-doomsday",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-21",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "10:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36699?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "14:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36695?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36697?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "22:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36875?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-21|dune-part-three",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-21",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "10:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36700?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "14:35",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36696?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:35",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36698?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "22:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36876?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "siff-downtown|2026-12-21|dune-part-three",
+      "venue_id": "siff-downtown",
+      "date": "2026-12-21",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2026-12-21|all-of-a-sudden",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-21",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:45",
           "ticket_url": null,
           "note": null,
           "sold_out": false

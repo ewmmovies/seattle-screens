@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-11-29T18:28:40-08:00",
+  "scraped_at": "2026-11-30T00:55:26-08:00",
   "screenings": [
     {
       "id": "beacon|2026-11-24|buffalo-66",
@@ -1137,6 +1137,54 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/tv-party-the-box-of-delights"
+    },
+    {
+      "id": "beacon|2026-12-21|midnight",
+      "venue_id": "beacon",
+      "date": "2026-12-21",
+      "title": "Midnight",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/midnight?showtime=5PSMFNYCKVGIDK5W3GIRONQS",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mitchell Leisen"
+      ],
+      "year": 1939,
+      "runtime_min": 94,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/midnight"
+    },
+    {
+      "id": "beacon|2026-12-21|the-day-of-the-beast",
+      "venue_id": "beacon",
+      "date": "2026-12-21",
+      "title": "The Day of the Beast",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast?showtime=57FJPIB7T7LV5AODIEIKPEP4",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Álex de la Iglesia"
+      ],
+      "year": 1995,
+      "runtime_min": 103,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast"
     }
   ]
 }

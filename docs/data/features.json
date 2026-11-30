@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:29:25-08:00",
+  "generated_at": "2026-11-30T00:56:18-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -40,16 +40,16 @@
       "image_fallback": null
     },
     {
-      "title": "Waste Not Your Thoughts on Eternity: The Seasonal Films of Yasujirō Ozu",
-      "url": "https://nwfilmforum.org/series/waste-not-your-thoughts-on-eternity/",
+      "title": "Truth To Fiction",
+      "url": "https://nwfilmforum.org/series/truth-to-fiction/",
       "venue": "NWFF",
       "kind": "Series",
-      "when": "Next: Nov 29",
-      "byline": "Northwest Film Forum presents a year-long retrospective of Yasujiro Ozu's seasonally-titled films in their respective times of the year.",
+      "when": "Next: Dec 3",
+      "byline": "Northwest Film Forum, Seattle Film Society, and SeaDoc present a series of our favorite documentaries, from the local to the international",
       "description": "",
       "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/02/ozuseasons2720-2550x563.png",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/02/ozuseasons2720-900x199.png"
+      "image": "https://nwfilmforum.org/wp-content/uploads/2025/01/2720-Header-2550x563.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2025/01/2720-Header-900x199.png"
     },
     {
       "title": "Love Is a Country of Two and Trespassers Will Be Shot!",
@@ -76,30 +76,6 @@
       "image_fallback": null
     },
     {
-      "title": "Truth To Fiction",
-      "url": "https://nwfilmforum.org/series/truth-to-fiction/",
-      "venue": "NWFF",
-      "kind": "Series",
-      "when": "Next: Dec 3",
-      "byline": "Northwest Film Forum, Seattle Film Society, and SeaDoc present a series of our favorite documentaries, from the local to the international",
-      "description": "",
-      "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2025/01/2720-Header-2550x563.png",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2025/01/2720-Header-900x199.png"
-    },
-    {
-      "title": "Movie Club",
-      "url": "https://www.siff.net/programs-and-events/siff-movie-club",
-      "venue": "SIFF",
-      "kind": "Program",
-      "when": "Next: Dec 7",
-      "byline": "A monthly meet-up with fellow movie-lovers for classic flicks followed by lively discussion.",
-      "description": "",
-      "months": "",
-      "image": "https://www.siff.net/images/Generic_Images/CIN_MovieClubGen_960x520.jpg",
-      "image_fallback": null
-    },
-    {
       "title": "The Disabled List",
       "url": "https://nwfilmforum.org/series/the-disabled-list/",
       "venue": "NWFF",
@@ -112,15 +88,15 @@
       "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2022/02/events_the-disabled-list-2720x600px_melanie-paul-900x199.jpg"
     },
     {
-      "title": "Holiday Favorites",
-      "url": "https://www.siff.net/programs-and-events/holiday-favorites",
+      "title": "Movie Club",
+      "url": "https://www.siff.net/programs-and-events/siff-movie-club",
       "venue": "SIFF",
-      "kind": "Series",
-      "when": "Next: Dec 12",
-      "byline": "Annual selection of holiday movies including sing-along screenings and more.",
+      "kind": "Program",
+      "when": "Next: Dec 7",
+      "byline": "A monthly meet-up with fellow movie-lovers for classic flicks followed by lively discussion.",
       "description": "",
       "months": "",
-      "image": "https://www.siff.net/images/CINEMA/2025/Film%20Jun-Dec/CIN_HolidayFavorites25_960x520.jpg",
+      "image": "https://www.siff.net/images/Generic_Images/CIN_MovieClubGen_960x520.jpg",
       "image_fallback": null
     },
     {
@@ -136,15 +112,15 @@
       "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-900x298.png"
     },
     {
-      "title": "Community Screenings",
-      "url": "https://www.siff.net/programs-and-events/community-screenings",
+      "title": "Holiday Favorites",
+      "url": "https://www.siff.net/programs-and-events/holiday-favorites",
       "venue": "SIFF",
-      "kind": "Program",
-      "when": "Next: Dec 13",
-      "byline": "Tickets to this series are available $7 for adults and $5 for children!",
+      "kind": "Series",
+      "when": "Next: Dec 12",
+      "byline": "Annual selection of holiday movies including sing-along screenings and more.",
       "description": "",
       "months": "",
-      "image": "https://www.siff.net/images/CINEMA/2026/CIN_CommunityScreenings26_1600x900.png",
+      "image": "https://www.siff.net/images/CINEMA/2025/Film%20Jun-Dec/CIN_HolidayFavorites25_960x520.jpg",
       "image_fallback": null
     },
     {
@@ -158,6 +134,18 @@
       "months": "",
       "image": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-2550x844.jpg",
       "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-900x298.jpg"
+    },
+    {
+      "title": "Community Screenings",
+      "url": "https://www.siff.net/programs-and-events/community-screenings",
+      "venue": "SIFF",
+      "kind": "Program",
+      "when": "Next: Dec 13",
+      "byline": "Tickets to this series are available $7 for adults and $5 for children!",
+      "description": "",
+      "months": "",
+      "image": "https://www.siff.net/images/CINEMA/2026/CIN_CommunityScreenings26_1600x900.png",
+      "image_fallback": null
     },
     {
       "title": "Open Arthouse",
