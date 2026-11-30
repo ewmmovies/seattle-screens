@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-11-30T06:36:37-08:00",
+  "generated_at": "2026-11-30T12:12:24-08:00",
   "posts": [
+    {
+      "id": "siff|/media/blog/december-2026-at-siff-cinemas",
+      "source": "siff",
+      "source_name": "SIFF",
+      "title": "December 2026 at SIFF Cinemas",
+      "url": "https://www.siff.net/media/blog/december-2026-at-siff-cinemas",
+      "published": "2026-11-30",
+      "category": "Cinema",
+      "summary": "With the new month we welcome a new lineup of films, events, and more. See what's happening this December at SIFF Cinemas.",
+      "first_seen": "2026-11-30T12:12:22-08:00",
+      "date_label": null,
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": null,
+      "image_fallback": null,
+      "byline": null,
+      "description": null,
+      "months": null,
+      "happening": false,
+      "venue_label": null,
+      "next_date": null,
+      "listed": true
+    },
     {
       "id": "siff|/media/blog/siff-holiday-gift-guide",
       "source": "siff",
@@ -335,7 +359,7 @@
       "happening": false,
       "venue_label": null,
       "next_date": null,
-      "listed": true
+      "listed": false
     },
     {
       "id": "siff|/media/blog/film-notes-jules-and-jim-(1961)",

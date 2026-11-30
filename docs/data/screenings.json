@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:36:37-08:00",
+  "generated_at": "2026-11-30T12:12:24-08:00",
   "range": {
     "start": "2026-11-23",
     "end": "2026-12-21"
@@ -6987,6 +6987,36 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2026-12-17|cameron-winter-at-carnegie-hall",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-17",
+      "title": "Cameron Winter at Carnegie Hall",
+      "showtimes": [
+        {
+          "time": "18:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "20:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "year": 2026,
+      "runtime_min": 72,
+      "format": "35mm",
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall"
     },
     {
       "id": "siff-uptown|2026-12-17|all-of-a-sudden",
