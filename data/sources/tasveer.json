@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-01T01:54:44-08:00",
+  "scraped_at": "2026-12-01T07:26:41-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-11-24|wild-horse-nine",
@@ -1718,8 +1718,8 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "Swapnesh Dubey",
-        "Lakhinandan Boruah"
+        "Lakhinandan Boruah",
+        "Swapnesh Dubey"
       ],
       "year": 2026,
       "runtime_min": 63,
