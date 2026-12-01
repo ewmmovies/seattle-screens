@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-11-30T12:11:47-08:00",
+  "scraped_at": "2026-11-30T19:19:44-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-11-23|godzilla-minus-zero",
@@ -1110,12 +1110,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:00",
           "ticket_url": null,
           "note": null,
@@ -1189,36 +1183,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
     },
     {
-      "id": "siff-uptown|2026-11-30|paper-tiger",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-30",
-      "title": "Paper Tiger",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "James Gray"
-      ],
-      "year": 2026,
-      "runtime_min": 114,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
-    },
-    {
       "id": "siff-uptown|2026-11-30|club-kid",
       "venue_id": "siff-uptown",
       "date": "2026-11-30",
@@ -1271,6 +1235,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-11-30|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-11-30",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
       "id": "siff-downtown|2026-12-01|elsinore",
@@ -1888,6 +1876,133 @@
       "url": "https://www.siff.net/cinema/in-theaters/on-the-road"
     },
     {
+      "id": "siff-uptown|2026-12-04|you-can-see-everything",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-04",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 175,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
+    },
+    {
+      "id": "siff-uptown|2026-12-04|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-04",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "15:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-04|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-04",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-12-04|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-04",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "siff-uptown|2026-12-04|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-04",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+    },
+    {
       "id": "siff-downtown|2026-12-05|elsinore",
       "venue_id": "siff-downtown",
       "date": "2026-12-05",
@@ -1958,6 +2073,145 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/on-the-road"
+    },
+    {
+      "id": "siff-uptown|2026-12-05|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-05",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "11:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-05|you-can-see-everything",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-05",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "12:10",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 175,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
+    },
+    {
+      "id": "siff-uptown|2026-12-05|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-05",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "12:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-12-05|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-05",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "siff-uptown|2026-12-05|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-05",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
     },
     {
       "id": "siff-downtown|2026-12-06|elsinore",
@@ -2032,6 +2286,121 @@
       "url": "https://www.siff.net/cinema/in-theaters/on-the-road"
     },
     {
+      "id": "siff-uptown|2026-12-06|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-06",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "11:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-06|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-06",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "12:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+    },
+    {
+      "id": "siff-uptown|2026-12-06|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-06",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "siff-uptown|2026-12-06|you-can-see-everything",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-06",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 175,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
+    },
+    {
       "id": "siff-uptown|2026-12-06|twilight",
       "venue_id": "siff-uptown",
       "date": "2026-12-06",
@@ -2054,6 +2423,30 @@
       "format": "35mm",
       "notes": [],
       "url": "https://www.siff.net/programs-and-events/siff-book-club/twilight"
+    },
+    {
+      "id": "siff-uptown|2026-12-06|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-06",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
     },
     {
       "id": "siff-downtown|2026-12-07|elsinore",
@@ -2086,6 +2479,84 @@
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
+      "id": "siff-uptown|2026-12-07|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-07",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "siff-uptown|2026-12-07|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-07",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-07|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-07",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+    },
+    {
       "id": "siff-uptown|2026-12-07|damnation",
       "venue_id": "siff-uptown",
       "date": "2026-12-07",
@@ -2108,6 +2579,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/programs-and-events/siff-movie-club/damnation"
+    },
+    {
+      "id": "siff-uptown|2026-12-07|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-07",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
     },
     {
       "id": "siff-downtown|2026-12-08|elsinore",
@@ -2140,6 +2635,133 @@
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
+      "id": "siff-uptown|2026-12-08|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-08",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-08|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-08",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-12-08|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-08",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "siff-uptown|2026-12-08|you-can-see-everything",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-08",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 175,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
+    },
+    {
+      "id": "siff-uptown|2026-12-08|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-08",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+    },
+    {
       "id": "siff-downtown|2026-12-09|elsinore",
       "venue_id": "siff-downtown",
       "date": "2026-12-09",
@@ -2170,6 +2792,84 @@
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
+      "id": "siff-uptown|2026-12-09|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-09",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "siff-uptown|2026-12-09|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-09",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-09|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-09",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
       "id": "siff-uptown|2026-12-09|mountains-on-stage-winter-edition-2026",
       "venue_id": "siff-uptown",
       "date": "2026-12-09",
@@ -2194,6 +2894,30 @@
         "SIFF year-round passes and vouchers are not valid for this screening."
       ],
       "url": "https://www.siff.net/cinema/in-theaters/mountains-on-stage-winter-edition-2026"
+    },
+    {
+      "id": "siff-uptown|2026-12-09|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-09",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
     },
     {
       "id": "siff-downtown|2026-12-10|elsinore",
@@ -2224,6 +2948,108 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
+    },
+    {
+      "id": "siff-uptown|2026-12-10|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-10",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-10|wild-horse-nine",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-10",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-12-10|club-kid",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-10",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+    },
+    {
+      "id": "siff-uptown|2026-12-10|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-10",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
       "id": "siff-downtown|2026-12-11|the-godfather",
@@ -2703,7 +3529,7 @@
           "sold_out": false
         },
         {
-          "time": "18:45",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -2934,7 +3760,7 @@
           "sold_out": false
         },
         {
-          "time": "18:45",
+          "time": "19:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
