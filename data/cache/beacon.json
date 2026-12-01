@@ -313,7 +313,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/morvern-callar": {
-    "fetched": "2026-11-24",
+    "fetched": "2026-12-01",
     "data": {
       "directors": [
         "Lynne Ramsay"
@@ -400,6 +400,16 @@
       ],
       "year": 1995,
       "runtime_min": 103
+    }
+  },
+  "https://thebeacon.film/calendar/movie/donovan-s-reef": {
+    "fetched": "2026-12-01",
+    "data": {
+      "directors": [
+        "John Ford"
+      ],
+      "year": 1963,
+      "runtime_min": 109
     }
   }
 }

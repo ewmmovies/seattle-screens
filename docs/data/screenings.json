@@ -1,407 +1,10 @@
 {
-  "generated_at": "2026-11-30T19:20:21-08:00",
+  "generated_at": "2026-12-01T01:55:06-08:00",
   "range": {
-    "start": "2026-11-23",
-    "end": "2026-12-21"
+    "start": "2026-11-24",
+    "end": "2026-12-22"
   },
   "screenings": [
-    {
-      "id": "majestic-bay|2026-11-23|you-can-see-everything",
-      "venue_id": "majestic-bay",
-      "date": "2026-11-23",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "18:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36779?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-11-23|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "majestic-bay",
-      "date": "2026-11-23",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36780?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Lawrence"
-      ],
-      "year": 2026,
-      "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-11-23|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-11-23",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "19:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36781?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 131,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "nwff|2026-11-23|la-bola-negra",
-      "venue_id": "nwff",
-      "date": "2026-11-23",
-      "title": "La Bola Negra",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6ae39ca6ab7e65b4368f7d98",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Javier Ambrossi",
-        "Javier Calvo"
-      ],
-      "year": 2026,
-      "runtime_min": 159,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/la-bola-negra/"
-    },
-    {
-      "id": "nwff|2026-11-23|my-brothers-wedding",
-      "venue_id": "nwff",
-      "date": "2026-11-23",
-      "title": "My Brother's Wedding",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6ac59417a8f4c4355ebf3d0c",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Charles Burnett"
-      ],
-      "year": 1983,
-      "runtime_min": 81,
-      "format": null,
-      "notes": [
-        "4K restoration"
-      ],
-      "url": "https://nwfilmforum.org/films/my-brothers-wedding-4k-restoration/"
-    },
-    {
-      "id": "siff-downtown|2026-11-23|godzilla-minus-zero",
-      "venue_id": "siff-downtown",
-      "date": "2026-11-23",
-      "title": "Godzilla Minus Zero",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Takashi Yamazaki"
-      ],
-      "year": 2026,
-      "runtime_min": 135,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/godzilla-minus-zero"
-    },
-    {
-      "id": "siff-film-center|2026-11-23|taste-of-cherry",
-      "venue_id": "siff-film-center",
-      "date": "2026-11-23",
-      "title": "Taste of Cherry",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "The Open Road",
-      "directors": [
-        "Abbas Kiarostami"
-      ],
-      "year": 1997,
-      "runtime_min": 99,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-open-road/taste-of-cherry"
-    },
-    {
-      "id": "siff-uptown|2026-11-23|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-23",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
-      "id": "siff-uptown|2026-11-23|wild-horse-nine",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-23",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 118,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
-    },
-    {
-      "id": "siff-uptown|2026-11-23|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-23",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-11-23|raise-the-red-lantern",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-23",
-      "title": "Raise the Red Lantern",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Zhang Yimou"
-      ],
-      "year": 1991,
-      "runtime_min": 125,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/raise-the-red-lantern"
-    },
-    {
-      "id": "tasveer|2026-11-23|wild-horse-nine",
-      "venue_id": "tasveer",
-      "date": "2026-11-23",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 117,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
-    },
-    {
-      "id": "tasveer|2026-11-23|you-can-see-everything",
-      "venue_id": "tasveer",
-      "date": "2026-11-23",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "16:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/you-can-see-everything-2026-usa/"
-    },
-    {
-      "id": "tasveer|2026-11-23|i-play-rocky",
-      "venue_id": "tasveer",
-      "date": "2026-11-23",
-      "title": "I Play Rocky",
-      "showtimes": [
-        {
-          "time": "16:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Peter Farrelly"
-      ],
-      "year": 2026,
-      "runtime_min": 128,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/i-play-rocky-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-11-23|naza",
-      "venue_id": "tasveer",
-      "date": "2026-11-23",
-      "title": "Naza",
-      "showtimes": [
-        {
-          "time": "20:15",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "year": 2026,
-      "runtime_min": 80,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/naza-2026-hebrewenglish-subtitled-in-english/"
-    },
     {
       "id": "beacon|2026-11-24|buffalo-66",
       "venue_id": "beacon",
@@ -5219,6 +4822,96 @@
       "url": "https://www.siff.net/cinema/in-theaters/club-kid"
     },
     {
+      "id": "tasveer|2026-12-04|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-04",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
+    },
+    {
+      "id": "tasveer|2026-12-04|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-04",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-04|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-04",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
       "id": "beacon|2026-12-05|raise-the-red-lantern",
       "venue_id": "beacon",
       "date": "2026-12-05",
@@ -5776,6 +5469,96 @@
       "url": "https://filmcenter.tasveer.org/movie/once-upon-a-time-in-harlem/"
     },
     {
+      "id": "tasveer|2026-12-05|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-05",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
+    },
+    {
+      "id": "tasveer|2026-12-05|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-05",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
+      "id": "tasveer|2026-12-05|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-05",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "17:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "beacon|2026-12-06|it-happened-one-night",
       "venue_id": "beacon",
       "date": "2026-12-06",
@@ -6247,6 +6030,96 @@
       "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
     },
     {
+      "id": "tasveer|2026-12-06|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-06",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "13:20",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-06|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-06",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:10",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
+    },
+    {
+      "id": "tasveer|2026-12-06|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-06",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "13:40",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
       "id": "beacon|2026-12-07|it-happened-one-night",
       "venue_id": "beacon",
       "date": "2026-12-07",
@@ -6611,6 +6484,96 @@
       "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
     },
     {
+      "id": "tasveer|2026-12-07|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-07",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
+    },
+    {
+      "id": "tasveer|2026-12-07|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-07",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-07|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-07",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
       "id": "beacon|2026-12-08|raise-the-red-lantern",
       "venue_id": "beacon",
       "date": "2026-12-08",
@@ -6972,6 +6935,115 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+    },
+    {
+      "id": "tasveer|2026-12-08|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-08",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
+    },
+    {
+      "id": "tasveer|2026-12-08|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-08",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
+      "id": "tasveer|2026-12-08|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-08",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-08|once-upon-a-time-in-harlem",
+      "venue_id": "tasveer",
+      "date": "2026-12-08",
+      "title": "Once Upon a Time in Harlem",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "William Greaves",
+        "David Greaves"
+      ],
+      "year": 2026,
+      "runtime_min": 100,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/once-upon-a-time-in-harlem/"
     },
     {
       "id": "beacon|2026-12-09|girl-with-hyacinths",
@@ -7356,6 +7428,96 @@
       "url": "https://www.siff.net/cinema/in-theaters/club-kid"
     },
     {
+      "id": "tasveer|2026-12-09|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-09",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
+    },
+    {
+      "id": "tasveer|2026-12-09|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-09",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-09|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-09",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
       "id": "beacon|2026-12-10|paris-pick-up",
       "venue_id": "beacon",
       "date": "2026-12-10",
@@ -7558,6 +7720,90 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
+    },
+    {
+      "id": "tasveer|2026-12-10|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-10",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-10|josephine",
+      "venue_id": "tasveer",
+      "date": "2026-12-10",
+      "title": "Josephine",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Beth de Araújo"
+      ],
+      "year": 2026,
+      "runtime_min": 119,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/josephine/"
+    },
+    {
+      "id": "tasveer|2026-12-10|wild-horse-nine",
+      "venue_id": "tasveer",
+      "date": "2026-12-10",
+      "title": "Wild Horse Nine",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Martin McDonagh"
+      ],
+      "year": 2026,
+      "runtime_min": 117,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
     },
     {
       "id": "tasveer|2026-12-10|queering-india",
@@ -9531,6 +9777,175 @@
       "id": "siff-uptown|2026-12-21|all-of-a-sudden",
       "venue_id": "siff-uptown",
       "date": "2026-12-21",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 196,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
+    },
+    {
+      "id": "beacon|2026-12-22|donovans-reef",
+      "venue_id": "beacon",
+      "date": "2026-12-22",
+      "title": "Donovan's Reef",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/donovan-s-reef?showtime=CPLZSHALGYE7U7ZWF4CYJLRI",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "John Ford"
+      ],
+      "year": 1963,
+      "runtime_min": 109,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/donovan-s-reef"
+    },
+    {
+      "id": "majestic-bay|2026-12-22|avengers-doomsday",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-22",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "10:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36704?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "14:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36705?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36706?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "22:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36879?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-22|dune-part-three",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-22",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "10:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36701?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "14:35",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36702?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:35",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36703?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "22:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36880?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "siff-downtown|2026-12-22|dune-part-three",
+      "venue_id": "siff-downtown",
+      "date": "2026-12-22",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2026-12-22|all-of-a-sudden",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-22",
       "title": "All of a Sudden",
       "showtimes": [
         {
