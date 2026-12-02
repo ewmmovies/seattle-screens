@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:09:16-08:00",
+  "generated_at": "2026-12-01T19:30:18-08:00",
   "range": {
     "start": "2026-11-24",
     "end": "2026-12-22"
@@ -2970,30 +2970,6 @@
       "url": "https://filmcenter.tasveer.org/movie/bitter-christmas-amarga-navidad-2026-spanish/"
     },
     {
-      "id": "beacon|2026-12-01|the-honeymoon-killers",
-      "venue_id": "beacon",
-      "date": "2026-12-01",
-      "title": "The Honeymoon Killers",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers?showtime=AYQWHXIHQ6UTUVDIITIFG565",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Leonard Kastle"
-      ],
-      "year": 1970,
-      "runtime_min": 108,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers"
-    },
-    {
       "id": "beacon|2026-12-01|sansho-the-bailiff",
       "venue_id": "beacon",
       "date": "2026-12-01",
@@ -3158,12 +3134,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:00",
           "ticket_url": null,
           "note": null,
@@ -3176,7 +3146,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -3212,61 +3182,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/hen"
     },
     {
-      "id": "siff-uptown|2026-12-01|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-01",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
-      "id": "siff-uptown|2026-12-01|paper-tiger",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-01",
-      "title": "Paper Tiger",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "James Gray"
-      ],
-      "year": 2026,
-      "runtime_min": 114,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
-    },
-    {
       "id": "siff-uptown|2026-12-01|wild-horse-nine",
       "venue_id": "siff-uptown",
       "date": "2026-12-01",
@@ -3289,6 +3204,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
+    },
+    {
+      "id": "siff-uptown|2026-12-01|paper-tiger",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-01",
+      "title": "Paper Tiger",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "James Gray"
+      ],
+      "year": 2026,
+      "runtime_min": 114,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
       "id": "siff-uptown|2026-12-01|the-oldest-person-in-the-world",
@@ -3605,6 +3544,30 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "north-bend|2026-12-02|the-bank-job-sponsored-by-jeff-warren-state-farm",
+      "venue_id": "north-bend",
+      "date": "2026-12-02",
+      "title": "The Bank Job Sponsored by Jeff Warren State Farm",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/the-bank-job-sponsored-by-jeff-warren-state-farm-wednesday-dec-2nd-7pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Jeff Warren Presents",
+      "directors": [],
+      "year": null,
+      "runtime_min": null,
+      "format": null,
+      "notes": [
+        "Free admission"
+      ],
+      "url": "https://tix.northbendtheatre.com/event/the-bank-job-sponsored-by-jeff-warren-state-farm-wednesday-dec-2nd-7pm"
+    },
+    {
       "id": "nwff|2026-12-02|seattle-lgbtq-center-presents-we-were-here",
       "venue_id": "nwff",
       "date": "2026-12-02",
@@ -3677,7 +3640,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -4154,7 +4117,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -4659,7 +4622,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -5214,7 +5177,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -5825,7 +5788,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -6352,7 +6315,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -6804,7 +6767,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -7294,7 +7257,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
@@ -7566,6 +7529,28 @@
       "url": "https://thebeacon.film/calendar/movie/perinbaba"
     },
     {
+      "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",
+      "venue_id": "north-bend",
+      "date": "2026-12-10",
+      "title": "Willy Wonka and the Chocolate Factory Sponsored by Noble Plumbing, Heating, & Cooling",
+      "showtimes": [
+        {
+          "time": "18:30",
+          "ticket_url": "https://tix.northbendtheatre.com/event/willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating--cooling",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Willy Wonka & the Chocolate Factory Sponsored by Noble Plumbing",
+      "directors": [],
+      "year": 1971,
+      "runtime_min": 100,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating--cooling"
+    },
+    {
       "id": "nwff|2026-12-10|cant-stop-the-music",
       "venue_id": "nwff",
       "date": "2026-12-10",
@@ -7614,7 +7599,7 @@
         "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": null,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"

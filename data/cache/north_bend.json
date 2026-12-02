@@ -376,5 +376,23 @@
       "year": 2026,
       "runtime_min": 150
     }
+  },
+  "https://tix.northbendtheatre.com/event/the-bank-job-sponsored-by-jeff-warren-state-farm-wednesday-dec-2nd-7pm": {
+    "fetched": "2026-12-01",
+    "data": {
+      "date": "2026-12-02",
+      "time": "19:00",
+      "year": null,
+      "runtime_min": null
+    }
+  },
+  "https://tix.northbendtheatre.com/event/willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating--cooling": {
+    "fetched": "2026-12-01",
+    "data": {
+      "date": "2026-12-10",
+      "time": "18:30",
+      "year": 1971,
+      "runtime_min": 100
+    }
   }
 }

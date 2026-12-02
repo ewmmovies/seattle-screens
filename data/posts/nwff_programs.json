@@ -1,6 +1,6 @@
 {
   "source": "nwff_programs",
-  "scraped_at": "2026-12-01T13:09:11-08:00",
+  "scraped_at": "2026-12-01T19:30:14-08:00",
   "posts": [
     {
       "id": "nwff_programs|/festivals/cadence-video-poetry-festival/",
@@ -130,7 +130,7 @@
       "url": "https://nwfilmforum.org/series/evergreens/",
       "published": null,
       "category": "Series",
-      "summary": "7 Films",
+      "summary": "8 Films",
       "first_seen": "2026-11-15T12:39:14-08:00",
       "date_label": null,
       "current": false,
@@ -298,7 +298,7 @@
       "url": "https://nwfilmforum.org/series/truth-to-fiction/",
       "published": null,
       "category": "Series",
-      "summary": "25 Films",
+      "summary": "26 Films",
       "first_seen": "2026-11-15T12:39:14-08:00",
       "date_label": null,
       "current": false,

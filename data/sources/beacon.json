@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-01T13:08:29-08:00",
+  "scraped_at": "2026-12-01T19:29:28-08:00",
   "screenings": [
     {
       "id": "beacon|2026-11-24|buffalo-66",
@@ -132,30 +132,6 @@
         {
           "time": "19:30",
           "ticket_url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers?showtime=YWCKAVRL5V5JD5SSMPRTI7AC",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Leonard Kastle"
-      ],
-      "year": 1970,
-      "runtime_min": 108,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers"
-    },
-    {
-      "id": "beacon|2026-12-01|the-honeymoon-killers",
-      "venue_id": "beacon",
-      "date": "2026-12-01",
-      "title": "The Honeymoon Killers",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers?showtime=AYQWHXIHQ6UTUVDIITIFG565",
           "note": null,
           "sold_out": false
         }
