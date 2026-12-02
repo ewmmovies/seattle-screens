@@ -231,7 +231,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/paris-pick-up": {
-    "fetched": "2026-11-25",
+    "fetched": "2026-12-02",
     "data": {
       "directors": [
         "Marcel Bluwal"
@@ -241,7 +241,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/under-an-olive-tree-the-resistance-of-beita": {
-    "fetched": "2026-11-25",
+    "fetched": "2026-12-02",
     "data": {
       "directors": [
         "Zumrut Sonmez",
@@ -410,6 +410,16 @@
       ],
       "year": 1963,
       "runtime_min": 109
+    }
+  },
+  "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas": {
+    "fetched": "2026-12-02",
+    "data": {
+      "directors": [
+        "Lawrence Gordon Clark"
+      ],
+      "year": 1972,
+      "runtime_min": 85
     }
   }
 }

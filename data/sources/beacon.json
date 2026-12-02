@@ -1,31 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-01T19:29:28-08:00",
+  "scraped_at": "2026-12-02T01:43:58-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-11-24|buffalo-66",
-      "venue_id": "beacon",
-      "date": "2026-11-24",
-      "title": "Buffalo '66",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/buffalo-66?showtime=6H2EQBEXZNS7XZLAF6G3E5NH",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Vincent Gallo"
-      ],
-      "year": 1998,
-      "runtime_min": 110,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/buffalo-66"
-    },
     {
       "id": "beacon|2026-11-25|blood-rage",
       "venue_id": "beacon",
@@ -1161,6 +1137,54 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/donovan-s-reef"
+    },
+    {
+      "id": "beacon|2026-12-23|meet-me-in-st-louis",
+      "venue_id": "beacon",
+      "date": "2026-12-23",
+      "title": "Meet Me in St. Louis",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis?showtime=FITXYDA3JYMD35ODLL6TKH67",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Vincente Minnelli"
+      ],
+      "year": 1944,
+      "runtime_min": 113,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis"
+    },
+    {
+      "id": "beacon|2026-12-23|ghost-stories-for-christmas",
+      "venue_id": "beacon",
+      "date": "2026-12-23",
+      "title": "Ghost Stories for Christmas",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas?showtime=YBQ4T6DDNLVWFDKYZGOLUOWE",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Lawrence Gordon Clark"
+      ],
+      "year": 1972,
+      "runtime_min": 85,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas"
     }
   ]
 }
