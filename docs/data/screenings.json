@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:25:35-08:00",
+  "generated_at": "2026-12-02T13:17:27-08:00",
   "range": {
     "start": "2026-11-25",
     "end": "2026-12-23"
@@ -8885,7 +8885,7 @@
           "time": "19:30",
           "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
