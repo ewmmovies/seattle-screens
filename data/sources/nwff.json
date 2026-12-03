@@ -1,32 +1,7 @@
 {
   "source": "nwff",
-  "scraped_at": "2026-12-02T19:46:34-08:00",
+  "scraped_at": "2026-12-03T01:55:13-08:00",
   "screenings": [
-    {
-      "id": "nwff|2026-11-25|la-bola-negra",
-      "venue_id": "nwff",
-      "date": "2026-11-25",
-      "title": "La Bola Negra",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6ae39ca6ab7e65b4368f7d98",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Javier Ambrossi",
-        "Javier Calvo"
-      ],
-      "year": 2026,
-      "runtime_min": 159,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/la-bola-negra/"
-    },
     {
       "id": "nwff|2026-11-28|tokyo-story",
       "venue_id": "nwff",

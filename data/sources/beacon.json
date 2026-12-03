@@ -1,31 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-02T19:46:32-08:00",
+  "scraped_at": "2026-12-03T01:55:07-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-11-25|blood-rage",
-      "venue_id": "beacon",
-      "date": "2026-11-25",
-      "title": "Blood Rage",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/blood-rage?showtime=T3FSJOVXESFKLUDCIC3ZCXTX",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "John Grissmer"
-      ],
-      "year": 1987,
-      "runtime_min": 82,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/blood-rage"
-    },
     {
       "id": "beacon|2026-11-27|five-minutes-to-live",
       "venue_id": "beacon",
@@ -230,9 +206,9 @@
       "showtimes": [
         {
           "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/raise-the-red-lantern?showtime=HQN6SY5K6O6Q3ICFQMUNULGC",
+          "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
@@ -1137,6 +1113,54 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas"
+    },
+    {
+      "id": "beacon|2026-12-24|the-day-of-the-beast",
+      "venue_id": "beacon",
+      "date": "2026-12-24",
+      "title": "The Day of the Beast",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast?showtime=6AMSEHJWCXOSOOVBJMXA5625",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Álex de la Iglesia"
+      ],
+      "year": 1995,
+      "runtime_min": 103,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast"
+    },
+    {
+      "id": "beacon|2026-12-24|the-black-tavern",
+      "venue_id": "beacon",
+      "date": "2026-12-24",
+      "title": "The Black Tavern",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/the-black-tavern?showtime=VFYCNHVNTUQZ3ZEEDGMV324S",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Teddy Yip"
+      ],
+      "year": 1972,
+      "runtime_min": 83,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/the-black-tavern"
     }
   ]
 }

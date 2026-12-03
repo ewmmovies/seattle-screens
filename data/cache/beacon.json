@@ -252,7 +252,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/perinbaba": {
-    "fetched": "2026-11-26",
+    "fetched": "2026-12-03",
     "data": {
       "directors": [
         "Juraj Jakubisko"
@@ -323,7 +323,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/peregrine-falcon": {
-    "fetched": "2026-11-26",
+    "fetched": "2026-12-03",
     "data": {
       "directors": [
         "Alsea Diana"
@@ -420,6 +420,16 @@
       ],
       "year": 1972,
       "runtime_min": 85
+    }
+  },
+  "https://thebeacon.film/calendar/movie/the-black-tavern": {
+    "fetched": "2026-12-03",
+    "data": {
+      "directors": [
+        "Teddy Yip"
+      ],
+      "year": 1972,
+      "runtime_min": 83
     }
   }
 }

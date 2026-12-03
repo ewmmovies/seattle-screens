@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-02T19:46:33-08:00",
+  "scraped_at": "2026-12-03T01:55:12-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-11-26|the-hunger-games-sunrise-on-the-reaping",
@@ -317,6 +317,28 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-wednesday-dec-23rd-3pm"
+    },
+    {
+      "id": "north-bend|2026-12-24|avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2026-12-24",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-24th-3pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-24th-3pm"
     }
   ]
 }

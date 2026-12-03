@@ -1,141 +1,7 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-02T19:46:58-08:00",
+  "scraped_at": "2026-12-03T01:55:37-08:00",
   "screenings": [
-    {
-      "id": "tasveer|2026-11-25|wild-horse-nine",
-      "venue_id": "tasveer",
-      "date": "2026-11-25",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "14:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 117,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
-    },
-    {
-      "id": "tasveer|2026-11-25|bitter-christmas",
-      "venue_id": "tasveer",
-      "date": "2026-11-25",
-      "title": "Bitter Christmas",
-      "showtimes": [
-        {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        },
-        {
-          "time": "19:50",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Pedro Almodóvar"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/bitter-christmas-amarga-navidad-2026-spanish/"
-    },
-    {
-      "id": "tasveer|2026-11-25|you-can-see-everything",
-      "venue_id": "tasveer",
-      "date": "2026-11-25",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "16:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/you-can-see-everything-2026-usa/"
-    },
-    {
-      "id": "tasveer|2026-11-25|i-play-rocky",
-      "venue_id": "tasveer",
-      "date": "2026-11-25",
-      "title": "I Play Rocky",
-      "showtimes": [
-        {
-          "time": "17:10",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Peter Farrelly"
-      ],
-      "year": 2026,
-      "runtime_min": 128,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/i-play-rocky-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-11-25|naza",
-      "venue_id": "tasveer",
-      "date": "2026-11-25",
-      "title": "Naza",
-      "showtimes": [
-        {
-          "time": "20:05",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "year": 2026,
-      "runtime_min": 80,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/naza-2026-hebrewenglish-subtitled-in-english/"
-    },
     {
       "id": "tasveer|2026-11-26|wild-horse-nine",
       "venue_id": "tasveer",
@@ -1618,6 +1484,30 @@
         "With Post-Film Q&A"
       ],
       "url": "https://filmcenter.tasveer.org/movie/queering-india-india-2026-with-post-film-qa/"
+    },
+    {
+      "id": "tasveer|2026-12-16|hundreds-of-beavers",
+      "venue_id": "tasveer",
+      "date": "2026-12-16",
+      "title": "Hundreds Of Beavers",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Cheslik"
+      ],
+      "year": 2024,
+      "runtime_min": 112,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/hundreds-of-beavers/"
     }
   ]
 }
