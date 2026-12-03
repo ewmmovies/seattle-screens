@@ -1,6 +1,6 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-02T13:16:42-08:00",
+  "scraped_at": "2026-12-02T19:46:32-08:00",
   "screenings": [
     {
       "id": "majestic-bay|2026-11-25|you-can-see-everything",
@@ -750,55 +750,6 @@
       ],
       "year": 2026,
       "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-02|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-02",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "15:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36871?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 131,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-02|disneys-hexed",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-02",
-      "title": "Disney's Hexed",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36870?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Fawn Veerasunthorn",
-        "Jason Hand"
-      ],
-      "year": 2026,
-      "runtime_min": 106,
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
