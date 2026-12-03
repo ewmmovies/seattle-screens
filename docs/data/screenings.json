@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:43:41-08:00",
+  "generated_at": "2026-12-03T13:13:42-08:00",
   "range": {
     "start": "2026-11-26",
     "end": "2026-12-24"
@@ -3344,9 +3344,9 @@
       "showtimes": [
         {
           "time": "19:00",
-          "ticket_url": null,
+          "ticket_url": "https://thebeacon.film/calendar/movie/raise-the-red-lantern?showtime=HQN6SY5K6O6Q3ICFQMUNULGC",
           "note": null,
-          "sold_out": true
+          "sold_out": false
         }
       ],
       "kind": "film",
