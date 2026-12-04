@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-03T13:12:55-08:00",
+  "scraped_at": "2026-12-03T19:06:29-08:00",
   "screenings": [
     {
       "id": "beacon|2026-11-27|five-minutes-to-live",
@@ -122,30 +122,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/sansho-the-bailiff"
-    },
-    {
-      "id": "beacon|2026-12-03|natural-born-killers",
-      "venue_id": "beacon",
-      "date": "2026-12-03",
-      "title": "Natural Born Killers",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/natural-born-killers?showtime=QTDB4B47C35LRLZOGYIN4QFZ",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Oliver Stone"
-      ],
-      "year": 1994,
-      "runtime_min": 119,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/natural-born-killers"
     },
     {
       "id": "beacon|2026-12-03|sansho-the-bailiff",
