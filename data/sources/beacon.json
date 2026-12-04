@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-03T19:06:29-08:00",
+  "scraped_at": "2026-12-04T00:38:58-08:00",
   "screenings": [
     {
       "id": "beacon|2026-11-27|five-minutes-to-live",
@@ -182,9 +182,9 @@
       "showtimes": [
         {
           "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/raise-the-red-lantern?showtime=HQN6SY5K6O6Q3ICFQMUNULGC",
+          "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",

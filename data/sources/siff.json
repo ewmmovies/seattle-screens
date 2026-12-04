@@ -1,128 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-03T19:06:35-08:00",
+  "scraped_at": "2026-12-04T00:39:27-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-11-26|elsinore",
-      "venue_id": "siff-downtown",
-      "date": "2026-11-26",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-11-26|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-26",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-11-26|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-26",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
-      "id": "siff-uptown|2026-11-26|paper-tiger",
-      "venue_id": "siff-uptown",
-      "date": "2026-11-26",
-      "title": "Paper Tiger",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "James Gray"
-      ],
-      "year": 2026,
-      "runtime_min": 114,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
-    },
     {
       "id": "siff-downtown|2026-11-27|elsinore",
       "venue_id": "siff-downtown",
@@ -3317,6 +3196,170 @@
         },
         {
           "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 196,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
+    },
+    {
+      "id": "siff-downtown|2026-12-25|dune-part-three",
+      "venue_id": "siff-downtown",
+      "date": "2026-12-25",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2026-12-25|fiddler-on-the-roof-sing-along",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-25",
+      "title": "Fiddler on the Roof Sing-along",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Favorites",
+      "directors": [
+        "Norman Jewison"
+      ],
+      "year": 1971,
+      "runtime_min": 191,
+      "format": null,
+      "notes": [
+        "SIFF year-round passes and vouchers are not valid for this screening."
+      ],
+      "url": "https://www.siff.net/programs-and-events/holiday-favorites/fiddler-on-the-roof"
+    },
+    {
+      "id": "siff-uptown|2026-12-25|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-25",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "12:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2026-12-25|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-25",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-uptown|2026-12-25|all-of-a-sudden",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-25",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:45",
           "ticket_url": null,
           "note": null,
           "sold_out": false
