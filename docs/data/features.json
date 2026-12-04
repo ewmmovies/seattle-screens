@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:30:22-08:00",
+  "generated_at": "2026-12-04T12:16:56-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -100,16 +100,16 @@
       "image_fallback": null
     },
     {
-      "title": "SFCS at 10: A Decade of Favorites",
-      "url": "https://nwfilmforum.org/series/sfcs-at-10/",
+      "title": "Snow Day, 1980",
+      "url": "https://nwfilmforum.org/series/snow-day-1980/",
       "venue": "NWFF",
       "kind": "Series",
-      "when": "Next: Dec 9",
-      "byline": "Seattle Film Critics Society and Northwest Film Forum present a monthly series dedicated to past winners of the SFCS Awards",
+      "when": "Next: Dec 7",
+      "byline": "Before the lack of Vitamin D gets to us all, perk yourself up with three of the most energetic musicals ever made, all from 1980!",
       "description": "",
       "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-2550x844.jpg",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-900x298.jpg"
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-2550x900.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-900x318.png"
     },
     {
       "title": "Community Screenings",
@@ -122,6 +122,18 @@
       "months": "",
       "image": "https://www.siff.net/images/CINEMA/2026/CIN_CommunityScreenings26_1600x900.png",
       "image_fallback": null
+    },
+    {
+      "title": "SFCS at 10: A Decade of Favorites",
+      "url": "https://nwfilmforum.org/series/sfcs-at-10/",
+      "venue": "NWFF",
+      "kind": "Series",
+      "when": "Next: Dec 9",
+      "byline": "Seattle Film Critics Society and Northwest Film Forum present a monthly series dedicated to past winners of the SFCS Awards",
+      "description": "",
+      "months": "",
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-2550x844.jpg",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-900x298.jpg"
     },
     {
       "title": "Open Arthouse",

@@ -1,7 +1,55 @@
 {
   "source": "nwff_programs",
-  "scraped_at": "2026-12-04T06:30:18-08:00",
+  "scraped_at": "2026-12-04T12:16:50-08:00",
   "posts": [
+    {
+      "id": "nwff_programs|/series/emerald-city-cinema/",
+      "source": "nwff_programs",
+      "source_name": "Northwest Film Forum",
+      "title": "Emerald City Cinema",
+      "url": "https://nwfilmforum.org/series/emerald-city-cinema/",
+      "published": null,
+      "category": "Series",
+      "summary": "5 Films",
+      "first_seen": "2026-12-04T12:16:50-08:00",
+      "date_label": null,
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/11/CC-Seattle-Skyline_2720x600-2550x563.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/CC-Seattle-Skyline_2720x600-900x199.png",
+      "byline": "Northwest Film Forum and City Cast Seattle present a monthly series highlighting some of the best films shot in the Emerald City!",
+      "description": null,
+      "months": null,
+      "happening": true,
+      "venue_label": "NWFF",
+      "next_date": null,
+      "listed": true
+    },
+    {
+      "id": "nwff_programs|/series/snow-day-1980/",
+      "source": "nwff_programs",
+      "source_name": "Northwest Film Forum",
+      "title": "Snow Day, 1980",
+      "url": "https://nwfilmforum.org/series/snow-day-1980/",
+      "published": null,
+      "category": "Series",
+      "summary": "3 Films",
+      "first_seen": "2026-12-04T12:16:50-08:00",
+      "date_label": null,
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-2550x900.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-900x318.png",
+      "byline": "Before the lack of Vitamin D gets to us all, perk yourself up with three of the most energetic musicals ever made, all from 1980!",
+      "description": null,
+      "months": null,
+      "happening": true,
+      "venue_label": "NWFF",
+      "next_date": null,
+      "listed": true
+    },
     {
       "id": "nwff_programs|/festivals/cadence-video-poetry-festival/",
       "source": "nwff_programs",
@@ -360,7 +408,7 @@
       "happening": true,
       "venue_label": "NWFF",
       "next_date": null,
-      "listed": true
+      "listed": false
     }
   ]
 }
