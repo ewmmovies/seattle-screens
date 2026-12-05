@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-04T12:16:10-08:00",
+  "scraped_at": "2026-12-04T18:35:10-08:00",
   "screenings": [
     {
       "id": "beacon|2026-11-27|five-minutes-to-live",
@@ -148,33 +148,6 @@
       "url": "https://thebeacon.film/calendar/movie/sansho-the-bailiff"
     },
     {
-      "id": "beacon|2026-12-04|under-an-olive-tree-the-resistance-of-beita",
-      "venue_id": "beacon",
-      "date": "2026-12-04",
-      "title": "Under an Olive Tree + The Resistance of Beita",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Zumrut Sonmez",
-        "Sakir Khader"
-      ],
-      "year": null,
-      "runtime_min": 120,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://thebeacon.film/calendar/movie/under-an-olive-tree-the-resistance-of-beita"
-    },
-    {
       "id": "beacon|2026-12-04|raise-the-red-lantern",
       "venue_id": "beacon",
       "date": "2026-12-04",
@@ -230,9 +203,9 @@
       "showtimes": [
         {
           "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/raise-the-red-lantern?showtime=BJENFKUF3LSKWWVMQ6VZPYJR",
+          "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
@@ -585,6 +558,30 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/goodbye-20th-century"
+    },
+    {
+      "id": "beacon|2026-12-12|secs-fest-presents-marquis",
+      "venue_id": "beacon",
+      "date": "2026-12-12",
+      "title": "Secs Fest Presents Marquis",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis?showtime=YI4WY65SMEK5ID7J7AAVEKRQ",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Henri Xhonneux"
+      ],
+      "year": 1989,
+      "runtime_min": 83,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis"
     },
     {
       "id": "beacon|2026-12-13|bluebeards-eighth-wife",

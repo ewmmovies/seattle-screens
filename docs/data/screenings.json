@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:16:56-08:00",
+  "generated_at": "2026-12-04T18:35:56-08:00",
   "range": {
     "start": "2026-11-27",
     "end": "2026-12-25"
@@ -2925,33 +2925,6 @@
       "url": "https://filmcenter.tasveer.org/movie/kikuyu-land-2026-kenya/"
     },
     {
-      "id": "beacon|2026-12-04|under-an-olive-tree-the-resistance-of-beita",
-      "venue_id": "beacon",
-      "date": "2026-12-04",
-      "title": "Under an Olive Tree + The Resistance of Beita",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Zumrut Sonmez",
-        "Sakir Khader"
-      ],
-      "year": null,
-      "runtime_min": 120,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://thebeacon.film/calendar/movie/under-an-olive-tree-the-resistance-of-beita"
-    },
-    {
       "id": "beacon|2026-12-04|raise-the-red-lantern",
       "venue_id": "beacon",
       "date": "2026-12-04",
@@ -3418,9 +3391,9 @@
       "showtimes": [
         {
           "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/raise-the-red-lantern?showtime=BJENFKUF3LSKWWVMQ6VZPYJR",
+          "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
@@ -4597,7 +4570,7 @@
         {
           "time": "13:40",
           "ticket_url": null,
-          "note": null,
+          "note": "Open captions",
           "sold_out": false
         },
         {
@@ -6474,6 +6447,30 @@
       "url": "https://thebeacon.film/calendar/movie/goodbye-20th-century"
     },
     {
+      "id": "beacon|2026-12-12|secs-fest-presents-marquis",
+      "venue_id": "beacon",
+      "date": "2026-12-12",
+      "title": "Secs Fest Presents Marquis",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis?showtime=YI4WY65SMEK5ID7J7AAVEKRQ",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Henri Xhonneux"
+      ],
+      "year": 1989,
+      "runtime_min": 83,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis"
+    },
+    {
       "id": "nwff|2026-12-12|xanadu",
       "venue_id": "nwff",
       "date": "2026-12-12",
@@ -6518,7 +6515,9 @@
       "year": 2026,
       "runtime_min": 360,
       "format": null,
-      "notes": [],
+      "notes": [
+        "Visiting artist"
+      ],
       "url": "https://nwfilmforum.org/films/castration-movie-year-of-the-hyaena/"
     },
     {

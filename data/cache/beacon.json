@@ -431,5 +431,15 @@
       "year": 1972,
       "runtime_min": 83
     }
+  },
+  "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis": {
+    "fetched": "2026-12-04",
+    "data": {
+      "directors": [
+        "Henri Xhonneux"
+      ],
+      "year": 1989,
+      "runtime_min": 83
+    }
   }
 }
