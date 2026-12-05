@@ -70,7 +70,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/five-minutes-to-live": {
-    "fetched": "2026-11-21",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "???"
@@ -130,7 +130,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/raise-the-red-lantern": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "Zhang Yimou"
@@ -171,7 +171,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/the-living-end": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "Gregg Araki"
@@ -353,7 +353,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/meet-me-in-st-louis": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "Vincente Minnelli"
@@ -363,7 +363,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/vhs-ber-alles-presents": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "???"
@@ -440,6 +440,16 @@
       ],
       "year": 1989,
       "runtime_min": 83
+    }
+  },
+  "https://thebeacon.film/calendar/movie/fanny-and-alexander": {
+    "fetched": "2026-12-05",
+    "data": {
+      "directors": [
+        "Ingmar Bergman"
+      ],
+      "year": 1983,
+      "runtime_min": 312
     }
   }
 }

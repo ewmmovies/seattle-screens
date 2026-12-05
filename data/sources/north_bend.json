@@ -1,29 +1,7 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-04T18:35:13-08:00",
+  "scraped_at": "2026-12-05T00:24:14-08:00",
   "screenings": [
-    {
-      "id": "north-bend|2026-11-27|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "north-bend",
-      "date": "2026-11-27",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-friday-nov-27th-7pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [],
-      "year": 2026,
-      "runtime_min": 159,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-hunger-games-sunrise-on-the-reaping-friday-nov-27th-7pm"
-    },
     {
       "id": "north-bend|2026-11-28|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "north-bend",
@@ -317,6 +295,34 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-24th-3pm"
+    },
+    {
+      "id": "north-bend|2026-12-26|avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2026-12-26",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-3pm",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-7pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-3pm"
     }
   ]
 }

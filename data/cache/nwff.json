@@ -196,7 +196,7 @@
     }
   },
   "https://nwfilmforum.org/films/zero-patience/": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "John Greyson"
@@ -300,13 +300,13 @@
     }
   },
   "https://nwfilmforum.org/films/castration-movie-year-of-the-hyaena/": {
-    "fetched": "2026-11-28",
+    "fetched": "2026-12-05",
     "data": {
       "directors": [
         "Louise Weard"
       ],
       "year": 2026,
-      "runtime_min": 360,
+      "runtime_min": 311,
       "series": null,
       "ticket_url": "https://nwfilmforum.eventive.org/films/6aee46dbcd402002ac9f99e6",
       "format": null

@@ -1,31 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-04T18:35:10-08:00",
+  "scraped_at": "2026-12-05T00:24:07-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-11-27|five-minutes-to-live",
-      "venue_id": "beacon",
-      "date": "2026-11-27",
-      "title": "Five Minutes to Live!",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": true
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "???"
-      ],
-      "year": null,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/five-minutes-to-live"
-    },
     {
       "id": "beacon|2026-11-28|the-burning-of-moses-seattle-unrecognized",
       "venue_id": "beacon",
@@ -1134,6 +1110,54 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-black-tavern"
+    },
+    {
+      "id": "beacon|2026-12-26|fanny-and-alexander",
+      "venue_id": "beacon",
+      "date": "2026-12-26",
+      "title": "Fanny and Alexander",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/fanny-and-alexander?showtime=HFH4V5VILKNSPTD4R3TARKEN",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ingmar Bergman"
+      ],
+      "year": 1983,
+      "runtime_min": 312,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/fanny-and-alexander"
+    },
+    {
+      "id": "beacon|2026-12-26|five-minutes-to-live",
+      "venue_id": "beacon",
+      "date": "2026-12-26",
+      "title": "Five Minutes to Live!",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/five-minutes-to-live?showtime=4INN7MPUCEUTCGTIFYS6AC54",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "???"
+      ],
+      "year": null,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/five-minutes-to-live"
     }
   ]
 }
