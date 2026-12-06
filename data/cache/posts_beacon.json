@@ -104,11 +104,10 @@
     }
   },
   "detail3:https://thebeacon.film/series/time-as-a-symptom": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "description": "What happens after all the time is spent?",
       "films": [
-        "https://thebeacon.film/calendar/movie/baxter-vera-baxter",
         "https://thebeacon.film/calendar/movie/11-x-14"
       ],
       "first": "What happens after all the time is spent?",
@@ -117,11 +116,10 @@
     }
   },
   "detail3:https://thebeacon.film/series/shadowland": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "description": "The emotional otherworlds of classic cinema. Unspooling the ribbon of dreams every Sunday afternoon.",
       "films": [
-        "https://thebeacon.film/calendar/movie/all-i-desire",
         "https://thebeacon.film/calendar/movie/it-happened-one-night",
         "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife",
         "https://thebeacon.film/calendar/movie/midnight",
@@ -162,7 +160,7 @@
     }
   },
   "detail3:https://thebeacon.film/programs/love-is-a-country-of-two-and-trespassers-will-be-shot": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "description": "Population: YOU AND ME, BABY . No laws, no extradition treaties, no age of consent for declaring war on the world.",
       "films": [

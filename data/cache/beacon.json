@@ -201,7 +201,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/girl-with-hyacinths": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "directors": [
         "Hasse Ekman"
@@ -211,7 +211,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/it-happened-one-night": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "directors": [
         "Frank Capra"
@@ -283,7 +283,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/2046": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "directors": [
         "Wong Kar-wai"
@@ -293,7 +293,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "directors": [
         "Ernst Lubitsch"
@@ -373,7 +373,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/midnight": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "directors": [
         "Mitchell Leisen"
@@ -383,7 +383,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/tv-party-the-box-of-delights": {
-    "fetched": "2026-11-29",
+    "fetched": "2026-12-06",
     "data": {
       "directors": [
         "Renny Rye"
@@ -450,6 +450,26 @@
       ],
       "year": 1983,
       "runtime_min": 312
+    }
+  },
+  "https://thebeacon.film/calendar/movie/11-x-14": {
+    "fetched": "2026-12-06",
+    "data": {
+      "directors": [
+        "James Benning"
+      ],
+      "year": 1977,
+      "runtime_min": 81
+    }
+  },
+  "https://thebeacon.film/calendar/movie/the-palm-beach-story": {
+    "fetched": "2026-12-06",
+    "data": {
+      "directors": [
+        "Preston Sturges"
+      ],
+      "year": 1942,
+      "runtime_min": 88
     }
   }
 }
