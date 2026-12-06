@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:05:09-08:00",
+  "generated_at": "2026-12-05T18:21:56-08:00",
   "range": {
     "start": "2026-11-28",
     "end": "2026-12-26"
@@ -3029,73 +3029,6 @@
       "url": "https://thebeacon.film/calendar/movie/the-living-end"
     },
     {
-      "id": "majestic-bay|2026-12-05|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-05",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "12:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36901?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36896?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 131,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-05|disneys-hexed",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-05",
-      "title": "Disney's Hexed",
-      "showtimes": [
-        {
-          "time": "12:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36900?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36898?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36899?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Fawn Veerasunthorn",
-        "Jason Hand"
-      ],
-      "year": 2026,
-      "runtime_min": 106,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
       "id": "majestic-bay|2026-12-05|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "majestic-bay",
       "date": "2026-12-05",
@@ -3126,6 +3059,61 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "majestic-bay|2026-12-05|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-05",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36896?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-05|disneys-hexed",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-05",
+      "title": "Disney's Hexed",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36898?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36899?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Fawn Veerasunthorn",
+        "Jason Hand"
+      ],
+      "year": 2026,
+      "runtime_min": 106,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "majestic-bay|2026-12-05|you-can-see-everything",
       "venue_id": "majestic-bay",
       "date": "2026-12-05",
@@ -3149,30 +3137,6 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "north-bend|2026-12-05|elf",
-      "venue_id": "north-bend",
-      "date": "2026-12-05",
-      "title": "Elf",
-      "showtimes": [
-        {
-          "time": "15:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/elf-saturday-dec-5th-3pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holly Days FREE Showing of ELF!",
-      "directors": [],
-      "year": 2003,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://tix.northbendtheatre.com/event/elf-saturday-dec-5th-3pm"
     },
     {
       "id": "nwff|2026-12-05|zero-patience",
@@ -3259,12 +3223,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "13:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "16:00",
           "ticket_url": null,
           "note": null,
@@ -3294,12 +3252,6 @@
       "date": "2026-12-05",
       "title": "On The Road",
       "showtimes": [
-        {
-          "time": "13:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:20",
           "ticket_url": null,
@@ -3331,12 +3283,6 @@
       "title": "Minotaur",
       "showtimes": [
         {
-          "time": "11:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:15",
           "ticket_url": null,
           "note": null,
@@ -3359,55 +3305,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-05|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-05",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "12:10",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
-      "id": "siff-uptown|2026-12-05|wild-horse-nine",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-05",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "12:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 118,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
     },
     {
       "id": "siff-uptown|2026-12-05|paper-tiger",

@@ -1,6 +1,6 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-05T12:04:27-08:00",
+  "scraped_at": "2026-12-05T18:21:14-08:00",
   "screenings": [
     {
       "id": "majestic-bay|2026-11-28|the-hunger-games-sunrise-on-the-reaping",
@@ -718,73 +718,6 @@
       "url": "https://www.majesticbay.com/"
     },
     {
-      "id": "majestic-bay|2026-12-05|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-05",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "12:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36901?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36896?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 131,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-05|disneys-hexed",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-05",
-      "title": "Disney's Hexed",
-      "showtimes": [
-        {
-          "time": "12:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36900?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36898?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36899?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Fawn Veerasunthorn",
-        "Jason Hand"
-      ],
-      "year": 2026,
-      "runtime_min": 106,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
       "id": "majestic-bay|2026-12-05|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "majestic-bay",
       "date": "2026-12-05",
@@ -810,6 +743,61 @@
       ],
       "year": 2026,
       "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-05|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-05",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36896?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-05|disneys-hexed",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-05",
+      "title": "Disney's Hexed",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36898?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36899?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Fawn Veerasunthorn",
+        "Jason Hand"
+      ],
+      "year": 2026,
+      "runtime_min": 106,
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"

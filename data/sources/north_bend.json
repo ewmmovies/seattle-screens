@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-05T12:04:28-08:00",
+  "scraped_at": "2026-12-05T18:21:15-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-11-28|the-hunger-games-sunrise-on-the-reaping",
@@ -69,30 +69,6 @@
         "Free admission"
       ],
       "url": "https://tix.northbendtheatre.com/event/the-bank-job-sponsored-by-jeff-warren-state-farm-wednesday-dec-2nd-7pm"
-    },
-    {
-      "id": "north-bend|2026-12-05|elf",
-      "venue_id": "north-bend",
-      "date": "2026-12-05",
-      "title": "Elf",
-      "showtimes": [
-        {
-          "time": "15:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/elf-saturday-dec-5th-3pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holly Days FREE Showing of ELF!",
-      "directors": [],
-      "year": 2003,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://tix.northbendtheatre.com/event/elf-saturday-dec-5th-3pm"
     },
     {
       "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",

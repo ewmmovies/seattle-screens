@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-05T12:04:32-08:00",
+  "scraped_at": "2026-12-05T18:21:19-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-11-28|elsinore",
@@ -1095,12 +1095,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "13:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "16:00",
           "ticket_url": null,
           "note": null,
@@ -1130,12 +1124,6 @@
       "date": "2026-12-05",
       "title": "On The Road",
       "showtimes": [
-        {
-          "time": "13:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:20",
           "ticket_url": null,
@@ -1167,12 +1155,6 @@
       "title": "Minotaur",
       "showtimes": [
         {
-          "time": "11:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:15",
           "ticket_url": null,
           "note": null,
@@ -1195,55 +1177,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-05|you-can-see-everything",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-05",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "12:10",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/you-can-see-everything"
-    },
-    {
-      "id": "siff-uptown|2026-12-05|wild-horse-nine",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-05",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "12:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 118,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
     },
     {
       "id": "siff-uptown|2026-12-05|paper-tiger",
