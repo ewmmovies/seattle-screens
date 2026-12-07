@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:04:53-08:00",
+  "generated_at": "2026-12-06T18:27:15-08:00",
   "items": [
     {
       "title": "The Very Living End: Frank Tashlin and the American Nervous Breakdown",
@@ -20,6 +20,16 @@
       "description": "",
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1792704250199-tb-greaves.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1792704250199-tb-greaves.png"
+    },
+    {
+      "title": "Love Is a Country of Two and Trespassers Will Be Shot!",
+      "url": "https://thebeacon.film/programs/love-is-a-country-of-two-and-trespassers-will-be-shot",
+      "venue": "The Beacon",
+      "kind": "Program",
+      "when": "November 2026",
+      "description": "Population: YOU AND ME, BABY .",
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1792950181821-zz.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1792950181821-zz.png"
     },
     {
       "title": "The Night They All Came Out of Their Coffins at Once: Monster Crossovers, Team-Ups & Pile-Ups",

@@ -1,6 +1,6 @@
 {
   "source": "beacon_past",
-  "scraped_at": "2026-12-06T12:04:44-08:00",
+  "scraped_at": "2026-12-06T18:27:07-08:00",
   "posts": [
     {
       "id": "beacon_past|/programs/the-very-living-end-frank-tashlin-and-the-american-nervous-breakdown",
@@ -44,6 +44,30 @@
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1792704250199-tb-greaves.png",
       "byline": null,
       "description": null,
+      "months": null,
+      "happening": true,
+      "venue_label": "The Beacon",
+      "next_date": null,
+      "listed": true
+    },
+    {
+      "id": "beacon_past|/programs/love-is-a-country-of-two-and-trespassers-will-be-shot",
+      "source": "beacon_past",
+      "source_name": "The Beacon",
+      "title": "Love Is a Country of Two and Trespassers Will Be Shot!",
+      "url": "https://thebeacon.film/programs/love-is-a-country-of-two-and-trespassers-will-be-shot",
+      "published": "2026-11-01",
+      "category": "Program",
+      "summary": "Population: YOU AND ME, BABY .",
+      "first_seen": "2026-12-06T18:27:07-08:00",
+      "date_label": "November 2026",
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1792950181821-zz.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1792950181821-zz.png",
+      "byline": null,
+      "description": "Population: YOU AND ME, BABY .",
       "months": null,
       "happening": true,
       "venue_label": "The Beacon",
