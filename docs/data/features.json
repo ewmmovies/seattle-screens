@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:27:15-08:00",
+  "generated_at": "2026-12-07T00:56:04-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -28,30 +28,6 @@
   ],
   "row": [
     {
-      "title": "Book Club",
-      "url": "https://www.siff.net/programs-and-events/siff-book-club",
-      "venue": "SIFF",
-      "kind": "Program",
-      "when": "Next: Dec 6",
-      "byline": "Welcome to SIFF Book Club, a bimonthly screening and meetup that combines bookworms and cinephiles.",
-      "description": "",
-      "months": "",
-      "image": "https://www.siff.net/images/CINEMA/2026/Films%20Jun-Dec/SIFF%20Book%20Club/SIFFBookClub2026_Digital_1600x900-General.png",
-      "image_fallback": null
-    },
-    {
-      "title": "Evergreens",
-      "url": "https://nwfilmforum.org/series/evergreens/",
-      "venue": "NWFF",
-      "kind": "Series",
-      "when": "Next: Dec 6",
-      "byline": "We know them, we love them, and they rarely go out of season!",
-      "description": "",
-      "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-2550x844.png",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-900x298.png"
-    },
-    {
       "title": "Movie Club",
       "url": "https://www.siff.net/programs-and-events/siff-movie-club",
       "venue": "SIFF",
@@ -61,6 +37,30 @@
       "description": "",
       "months": "",
       "image": "https://www.siff.net/images/Generic_Images/CIN_MovieClubGen_960x520.jpg",
+      "image_fallback": null
+    },
+    {
+      "title": "Evergreens",
+      "url": "https://nwfilmforum.org/series/evergreens/",
+      "venue": "NWFF",
+      "kind": "Series",
+      "when": "Next: Dec 7",
+      "byline": "We know them, we love them, and they rarely go out of season!",
+      "description": "",
+      "months": "",
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-2550x844.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-900x298.png"
+    },
+    {
+      "title": "Holiday Favorites",
+      "url": "https://www.siff.net/programs-and-events/holiday-favorites",
+      "venue": "SIFF",
+      "kind": "Series",
+      "when": "Next: Dec 12",
+      "byline": "Annual selection of holiday movies including sing-along screenings and more.",
+      "description": "",
+      "months": "",
+      "image": "https://www.siff.net/images/CINEMA/2025/Film%20Jun-Dec/CIN_HolidayFavorites25_960x520.jpg",
       "image_fallback": null
     },
     {
@@ -76,15 +76,15 @@
       "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-900x318.png"
     },
     {
-      "title": "Holiday Favorites",
-      "url": "https://www.siff.net/programs-and-events/holiday-favorites",
+      "title": "Community Screenings",
+      "url": "https://www.siff.net/programs-and-events/community-screenings",
       "venue": "SIFF",
-      "kind": "Series",
-      "when": "Next: Dec 12",
-      "byline": "Annual selection of holiday movies including sing-along screenings and more.",
+      "kind": "Program",
+      "when": "Next: Dec 13",
+      "byline": "Tickets to this series are available $7 for adults and $5 for children!",
       "description": "",
       "months": "",
-      "image": "https://www.siff.net/images/CINEMA/2025/Film%20Jun-Dec/CIN_HolidayFavorites25_960x520.jpg",
+      "image": "https://www.siff.net/images/CINEMA/2026/CIN_CommunityScreenings26_1600x900.png",
       "image_fallback": null
     },
     {
@@ -98,18 +98,6 @@
       "months": "",
       "image": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-2550x844.jpg",
       "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-900x298.jpg"
-    },
-    {
-      "title": "Community Screenings",
-      "url": "https://www.siff.net/programs-and-events/community-screenings",
-      "venue": "SIFF",
-      "kind": "Program",
-      "when": "Next: Dec 13",
-      "byline": "Tickets to this series are available $7 for adults and $5 for children!",
-      "description": "",
-      "months": "",
-      "image": "https://www.siff.net/images/CINEMA/2026/CIN_CommunityScreenings26_1600x900.png",
-      "image_fallback": null
     },
     {
       "title": "Open Arthouse",

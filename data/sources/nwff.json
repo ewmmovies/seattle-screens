@@ -1,67 +1,7 @@
 {
   "source": "nwff",
-  "scraped_at": "2026-12-06T18:26:27-08:00",
+  "scraped_at": "2026-12-07T00:55:17-08:00",
   "screenings": [
-    {
-      "id": "nwff|2026-11-29|tokyo-story",
-      "venue_id": "nwff",
-      "date": "2026-11-29",
-      "title": "Tokyo Story",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6acece8ee97f08ff0d753a54",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6acece8ee97f08ff0d753a54",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Yasujirō Ozu"
-      ],
-      "year": 1953,
-      "runtime_min": 137,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/tokyo-story/"
-    },
-    {
-      "id": "nwff|2026-11-29|late-autumn",
-      "venue_id": "nwff",
-      "date": "2026-11-29",
-      "title": "Late Autumn",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/69b0524bcfbf8f6f26533619",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/69b0524bcfbf8f6f26533619",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Waste Not Your Thoughts on Eternity: The Seasonal Films of Yasujirō Ozu",
-      "directors": [
-        "Yasujirō Ozu"
-      ],
-      "year": 1960,
-      "runtime_min": 128,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/late-autumn/"
-    },
     {
       "id": "nwff|2026-11-30|wto-99",
       "venue_id": "nwff",
