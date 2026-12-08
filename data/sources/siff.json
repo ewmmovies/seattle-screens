@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-08T06:28:58-08:00",
+  "scraped_at": "2026-12-08T12:17:32-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-01|elsinore",
@@ -4188,7 +4188,7 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "15:45",
+          "time": "15:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -4326,7 +4326,7 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "15:45",
+          "time": "15:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false

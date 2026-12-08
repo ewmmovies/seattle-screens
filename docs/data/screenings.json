@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:29:45-08:00",
+  "generated_at": "2026-12-08T12:18:19-08:00",
   "range": {
     "start": "2026-12-01",
     "end": "2026-12-29"
@@ -10646,7 +10646,7 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "15:45",
+          "time": "15:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -10832,7 +10832,7 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "15:45",
+          "time": "15:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
