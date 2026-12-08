@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-07T12:38:04-08:00",
+  "scraped_at": "2026-12-07T18:27:51-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-11-30|elsinore",
@@ -1128,30 +1128,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-07|paper-tiger",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-07",
-      "title": "Paper Tiger",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "James Gray"
-      ],
-      "year": 2026,
-      "runtime_min": 114,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
       "id": "siff-uptown|2026-12-07|minotaur",

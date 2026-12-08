@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:38:50-08:00",
+  "generated_at": "2026-12-07T18:28:34-08:00",
   "range": {
     "start": "2026-11-30",
     "end": "2026-12-28"
@@ -3063,30 +3063,6 @@
       "url": "https://filmcenter.tasveer.org/movie/josephine/"
     },
     {
-      "id": "beacon|2026-12-07|it-happened-one-night",
-      "venue_id": "beacon",
-      "date": "2026-12-07",
-      "title": "It Happened One Night",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/it-happened-one-night?showtime=G3TLKSMI6RFEUWHLUSS6BCH5",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Frank Capra"
-      ],
-      "year": 1934,
-      "runtime_min": 105,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/it-happened-one-night"
-    },
-    {
       "id": "beacon|2026-12-07|cinema",
       "venue_id": "beacon",
       "date": "2026-12-07",
@@ -3299,30 +3275,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-07|paper-tiger",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-07",
-      "title": "Paper Tiger",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "James Gray"
-      ],
-      "year": 2026,
-      "runtime_min": 114,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
       "id": "siff-uptown|2026-12-07|minotaur",
@@ -4509,6 +4461,115 @@
       "url": "https://thebeacon.film/calendar/movie/perinbaba"
     },
     {
+      "id": "majestic-bay|2026-12-10|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-10",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36945?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36946?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-10|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-10",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36943?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-10|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-10",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36947?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36948?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-10|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-10",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36944?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",
       "venue_id": "north-bend",
       "date": "2026-12-10",
@@ -4847,6 +4908,115 @@
       "url": "https://thebeacon.film/calendar/movie/goodbye-20th-century"
     },
     {
+      "id": "majestic-bay|2026-12-11|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-11",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36951?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36952?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-11|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-11",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36949?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-11|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-11",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36953?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36954?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-11|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-11",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36950?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "nwff|2026-12-11|the-annual-nwff-holiday-party",
       "venue_id": "nwff",
       "date": "2026-12-11",
@@ -4940,6 +5110,133 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis"
+    },
+    {
+      "id": "majestic-bay|2026-12-12|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-12",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "12:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36961?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36962?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36963?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-12|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-12",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "12:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36967?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36968?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-12|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-12",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36964?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36965?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36966?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-12|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-12",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36969?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "nwff|2026-12-12|xanadu",
@@ -5182,6 +5479,133 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/2046"
+    },
+    {
+      "id": "majestic-bay|2026-12-13|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-13",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "12:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36971?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36972?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36973?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-13|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-13",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "12:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36977?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36978?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-13|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-13",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36974?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36975?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36976?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-13|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-13",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36979?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "north-bend|2026-12-13|warren-millers-days-off",
@@ -5431,6 +5855,115 @@
       "url": "https://thebeacon.film/calendar/movie/hardware"
     },
     {
+      "id": "majestic-bay|2026-12-14|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-14",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36957?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36958?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-14|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-14",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36955?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-14|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-14",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36959?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36960?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-14|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-14",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36956?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "siff-downtown|2026-12-14|the-godfather-part-ii",
       "venue_id": "siff-downtown",
       "date": "2026-12-14",
@@ -5525,6 +6058,115 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/morvern-callar"
+    },
+    {
+      "id": "majestic-bay|2026-12-15|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-15",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36980?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36981?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-15|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-15",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36984?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-15|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-15",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36982?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36983?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-15|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-15",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36985?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "siff-downtown|2026-12-15|the-godfather-coda-the-death-of-michael-corleone",
@@ -5627,6 +6269,109 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/morvern-callar"
+    },
+    {
+      "id": "majestic-bay|2026-12-16|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-16",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36988?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-16|wildwood",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-16",
+      "title": "Wildwood",
+      "showtimes": [
+        {
+          "time": "15:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36990?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Travis Knight"
+      ],
+      "year": 2026,
+      "runtime_min": 131,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-16|i-play-rocky",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-16",
+      "title": "I Play Rocky",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36989?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36987?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Farrelly"
+      ],
+      "year": 2026,
+      "runtime_min": 128,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-16|you-can-see-everything",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-16",
+      "title": "You Can See Everything",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36986?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nathan Fielder",
+        "Lance Oppenheim"
+      ],
+      "year": 2026,
+      "runtime_min": 174,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "majestic-bay|2026-12-16|elf-buddys-sing-and-cheer-along",
@@ -5795,12 +6540,6 @@
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36635?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
           "sold_out": false
-        },
-        {
-          "time": "22:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36941?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
         }
       ],
       "kind": "film",
@@ -5830,12 +6569,6 @@
         {
           "time": "18:35",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36636?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "22:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36942?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
           "sold_out": false
         }
