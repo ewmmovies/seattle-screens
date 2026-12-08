@@ -1,31 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-07T18:27:45-08:00",
+  "scraped_at": "2026-12-08T00:37:58-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-11-30|the-honeymoon-killers",
-      "venue_id": "beacon",
-      "date": "2026-11-30",
-      "title": "The Honeymoon Killers",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers?showtime=YWCKAVRL5V5JD5SSMPRTI7AC",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Leonard Kastle"
-      ],
-      "year": 1970,
-      "runtime_min": 108,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-honeymoon-killers"
-    },
     {
       "id": "beacon|2026-12-01|sansho-the-bailiff",
       "venue_id": "beacon",
@@ -576,7 +552,7 @@
       "directors": [
         "Lynne Ramsay"
       ],
-      "year": null,
+      "year": 2002,
       "runtime_min": 97,
       "format": null,
       "notes": [],
@@ -624,7 +600,7 @@
       "directors": [
         "Lynne Ramsay"
       ],
-      "year": null,
+      "year": 2002,
       "runtime_min": 97,
       "format": null,
       "notes": [],
@@ -648,7 +624,7 @@
       "directors": [
         "Lynne Ramsay"
       ],
-      "year": null,
+      "year": 2002,
       "runtime_min": 97,
       "format": null,
       "notes": [],
@@ -1109,6 +1085,54 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-palm-beach-story"
+    },
+    {
+      "id": "beacon|2026-12-29|the-apartment",
+      "venue_id": "beacon",
+      "date": "2026-12-29",
+      "title": "The Apartment",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/the-apartment?showtime=A22AADLZCFCXVOAAXQF6P6A2",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Billy Wilder"
+      ],
+      "year": 1960,
+      "runtime_min": 125,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/the-apartment"
+    },
+    {
+      "id": "beacon|2026-12-29|ordet",
+      "venue_id": "beacon",
+      "date": "2026-12-29",
+      "title": "Ordet",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/ordet?showtime=ADWK37EHWU6PJ6UXXTHEXPOC",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Carl Theodor Dreyer"
+      ],
+      "year": 1955,
+      "runtime_min": 126,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/ordet"
     }
   ]
 }

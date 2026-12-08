@@ -313,12 +313,12 @@
     }
   },
   "https://thebeacon.film/calendar/movie/morvern-callar": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-08",
     "data": {
       "directors": [
         "Lynne Ramsay"
       ],
-      "year": null,
+      "year": 2002,
       "runtime_min": 97
     }
   },
@@ -403,7 +403,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/donovan-s-reef": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-08",
     "data": {
       "directors": [
         "John Ford"
@@ -470,6 +470,26 @@
       ],
       "year": 1942,
       "runtime_min": 88
+    }
+  },
+  "https://thebeacon.film/calendar/movie/ordet": {
+    "fetched": "2026-12-08",
+    "data": {
+      "directors": [
+        "Carl Theodor Dreyer"
+      ],
+      "year": 1955,
+      "runtime_min": 126
+    }
+  },
+  "https://thebeacon.film/calendar/movie/the-apartment": {
+    "fetched": "2026-12-08",
+    "data": {
+      "directors": [
+        "Billy Wilder"
+      ],
+      "year": 1960,
+      "runtime_min": 125
     }
   }
 }

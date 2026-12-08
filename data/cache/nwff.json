@@ -248,7 +248,7 @@
     }
   },
   "https://nwfilmforum.org/films/xanadu/": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-08",
     "data": {
       "directors": [
         "Robert Greenwald"
@@ -313,7 +313,7 @@
     }
   },
   "https://nwfilmforum.org/events/open-arthouse-the-annual-nwff-holiday-party/": {
-    "fetched": "2026-12-01",
+    "fetched": "2026-12-08",
     "data": {
       "directors": [],
       "year": null,
