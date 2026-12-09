@@ -1,31 +1,7 @@
 {
   "source": "nwff",
-  "scraped_at": "2026-12-08T18:26:52-08:00",
+  "scraped_at": "2026-12-09T01:14:21-08:00",
   "screenings": [
-    {
-      "id": "nwff|2026-12-01|wto-99",
-      "venue_id": "nwff",
-      "date": "2026-12-01",
-      "title": "Wto/99",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6a7e4f8d73d0e8c76baa40bb",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ian Bell"
-      ],
-      "year": 2025,
-      "runtime_min": 100,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/wto-99/"
-    },
     {
       "id": "nwff|2026-12-02|seattle-lgbtq-center-presents-we-were-here",
       "venue_id": "nwff",

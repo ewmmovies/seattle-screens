@@ -261,7 +261,7 @@
     }
   },
   "https://nwfilmforum.org/films/sfcs-10-moonlight/": {
-    "fetched": "2026-12-02",
+    "fetched": "2026-12-09",
     "data": {
       "directors": [
         "Barry Jenkins"
@@ -287,7 +287,7 @@
     }
   },
   "https://nwfilmforum.org/films/cant-stop-the-music/": {
-    "fetched": "2026-12-02",
+    "fetched": "2026-12-09",
     "data": {
       "directors": [
         "Nancy Walker"
@@ -324,7 +324,7 @@
     }
   },
   "https://nwfilmforum.org/films/trnny-jackass/": {
-    "fetched": "2026-12-02",
+    "fetched": "2026-12-09",
     "data": {
       "directors": [
         "Rhyme Kickflips"

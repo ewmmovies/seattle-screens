@@ -231,7 +231,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/paris-pick-up": {
-    "fetched": "2026-12-02",
+    "fetched": "2026-12-09",
     "data": {
       "directors": [
         "Marcel Bluwal"
@@ -413,7 +413,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas": {
-    "fetched": "2026-12-02",
+    "fetched": "2026-12-09",
     "data": {
       "directors": [
         "Lawrence Gordon Clark"

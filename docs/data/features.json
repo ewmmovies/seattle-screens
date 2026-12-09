@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:27:43-08:00",
+  "generated_at": "2026-12-09T01:15:12-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -40,16 +40,16 @@
       "image_fallback": null
     },
     {
-      "title": "Evergreens",
-      "url": "https://nwfilmforum.org/series/evergreens/",
+      "title": "SFCS at 10: A Decade of Favorites",
+      "url": "https://nwfilmforum.org/series/sfcs-at-10/",
       "venue": "NWFF",
       "kind": "Series",
-      "when": "Next: Dec 8",
-      "byline": "We know them, we love them, and they rarely go out of season!",
+      "when": "Next: Dec 9",
+      "byline": "Seattle Film Critics Society and Northwest Film Forum present a monthly series dedicated to past winners of the SFCS Awards",
       "description": "",
       "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-2550x844.png",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/07/evergreens2720-900x298.png"
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-2550x844.jpg",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-900x298.jpg"
     },
     {
       "title": "Community Screenings",
@@ -68,24 +68,12 @@
       "url": "https://nwfilmforum.org/series/snow-day-1980/",
       "venue": "NWFF",
       "kind": "Series",
-      "when": "Next: Dec 8",
+      "when": "Next: Dec 9",
       "byline": "Before the lack of Vitamin D gets to us all, perk yourself up with three of the most energetic musicals ever made, all from 1980!",
       "description": "",
       "months": "",
       "image": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-2550x900.png",
       "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-900x318.png"
-    },
-    {
-      "title": "SFCS at 10: A Decade of Favorites",
-      "url": "https://nwfilmforum.org/series/sfcs-at-10/",
-      "venue": "NWFF",
-      "kind": "Series",
-      "when": "Next: Dec 9",
-      "byline": "Seattle Film Critics Society and Northwest Film Forum present a monthly series dedicated to past winners of the SFCS Awards",
-      "description": "",
-      "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-2550x844.jpg",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/06/sfcs10_2720x900-900x298.jpg"
     },
     {
       "title": "Open Arthouse",

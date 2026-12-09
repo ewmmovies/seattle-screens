@@ -1,31 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-08T18:26:49-08:00",
+  "scraped_at": "2026-12-09T01:14:14-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-12-01|sansho-the-bailiff",
-      "venue_id": "beacon",
-      "date": "2026-12-01",
-      "title": "Sansho the Bailiff",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/sansho-the-bailiff?showtime=KTSJKDBNDEPZCNC4C7U54W3N",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Kenji Mizoguchi"
-      ],
-      "year": 1954,
-      "runtime_min": 124,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/sansho-the-bailiff"
-    },
     {
       "id": "beacon|2026-12-03|sansho-the-bailiff",
       "venue_id": "beacon",
@@ -1109,6 +1085,54 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/ordet"
+    },
+    {
+      "id": "beacon|2026-12-30|ordet",
+      "venue_id": "beacon",
+      "date": "2026-12-30",
+      "title": "Ordet",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/ordet?showtime=M7PNQPORMN5HMRV5HE2HPYY2",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Carl Theodor Dreyer"
+      ],
+      "year": 1955,
+      "runtime_min": 126,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/ordet"
+    },
+    {
+      "id": "beacon|2026-12-30|the-apartment",
+      "venue_id": "beacon",
+      "date": "2026-12-30",
+      "title": "The Apartment",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/the-apartment?showtime=HX5DXKXWPGCSUUQQN5FRPDPP",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Billy Wilder"
+      ],
+      "year": 1960,
+      "runtime_min": 125,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/the-apartment"
     }
   ]
 }
