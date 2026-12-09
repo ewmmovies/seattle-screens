@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-08T12:17:53-08:00",
+  "scraped_at": "2026-12-08T18:27:17-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-01|wild-horse-nine",
@@ -1372,13 +1372,13 @@
       "url": "https://filmcenter.tasveer.org/movie/elsinore/"
     },
     {
-      "id": "tasveer|2026-12-14|soul-patrol",
+      "id": "tasveer|2026-12-14|club-kid",
       "venue_id": "tasveer",
       "date": "2026-12-14",
-      "title": "Soul Patrol",
+      "title": "Club Kid",
       "showtimes": [
         {
-          "time": "17:15",
+          "time": "17:20",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1387,13 +1387,13 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "J.M. Harper"
+        "Jordan Firstman"
       ],
       "year": 2026,
-      "runtime_min": 100,
+      "runtime_min": 122,
       "format": null,
       "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/"
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
     },
     {
       "id": "tasveer|2026-12-14|ramayana-rise-of-a-legend",
@@ -1420,13 +1420,13 @@
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
     },
     {
-      "id": "tasveer|2026-12-14|club-kid",
+      "id": "tasveer|2026-12-14|soul-patrol",
       "venue_id": "tasveer",
       "date": "2026-12-14",
-      "title": "Club Kid",
+      "title": "Soul Patrol",
       "showtimes": [
         {
-          "time": "19:30",
+          "time": "20:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1435,13 +1435,13 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "Jordan Firstman"
+        "J.M. Harper"
       ],
       "year": 2026,
-      "runtime_min": 122,
+      "runtime_min": 100,
       "format": null,
       "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+      "url": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/"
     },
     {
       "id": "tasveer|2026-12-15|elsinore",
@@ -1697,43 +1697,13 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
-      "id": "tasveer|2026-12-18|tutu",
-      "venue_id": "tasveer",
-      "date": "2026-12-18",
-      "title": "Tutu",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Sam Pollard"
-      ],
-      "year": 2026,
-      "runtime_min": 101,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
-    },
-    {
       "id": "tasveer|2026-12-19|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-19",
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "15:50",
+          "time": "16:25",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1768,12 +1738,6 @@
           "ticket_url": null,
           "note": null,
           "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
         }
       ],
       "kind": "film",
@@ -1800,7 +1764,7 @@
           "sold_out": false
         },
         {
-          "time": "16:25",
+          "time": "15:55",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1829,12 +1793,6 @@
           "ticket_url": null,
           "note": "Open captions",
           "sold_out": false
-        },
-        {
-          "time": "16:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
         }
       ],
       "kind": "film",
@@ -1855,7 +1813,7 @@
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "15:50",
+          "time": "16:25",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1880,49 +1838,19 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
-      "id": "tasveer|2026-12-21|tutu",
-      "venue_id": "tasveer",
-      "date": "2026-12-21",
-      "title": "Tutu",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Sam Pollard"
-      ],
-      "year": 2026,
-      "runtime_min": 101,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
-    },
-    {
       "id": "tasveer|2026-12-22|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-22",
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "16:05",
+          "time": "16:25",
           "ticket_url": null,
           "note": "Open captions",
           "sold_out": false
         },
         {
-          "time": "19:15",
+          "time": "19:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1941,43 +1869,13 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
-      "id": "tasveer|2026-12-22|tutu",
-      "venue_id": "tasveer",
-      "date": "2026-12-22",
-      "title": "Tutu",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Sam Pollard"
-      ],
-      "year": 2026,
-      "runtime_min": 101,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
-    },
-    {
       "id": "tasveer|2026-12-23|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-23",
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "15:50",
+          "time": "16:25",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -2008,12 +1906,6 @@
       "title": "Tutu",
       "showtimes": [
         {
-          "time": "16:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:40",
           "ticket_url": null,
           "note": null,
@@ -2038,13 +1930,13 @@
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "16:05",
+          "time": "16:25",
           "ticket_url": null,
           "note": null,
           "sold_out": false
         },
         {
-          "time": "19:15",
+          "time": "19:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -2061,36 +1953,6 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
-    },
-    {
-      "id": "tasveer|2026-12-24|tutu",
-      "venue_id": "tasveer",
-      "date": "2026-12-24",
-      "title": "Tutu",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Sam Pollard"
-      ],
-      "year": 2026,
-      "runtime_min": 101,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
     }
   ]
 }

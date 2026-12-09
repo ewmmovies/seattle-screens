@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-08T12:17:32-08:00",
+  "scraped_at": "2026-12-08T18:26:55-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-01|elsinore",
@@ -2998,7 +2998,7 @@
           "time": "19:30",
           "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
