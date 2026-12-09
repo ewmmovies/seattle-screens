@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:04:20-08:00",
+  "generated_at": "2026-12-09T12:34:34-08:00",
   "range": {
     "start": "2026-12-02",
     "end": "2026-12-30"
@@ -8255,30 +8255,6 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
-    },
-    {
-      "id": "tasveer|2026-12-20|tutu",
-      "venue_id": "tasveer",
-      "date": "2026-12-20",
-      "title": "Tutu",
-      "showtimes": [
-        {
-          "time": "13:40",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Sam Pollard"
-      ],
-      "year": 2026,
-      "runtime_min": 101,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
     },
     {
       "id": "beacon|2026-12-21|midnight",
