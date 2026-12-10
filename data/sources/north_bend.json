@@ -1,31 +1,7 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-09T19:03:27-08:00",
+  "scraped_at": "2026-12-10T01:23:08-08:00",
   "screenings": [
-    {
-      "id": "north-bend|2026-12-02|the-bank-job-sponsored-by-jeff-warren-state-farm",
-      "venue_id": "north-bend",
-      "date": "2026-12-02",
-      "title": "The Bank Job Sponsored by Jeff Warren State Farm",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-bank-job-sponsored-by-jeff-warren-state-farm-wednesday-dec-2nd-7pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Jeff Warren Presents",
-      "directors": [],
-      "year": null,
-      "runtime_min": null,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://tix.northbendtheatre.com/event/the-bank-job-sponsored-by-jeff-warren-state-farm-wednesday-dec-2nd-7pm"
-    },
     {
       "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",
       "venue_id": "north-bend",
@@ -299,6 +275,28 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-dec-27th-7pm"
+    },
+    {
+      "id": "north-bend|2026-12-31|avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2026-12-31",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-31st-7pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-31st-7pm"
     }
   ]
 }

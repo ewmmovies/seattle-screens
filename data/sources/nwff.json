@@ -1,55 +1,7 @@
 {
   "source": "nwff",
-  "scraped_at": "2026-12-09T19:03:28-08:00",
+  "scraped_at": "2026-12-10T01:23:09-08:00",
   "screenings": [
-    {
-      "id": "nwff|2026-12-02|seattle-lgbtq-center-presents-we-were-here",
-      "venue_id": "nwff",
-      "date": "2026-12-02",
-      "title": "Seattle LGBTQ+ Center Presents: We Were Here",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "David Weissman"
-      ],
-      "year": 2011,
-      "runtime_min": 90,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/seattle-lgbtq-center-presents-we-were-here/"
-    },
-    {
-      "id": "nwff|2026-12-02|zero-patience",
-      "venue_id": "nwff",
-      "date": "2026-12-02",
-      "title": "Zero Patience",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6acd35fd8b82727c5b69a9e6",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "John Greyson"
-      ],
-      "year": 1993,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/zero-patience/"
-    },
     {
       "id": "nwff|2026-12-03|the-store",
       "venue_id": "nwff",
