@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:01:15-08:00",
+  "generated_at": "2026-12-10T12:37:36-08:00",
   "range": {
     "start": "2026-12-03",
     "end": "2026-12-31"
@@ -3623,9 +3623,9 @@
       "showtimes": [
         {
           "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/seattle-against-war-presents-walker?showtime=SOTTJMATYOFHZTUWUILH57RV",
+          "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
