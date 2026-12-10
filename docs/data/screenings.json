@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:34:34-08:00",
+  "generated_at": "2026-12-09T19:04:16-08:00",
   "range": {
     "start": "2026-12-02",
     "end": "2026-12-30"
@@ -3114,30 +3114,6 @@
       "url": "https://filmcenter.tasveer.org/movie/once-upon-a-time-in-harlem/"
     },
     {
-      "id": "beacon|2026-12-09|girl-with-hyacinths",
-      "venue_id": "beacon",
-      "date": "2026-12-09",
-      "title": "Girl with Hyacinths",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/girl-with-hyacinths?showtime=VYZZOK6GRQNDB3PVP4VKVXPH",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Hasse Ekman"
-      ],
-      "year": 1950,
-      "runtime_min": 89,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/girl-with-hyacinths"
-    },
-    {
       "id": "beacon|2026-12-09|paris-pick-up",
       "venue_id": "beacon",
       "date": "2026-12-09",
@@ -3344,12 +3320,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:00",
           "ticket_url": null,
           "note": null,
@@ -3366,30 +3336,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-09|paper-tiger",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-09",
-      "title": "Paper Tiger",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "James Gray"
-      ],
-      "year": 2026,
-      "runtime_min": 114,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/paper-tiger"
     },
     {
       "id": "siff-uptown|2026-12-09|minotaur",
@@ -8534,7 +8480,7 @@
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "16:25",
+          "time": "15:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
