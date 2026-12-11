@@ -262,7 +262,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/goodbye-20th-century": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-11",
     "data": {
       "directors": [
         "Darko Mitrevski",
@@ -273,7 +273,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/seattle-against-war-presents-walker": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-11",
     "data": {
       "directors": [
         "Alex Cox"
@@ -333,7 +333,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/a-pistol-for-ringo": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-11",
     "data": {
       "directors": [
         "Duccio Tessari"
@@ -343,7 +343,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/detective-bureau-2-3-go-to-hell-bastards": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-11",
     "data": {
       "directors": [
         "Seijun Suzuki"
@@ -433,7 +433,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis": {
-    "fetched": "2026-12-04",
+    "fetched": "2026-12-11",
     "data": {
       "directors": [
         "Henri Xhonneux"

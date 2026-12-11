@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-10T18:57:00-08:00",
+  "scraped_at": "2026-12-11T01:04:49-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",
@@ -453,6 +453,34 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-31st-7pm"
+    },
+    {
+      "id": "north-bend|2027-01-01|avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2027-01-01",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-friday-jan-1st-3pm",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-friday-jan-1st-7pm-",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-friday-jan-1st-3pm"
     }
   ]
 }

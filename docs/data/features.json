@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:57:56-08:00",
+  "generated_at": "2026-12-11T01:05:56-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -40,16 +40,16 @@
       "image_fallback": null
     },
     {
-      "title": "Snow Day, 1980",
-      "url": "https://nwfilmforum.org/series/snow-day-1980/",
+      "title": "Open Arthouse",
+      "url": "https://nwfilmforum.org/series/open-arthouse/",
       "venue": "NWFF",
       "kind": "Series",
-      "when": "Next: Dec 10",
-      "byline": "Before the lack of Vitamin D gets to us all, perk yourself up with three of the most energetic musicals ever made, all from 1980!",
+      "when": "Next: Dec 11",
+      "byline": "Every quarter, visit Northwest Film Forum for an open house featuring different activities, social hours, and opportunities to learn how to be more involved in Seattle's film scene!",
       "description": "",
       "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-2550x900.png",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-900x318.png"
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/10/openarthouse2720-2550x563.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/10/openarthouse2720-900x199.png"
     },
     {
       "title": "Community Screenings",
@@ -64,16 +64,16 @@
       "image_fallback": null
     },
     {
-      "title": "Open Arthouse",
-      "url": "https://nwfilmforum.org/series/open-arthouse/",
+      "title": "Snow Day, 1980",
+      "url": "https://nwfilmforum.org/series/snow-day-1980/",
       "venue": "NWFF",
       "kind": "Series",
-      "when": "Next: Dec 11",
-      "byline": "Every quarter, visit Northwest Film Forum for an open house featuring different activities, social hours, and opportunities to learn how to be more involved in Seattle's film scene!",
+      "when": "Next: Dec 12",
+      "byline": "Before the lack of Vitamin D gets to us all, perk yourself up with three of the most energetic musicals ever made, all from 1980!",
       "description": "",
       "months": "",
-      "image": "https://nwfilmforum.org/wp-content/uploads/2026/10/openarthouse2720-2550x563.png",
-      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/10/openarthouse2720-900x199.png"
+      "image": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-2550x900.png",
+      "image_fallback": "https://nwfilmforum.org/wp-content/uploads/2026/11/snowday1980-900x318.png"
     }
   ]
 }
