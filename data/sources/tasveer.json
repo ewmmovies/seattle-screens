@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-10T12:37:10-08:00",
+  "scraped_at": "2026-12-10T18:57:32-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-03|i-play-rocky",
@@ -916,7 +916,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -928,7 +928,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -1030,7 +1030,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -1132,7 +1132,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -1222,7 +1222,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1234,7 +1234,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -1324,7 +1324,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": "Open captions",
           "sold_out": false
@@ -1336,7 +1336,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -1420,7 +1420,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1432,7 +1432,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -1484,6 +1484,115 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/"
+    },
+    {
+      "id": "tasveer|2026-12-17|ramayana-rise-of-a-legend",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Ramayana: Rise of a Legend",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nitesh Tiwari"
+      ],
+      "year": 2026,
+      "runtime_min": 168,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
+    },
+    {
+      "id": "tasveer|2026-12-17|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-17|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-17|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:10",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
       "id": "tasveer|2026-12-18|avengers-doomsday",

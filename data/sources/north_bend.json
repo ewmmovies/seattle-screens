@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-10T12:36:44-08:00",
+  "scraped_at": "2026-12-10T18:57:00-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",
@@ -77,6 +77,28 @@
       "url": "https://tix.northbendtheatre.com/event/the-thing-wednesday-dec-16th-7pm-"
     },
     {
+      "id": "north-bend|2026-12-17|sneak-peek-avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2026-12-17",
+      "title": "SNEAK PEEK Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "23:30",
+          "ticket_url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Avengers: Doomsday",
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm"
+    },
+    {
       "id": "north-bend|2026-12-18|avengers-doomsday",
       "venue_id": "north-bend",
       "date": "2026-12-18",
@@ -103,6 +125,28 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-friday-dec-18th-3pm"
+    },
+    {
+      "id": "north-bend|2026-12-19|the-polar-express",
+      "venue_id": "north-bend",
+      "date": "2026-12-19",
+      "title": "The Polar Express",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 2004,
+      "runtime_min": 99,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am"
     },
     {
       "id": "north-bend|2026-12-19|avengers-doomsday",
@@ -133,6 +177,28 @@
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-19th-3pm"
     },
     {
+      "id": "north-bend|2026-12-20|love-war-the-holiday",
+      "venue_id": "north-bend",
+      "date": "2026-12-20",
+      "title": "♡Love & War☆ The Holiday",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/the-holiday-2026",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 2006,
+      "runtime_min": 131,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/the-holiday-2026"
+    },
+    {
       "id": "north-bend|2026-12-20|avengers-doomsday",
       "venue_id": "north-bend",
       "date": "2026-12-20",
@@ -161,6 +227,74 @@
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-dec-20th-3pm"
     },
     {
+      "id": "north-bend|2026-12-21|gremlins",
+      "venue_id": "north-bend",
+      "date": "2026-12-21",
+      "title": "Gremlins",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 1984,
+      "runtime_min": 106,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am"
+    },
+    {
+      "id": "north-bend|2026-12-22|christmas-classics",
+      "venue_id": "north-bend",
+      "date": "2026-12-22",
+      "title": "Christmas Classics",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Free Matinees Sponsored By Si View Parks",
+      "directors": [],
+      "year": 1970,
+      "runtime_min": 51,
+      "format": null,
+      "notes": [
+        "Free admission"
+      ],
+      "url": "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am"
+    },
+    {
+      "id": "north-bend|2026-12-23|little-women",
+      "venue_id": "north-bend",
+      "date": "2026-12-23",
+      "title": "Little Women",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 2019,
+      "runtime_min": 135,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am"
+    },
+    {
       "id": "north-bend|2026-12-23|avengers-doomsday",
       "venue_id": "north-bend",
       "date": "2026-12-23",
@@ -181,6 +315,28 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-wednesday-dec-23rd-3pm"
+    },
+    {
+      "id": "north-bend|2026-12-24|its-a-wonderful-life",
+      "venue_id": "north-bend",
+      "date": "2026-12-24",
+      "title": "It's A Wonderful Life",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 1946,
+      "runtime_min": 131,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am"
     },
     {
       "id": "north-bend|2026-12-24|avengers-doomsday",

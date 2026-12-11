@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:37:36-08:00",
+  "generated_at": "2026-12-10T18:57:56-08:00",
   "range": {
     "start": "2026-12-03",
     "end": "2026-12-31"
@@ -3170,30 +3170,6 @@
       "url": "https://filmcenter.tasveer.org/movie/josephine/"
     },
     {
-      "id": "beacon|2026-12-10|paris-pick-up",
-      "venue_id": "beacon",
-      "date": "2026-12-10",
-      "title": "Paris Pick-Up",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/paris-pick-up?showtime=7PI3G56SOSAEUJ7VAN6B4KHA",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Marcel Bluwal"
-      ],
-      "year": 1962,
-      "runtime_min": 86,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/paris-pick-up"
-    },
-    {
       "id": "beacon|2026-12-10|perinbaba",
       "venue_id": "beacon",
       "date": "2026-12-10",
@@ -3379,12 +3355,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:00",
           "ticket_url": null,
           "note": null,
@@ -3401,30 +3371,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-10|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-10",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
     },
     {
       "id": "siff-uptown|2026-12-10|wild-horse-nine",
@@ -3988,7 +3934,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -4000,7 +3946,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -4592,7 +4538,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -5194,7 +5140,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -5585,7 +5531,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -5597,7 +5543,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -5994,7 +5940,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": "Open captions",
           "sold_out": false
@@ -6006,7 +5952,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -6439,7 +6385,7 @@
       "title": "Ramayana: Rise of a Legend",
       "showtimes": [
         {
-          "time": "18:30",
+          "time": "18:50",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -6451,7 +6397,7 @@
         "Nitesh Tiwari"
       ],
       "year": 2026,
-      "runtime_min": 195,
+      "runtime_min": 168,
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
@@ -6614,6 +6560,28 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "north-bend|2026-12-17|sneak-peek-avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2026-12-17",
+      "title": "SNEAK PEEK Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "23:30",
+          "ticket_url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Avengers: Doomsday",
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm"
+    },
+    {
       "id": "siff-downtown|2026-12-17|dune-part-three",
       "venue_id": "siff-downtown",
       "date": "2026-12-17",
@@ -6768,6 +6736,115 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/behemoth"
+    },
+    {
+      "id": "tasveer|2026-12-17|ramayana-rise-of-a-legend",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Ramayana: Rise of a Legend",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Nitesh Tiwari"
+      ],
+      "year": 2026,
+      "runtime_min": 168,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
+    },
+    {
+      "id": "tasveer|2026-12-17|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-17|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "16:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-17|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-17",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:10",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Anthony Russo",
+        "Joe Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
       "id": "beacon|2026-12-18|a-pistol-for-ringo",
@@ -7221,6 +7298,28 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "north-bend|2026-12-19|the-polar-express",
+      "venue_id": "north-bend",
+      "date": "2026-12-19",
+      "title": "The Polar Express",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 2004,
+      "runtime_min": 99,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am"
+    },
+    {
       "id": "north-bend|2026-12-19|avengers-doomsday",
       "venue_id": "north-bend",
       "date": "2026-12-19",
@@ -7414,7 +7513,7 @@
           "time": "19:30",
           "ticket_url": null,
           "note": null,
-          "sold_out": true
+          "sold_out": false
         }
       ],
       "kind": "film",
@@ -7618,6 +7717,28 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "north-bend|2026-12-20|love-war-the-holiday",
+      "venue_id": "north-bend",
+      "date": "2026-12-20",
+      "title": "♡Love & War☆ The Holiday",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/the-holiday-2026",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 2006,
+      "runtime_min": 131,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/the-holiday-2026"
     },
     {
       "id": "north-bend|2026-12-20|avengers-doomsday",
@@ -7974,6 +8095,28 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "north-bend|2026-12-21|gremlins",
+      "venue_id": "north-bend",
+      "date": "2026-12-21",
+      "title": "Gremlins",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 1984,
+      "runtime_min": 106,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am"
+    },
+    {
       "id": "siff-downtown|2026-12-21|dune-part-three",
       "venue_id": "siff-downtown",
       "date": "2026-12-21",
@@ -8250,6 +8393,30 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "north-bend|2026-12-22|christmas-classics",
+      "venue_id": "north-bend",
+      "date": "2026-12-22",
+      "title": "Christmas Classics",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Free Matinees Sponsored By Si View Parks",
+      "directors": [],
+      "year": 1970,
+      "runtime_min": 51,
+      "format": null,
+      "notes": [
+        "Free admission"
+      ],
+      "url": "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am"
     },
     {
       "id": "siff-downtown|2026-12-22|dune-part-three",
@@ -8542,6 +8709,28 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "north-bend|2026-12-23|little-women",
+      "venue_id": "north-bend",
+      "date": "2026-12-23",
+      "title": "Little Women",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 2019,
+      "runtime_min": 135,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am"
+    },
+    {
       "id": "north-bend|2026-12-23|avengers-doomsday",
       "venue_id": "north-bend",
       "date": "2026-12-23",
@@ -8803,6 +8992,28 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-black-tavern"
+    },
+    {
+      "id": "north-bend|2026-12-24|its-a-wonderful-life",
+      "venue_id": "north-bend",
+      "date": "2026-12-24",
+      "title": "It's A Wonderful Life",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Holiday Movie Series",
+      "directors": [],
+      "year": 1946,
+      "runtime_min": 131,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am"
     },
     {
       "id": "north-bend|2026-12-24|avengers-doomsday",

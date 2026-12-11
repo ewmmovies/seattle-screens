@@ -394,5 +394,68 @@
       "year": 1971,
       "runtime_min": 100
     }
+  },
+  "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-17",
+      "time": "23:30",
+      "year": 2026,
+      "runtime_min": 150
+    }
+  },
+  "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-22",
+      "time": "11:00",
+      "year": 1970,
+      "runtime_min": 51
+    }
+  },
+  "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-19",
+      "time": "11:00",
+      "year": 2004,
+      "runtime_min": 99
+    }
+  },
+  "https://tix.northbendtheatre.com/event/the-holiday-2026": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-20",
+      "time": "11:00",
+      "year": 2006,
+      "runtime_min": 131
+    }
+  },
+  "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-21",
+      "time": "11:00",
+      "year": 1984,
+      "runtime_min": 106
+    }
+  },
+  "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-23",
+      "time": "11:00",
+      "year": 2019,
+      "runtime_min": 135
+    }
+  },
+  "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am": {
+    "fetched": "2026-12-10",
+    "data": {
+      "date": "2026-12-24",
+      "time": "11:00",
+      "year": 1946,
+      "runtime_min": 131
+    }
   }
 }
