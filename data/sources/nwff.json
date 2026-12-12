@@ -1,31 +1,7 @@
 {
   "source": "nwff",
-  "scraped_at": "2026-12-11T18:56:20-08:00",
+  "scraped_at": "2026-12-12T00:54:18-08:00",
   "screenings": [
-    {
-      "id": "nwff|2026-12-04|the-disabled-list-presents-live-comedy-december-2026",
-      "venue_id": "nwff",
-      "date": "2026-12-04",
-      "title": "The Disabled List Presents: Live Comedy (December 2026)",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "event",
-      "series": "The Disabled List",
-      "directors": [],
-      "year": null,
-      "runtime_min": null,
-      "format": null,
-      "notes": [
-        "Visiting artist"
-      ],
-      "url": "https://nwfilmforum.org/events/disabled-list-presents-live-comedy-december-2026/"
-    },
     {
       "id": "nwff|2026-12-05|zero-patience",
       "venue_id": "nwff",

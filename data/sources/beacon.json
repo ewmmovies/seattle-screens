@@ -1,55 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-11T18:56:14-08:00",
+  "scraped_at": "2026-12-12T00:54:11-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-12-04|raise-the-red-lantern",
-      "venue_id": "beacon",
-      "date": "2026-12-04",
-      "title": "Raise the Red Lantern",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": true
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Zhang Yimou"
-      ],
-      "year": 1991,
-      "runtime_min": 125,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/raise-the-red-lantern"
-    },
-    {
-      "id": "beacon|2026-12-04|the-living-end",
-      "venue_id": "beacon",
-      "date": "2026-12-04",
-      "title": "The Living End",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-living-end?showtime=AYEUFHE3275G4YVDFVVU4RWM",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Gregg Araki"
-      ],
-      "year": 1992,
-      "runtime_min": 84,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-living-end"
-    },
     {
       "id": "beacon|2026-12-05|raise-the-red-lantern",
       "venue_id": "beacon",

@@ -70,7 +70,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/five-minutes-to-live": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-12",
     "data": {
       "directors": [
         "???"
@@ -353,7 +353,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/meet-me-in-st-louis": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-12",
     "data": {
       "directors": [
         "Vincente Minnelli"
@@ -363,7 +363,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/vhs-ber-alles-presents": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-12",
     "data": {
       "directors": [
         "???"
@@ -443,7 +443,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/fanny-and-alexander": {
-    "fetched": "2026-12-05",
+    "fetched": "2026-12-12",
     "data": {
       "directors": [
         "Ingmar Bergman"
