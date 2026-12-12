@@ -457,5 +457,41 @@
       "year": 1946,
       "runtime_min": 131
     }
+  },
+  "https://tix.northbendtheatre.com/event/santa-claws-wednesday-dec-30th-7pm": {
+    "fetched": "2026-12-11",
+    "data": {
+      "date": "2026-12-30",
+      "time": "19:00",
+      "year": null,
+      "runtime_min": null
+    }
+  },
+  "https://tix.northbendtheatre.com/event/rise-of-the-guardians-wednesday-dec-30th-11am": {
+    "fetched": "2026-12-11",
+    "data": {
+      "date": "2026-12-30",
+      "time": "11:00",
+      "year": 2012,
+      "runtime_min": 97
+    }
+  },
+  "https://tix.northbendtheatre.com/event/rise-of-the-guardians-thursday-dec-31st-11am": {
+    "fetched": "2026-12-11",
+    "data": {
+      "date": "2026-12-31",
+      "time": "11:00",
+      "year": 2012,
+      "runtime_min": 97
+    }
+  },
+  "https://tix.northbendtheatre.com/event/rise-of-the-guardians-friday-jan-1st-11am": {
+    "fetched": "2026-12-11",
+    "data": {
+      "date": "2027-01-01",
+      "time": "11:00",
+      "year": 2012,
+      "runtime_min": 97
+    }
   }
 }

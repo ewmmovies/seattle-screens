@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-11T12:36:32-08:00",
+  "scraped_at": "2026-12-11T18:56:23-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-04|elsinore",
@@ -1064,36 +1064,6 @@
       "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather"
     },
     {
-      "id": "siff-uptown|2026-12-11|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-11",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
       "id": "siff-uptown|2026-12-11|behemoth",
       "venue_id": "siff-uptown",
       "date": "2026-12-11",
@@ -1146,6 +1116,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "siff-uptown|2026-12-11|elsinore",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-11",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
       "id": "siff-uptown|2026-12-11|club-kid",
