@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:29:51-08:00",
+  "generated_at": "2026-12-12T18:59:19-08:00",
   "range": {
     "start": "2026-12-05",
     "end": "2027-01-02"
@@ -3124,12 +3124,6 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "showtimes": [
         {
-          "time": "12:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36961?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:30",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36962?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -3160,12 +3154,6 @@
       "title": "Wildwood",
       "showtimes": [
         {
-          "time": "12:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36967?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:45",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36968?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -3189,12 +3177,6 @@
       "date": "2026-12-12",
       "title": "I Play Rocky",
       "showtimes": [
-        {
-          "time": "12:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36964?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:00",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36965?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
@@ -3343,30 +3325,6 @@
       "url": "https://nwfilmforum.org/films/the-apple/"
     },
     {
-      "id": "siff-downtown|2026-12-12|the-godfather",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-12",
-      "title": "The Godfather",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1972,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather"
-    },
-    {
       "id": "siff-downtown|2026-12-12|the-godfather-part-ii",
       "venue_id": "siff-downtown",
       "date": "2026-12-12",
@@ -3415,17 +3373,35 @@
       "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone"
     },
     {
+      "id": "siff-uptown|2026-12-12|minotaur",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-12",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrey Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 141,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
       "id": "siff-uptown|2026-12-12|behemoth",
       "venue_id": "siff-uptown",
       "date": "2026-12-12",
       "title": "Behemoth!",
       "showtimes": [
-        {
-          "time": "13:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:30",
           "ticket_url": null,
@@ -3457,18 +3433,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "13:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:30",
           "ticket_url": null,
           "note": null,
@@ -3485,54 +3449,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-12|the-muppet-christmas-carol",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-12",
-      "title": "The Muppet Christmas Carol",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Favorites",
-      "directors": [
-        "Brian Henson"
-      ],
-      "year": 1992,
-      "runtime_min": 85,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol"
-    },
-    {
-      "id": "siff-uptown|2026-12-12|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-12",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
     },
     {
       "id": "siff-uptown|2026-12-12|the-debut",
@@ -6245,6 +6161,36 @@
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
+      "id": "tasveer|2026-12-18|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-18",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
+    },
+    {
       "id": "tasveer|2026-12-18|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-18",
@@ -6697,6 +6643,30 @@
       "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
     },
     {
+      "id": "tasveer|2026-12-19|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-19",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "19:15",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
+    },
+    {
       "id": "beacon|2026-12-20|midnight",
       "venue_id": "beacon",
       "date": "2026-12-20",
@@ -7040,6 +7010,36 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+    },
+    {
+      "id": "tasveer|2026-12-20|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-20",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        },
+        {
+          "time": "16:10",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
       "id": "tasveer|2026-12-20|avengers-doomsday",
@@ -7397,6 +7397,36 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
+      "id": "tasveer|2026-12-21|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-21",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "16:05",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        },
+        {
+          "time": "19:10",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
+    },
+    {
       "id": "beacon|2026-12-22|donovans-reef",
       "venue_id": "beacon",
       "date": "2026-12-22",
@@ -7666,6 +7696,36 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
+    },
+    {
+      "id": "tasveer|2026-12-22|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-22",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "16:10",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        },
+        {
+          "time": "19:10",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
       "id": "tasveer|2026-12-22|avengers-doomsday",
@@ -8008,13 +8068,13 @@
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "16:25",
+          "time": "16:10",
           "ticket_url": null,
           "note": null,
           "sold_out": false
         },
         {
-          "time": "19:00",
+          "time": "19:15",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -8031,6 +8091,30 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-23|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-23",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
       "id": "tasveer|2026-12-23|tutu",
@@ -8287,19 +8371,49 @@
       "url": "https://www.siff.net/cinema/in-theaters/the-debut"
     },
     {
+      "id": "tasveer|2026-12-24|minotaur",
+      "venue_id": "tasveer",
+      "date": "2026-12-24",
+      "title": "Minotaur",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        },
+        {
+          "time": "19:10",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Andrei Zvyagintsev"
+      ],
+      "year": 2026,
+      "runtime_min": 142,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
+    },
+    {
       "id": "tasveer|2026-12-24|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-24",
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "16:25",
+          "time": "16:10",
           "ticket_url": null,
           "note": null,
           "sold_out": false
         },
         {
-          "time": "19:00",
+          "time": "19:15",
           "ticket_url": null,
           "note": null,
           "sold_out": false
