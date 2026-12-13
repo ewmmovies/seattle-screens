@@ -1,171 +1,7 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-12T18:58:56-08:00",
+  "scraped_at": "2026-12-13T01:05:07-08:00",
   "screenings": [
-    {
-      "id": "tasveer|2026-12-05|kikuyu-land",
-      "venue_id": "tasveer",
-      "date": "2026-12-05",
-      "title": "Kikuyu Land",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrew H. Brown",
-        "Bea Wangondu"
-      ],
-      "year": 2026,
-      "runtime_min": 96,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/kikuyu-land-2026-kenya/"
-    },
-    {
-      "id": "tasveer|2026-12-05|high-ground",
-      "venue_id": "tasveer",
-      "date": "2026-12-05",
-      "title": "High Ground",
-      "showtimes": [
-        {
-          "time": "14:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Daniel Sharp"
-      ],
-      "year": 2026,
-      "runtime_min": 96,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/high-ground-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-12-05|once-upon-a-time-in-harlem",
-      "venue_id": "tasveer",
-      "date": "2026-12-05",
-      "title": "Once Upon a Time in Harlem",
-      "showtimes": [
-        {
-          "time": "14:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "William Greaves",
-        "David Greaves"
-      ],
-      "year": 2026,
-      "runtime_min": 100,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/once-upon-a-time-in-harlem/"
-    },
-    {
-      "id": "tasveer|2026-12-05|wild-horse-nine",
-      "venue_id": "tasveer",
-      "date": "2026-12-05",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "16:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 117,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
-    },
-    {
-      "id": "tasveer|2026-12-05|josephine",
-      "venue_id": "tasveer",
-      "date": "2026-12-05",
-      "title": "Josephine",
-      "showtimes": [
-        {
-          "time": "16:55",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Beth de Araújo"
-      ],
-      "year": 2026,
-      "runtime_min": 119,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/josephine/"
-    },
-    {
-      "id": "tasveer|2026-12-05|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-05",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "17:05",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
     {
       "id": "tasveer|2026-12-06|club-kid",
       "venue_id": "tasveer",
@@ -1792,6 +1628,30 @@
       "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
+      "id": "tasveer|2026-12-23|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-23",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "18:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
       "id": "tasveer|2026-12-23|tutu",
       "venue_id": "tasveer",
       "date": "2026-12-23",
@@ -1875,6 +1735,30 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-24|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-24",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "18:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
     }
   ]
 }

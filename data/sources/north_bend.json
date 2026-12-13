@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-12T18:58:31-08:00",
+  "scraped_at": "2026-12-13T01:04:40-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-12-10|willy-wonka-and-the-chocolate-factory-sponsored-by-noble-plumbing-heating-cooling",
@@ -605,6 +605,50 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-jan-2nd-3pm"
+    },
+    {
+      "id": "north-bend|2027-01-03|avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2027-01-03",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-jan-3rd-3pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-jan-3rd-3pm"
+    },
+    {
+      "id": "north-bend|2027-01-03|last-show-avengers-doomsday",
+      "venue_id": "north-bend",
+      "date": "2027-01-03",
+      "title": "Last Show! Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/last-show-avengers-doomsday-sunday-jan-3rd-7pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Avengers: Doomsday",
+      "directors": [],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/last-show-avengers-doomsday-sunday-jan-3rd-7pm"
     }
   ]
 }
