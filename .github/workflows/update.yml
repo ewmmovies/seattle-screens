@@ -89,14 +89,19 @@ jobs:
 
       - uses: actions/configure-pages@v6
 
+      # Each attempt uploads under its own name, so "Re-run" doesn't leave two
+      # copies of the site with the same name (which makes the deploy fail).
       - uses: actions/upload-pages-artifact@v4
         with:
+          name: github-pages-${{ github.run_attempt }}
           path: docs
 
       # GitHub sometimes hasn't finished registering the uploaded site when
       # the deploy step asks for it. If the first try fails, wait and retry once.
       - id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
         continue-on-error: true
 
       - name: Wait before retrying deploy
@@ -106,3 +111,5 @@ jobs:
       - id: deployment_retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
