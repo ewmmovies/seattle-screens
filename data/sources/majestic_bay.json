@@ -1,6 +1,6 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-13T12:25:04-08:00",
+  "scraped_at": "2026-12-13T19:00:04-08:00",
   "screenings": [
     {
       "id": "majestic-bay|2026-12-06|the-hunger-games-sunrise-on-the-reaping",
@@ -794,12 +794,6 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "showtimes": [
         {
-          "time": "12:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36971?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:30",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36972?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -830,12 +824,6 @@
       "title": "Wildwood",
       "showtimes": [
         {
-          "time": "12:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36977?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:45",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36978?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -859,12 +847,6 @@
       "date": "2026-12-13",
       "title": "I Play Rocky",
       "showtimes": [
-        {
-          "time": "12:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36974?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:00",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36975?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",

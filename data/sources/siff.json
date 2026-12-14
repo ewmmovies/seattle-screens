@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-13T12:25:10-08:00",
+  "scraped_at": "2026-12-13T19:00:10-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-06|elsinore",
@@ -985,55 +985,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/the-debut"
     },
     {
-      "id": "siff-downtown|2026-12-13|singin-in-the-rain",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-13",
-      "title": "Singin’ In the Rain",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Community Screening",
-      "directors": [
-        "Stanley Donen",
-        "Gene Kelly"
-      ],
-      "year": 1952,
-      "runtime_min": 103,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/community-screenings/singin-in-the-rain-cs"
-    },
-    {
-      "id": "siff-downtown|2026-12-13|the-godfather",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-13",
-      "title": "The Godfather",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1972,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather"
-    },
-    {
       "id": "siff-downtown|2026-12-13|the-godfather-part-ii",
       "venue_id": "siff-downtown",
       "date": "2026-12-13",
@@ -1084,19 +1035,13 @@
       "url": "https://www.siff.net/cinema/in-theaters/jawbreaker-a-film-about-anti-cimex"
     },
     {
-      "id": "siff-uptown|2026-12-13|minotaur",
+      "id": "siff-uptown|2026-12-13|club-kid",
       "venue_id": "siff-uptown",
       "date": "2026-12-13",
-      "title": "Minotaur",
+      "title": "Club Kid",
       "showtimes": [
         {
-          "time": "12:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
+          "time": "16:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1105,13 +1050,13 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "Andrey Zvyagintsev"
+        "Jordan Firstman"
       ],
       "year": 2026,
-      "runtime_min": 141,
+      "runtime_min": 122,
       "format": null,
       "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
+      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
     },
     {
       "id": "siff-uptown|2026-12-13|behemoth",
@@ -1119,12 +1064,6 @@
       "date": "2026-12-13",
       "title": "Behemoth!",
       "showtimes": [
-        {
-          "time": "13:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "16:15",
           "ticket_url": null,
@@ -1156,12 +1095,6 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "13:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "16:45",
           "ticket_url": null,
           "note": null,
@@ -1186,13 +1119,13 @@
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
-      "id": "siff-uptown|2026-12-13|club-kid",
+      "id": "siff-uptown|2026-12-13|minotaur",
       "venue_id": "siff-uptown",
       "date": "2026-12-13",
-      "title": "Club Kid",
+      "title": "Minotaur",
       "showtimes": [
         {
-          "time": "16:00",
+          "time": "19:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1201,13 +1134,13 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "Jordan Firstman"
+        "Andrey Zvyagintsev"
       ],
       "year": 2026,
-      "runtime_min": 122,
+      "runtime_min": 141,
       "format": null,
       "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
+      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
     },
     {
       "id": "siff-downtown|2026-12-14|the-godfather-part-ii",
