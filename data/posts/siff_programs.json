@@ -1,6 +1,6 @@
 {
   "source": "siff_programs",
-  "scraped_at": "2026-12-14T07:07:13-08:00",
+  "scraped_at": "2026-12-14T12:34:32-08:00",
   "posts": [
     {
       "id": "siff_programs|/programs-and-events/scorsese-ii",
@@ -216,7 +216,7 @@
       "happening": true,
       "venue_label": "SIFF",
       "next_date": null,
-      "listed": true
+      "listed": false
     },
     {
       "id": "siff_programs|/programs-and-events/holiday-favorites",
