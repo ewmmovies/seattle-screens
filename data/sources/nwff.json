@@ -1,67 +1,7 @@
 {
   "source": "nwff",
-  "scraped_at": "2026-12-13T19:00:06-08:00",
+  "scraped_at": "2026-12-14T01:45:21-08:00",
   "screenings": [
-    {
-      "id": "nwff|2026-12-06|tokyo-godfathers",
-      "venue_id": "nwff",
-      "date": "2026-12-06",
-      "title": "Tokyo Godfathers",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6afb9334f9da7ba2a08793b4",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6afb9334f9da7ba2a08793b4",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Evergreens",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "year": 2003,
-      "runtime_min": 92,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/tokyo-godfathers/"
-    },
-    {
-      "id": "nwff|2026-12-06|zero-patience",
-      "venue_id": "nwff",
-      "date": "2026-12-06",
-      "title": "Zero Patience",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6acd35fd8b82727c5b69a9e6",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6acd35fd8b82727c5b69a9e6",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "John Greyson"
-      ],
-      "year": 1993,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/zero-patience/"
-    },
     {
       "id": "nwff|2026-12-07|the-apple",
       "venue_id": "nwff",
@@ -421,6 +361,54 @@
       "format": null,
       "notes": [],
       "url": "https://nwfilmforum.org/films/trnny-jackass/"
+    },
+    {
+      "id": "nwff|2027-01-04|2026-sundance-film-festival-short-film-tour",
+      "venue_id": "nwff",
+      "date": "2027-01-04",
+      "title": "2026 Sundance Film Festival Short Film Tour",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://nwfilmforum.eventive.org/films/6ad7edf747ee970ebf643e68",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Various"
+      ],
+      "year": 2026,
+      "runtime_min": 99,
+      "format": null,
+      "notes": [],
+      "url": "https://nwfilmforum.org/films/2026-sundance-film-festival-short-film-tour/"
+    },
+    {
+      "id": "nwff|2027-01-04|the-day-she-returns",
+      "venue_id": "nwff",
+      "date": "2027-01-04",
+      "title": "The Day She Returns",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://nwfilmforum.eventive.org/films/6ad6bd8f5e6b0063884daeb7",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hong Sang-soo"
+      ],
+      "year": 2026,
+      "runtime_min": 84,
+      "format": null,
+      "notes": [],
+      "url": "https://nwfilmforum.org/films/the-day-she-returns/"
     }
   ]
 }
