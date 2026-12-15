@@ -1,97 +1,7 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-14T18:55:03-08:00",
+  "scraped_at": "2026-12-15T01:13:32-08:00",
   "screenings": [
-    {
-      "id": "tasveer|2026-12-07|wild-horse-nine",
-      "venue_id": "tasveer",
-      "date": "2026-12-07",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:05",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 117,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
-    },
-    {
-      "id": "tasveer|2026-12-07|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-07",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-12-07|josephine",
-      "venue_id": "tasveer",
-      "date": "2026-12-07",
-      "title": "Josephine",
-      "showtimes": [
-        {
-          "time": "16:55",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Beth de Araújo"
-      ],
-      "year": 2026,
-      "runtime_min": 119,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/josephine/"
-    },
     {
       "id": "tasveer|2026-12-08|wild-horse-nine",
       "venue_id": "tasveer",
@@ -1221,19 +1131,13 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
-      "id": "tasveer|2026-12-19|avengers-doomsday",
+      "id": "tasveer|2026-12-18|elsinore",
       "venue_id": "tasveer",
-      "date": "2026-12-19",
-      "title": "Avengers: Doomsday",
+      "date": "2026-12-18",
+      "title": "Elsinore",
       "showtimes": [
         {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
+          "time": "17:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1242,14 +1146,37 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "Joe Russo",
-        "Anthony Russo"
+        "Simon Stone"
       ],
       "year": 2026,
-      "runtime_min": 151,
+      "runtime_min": 111,
       "format": null,
       "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-18|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-18",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
     },
     {
       "id": "tasveer|2026-12-19|tutu",
@@ -1274,6 +1201,31 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
+    },
+    {
+      "id": "tasveer|2026-12-19|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-19",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
       "id": "tasveer|2026-12-19|minotaur",
@@ -1330,6 +1282,30 @@
       "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
+      "id": "tasveer|2026-12-20|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-20",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "13:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "tasveer|2026-12-20|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-20",
@@ -1359,6 +1335,30 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-20|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-20",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
     },
     {
       "id": "tasveer|2026-12-21|avengers-doomsday",
@@ -1483,6 +1483,78 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
+      "id": "tasveer|2026-12-22|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-22",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-22|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-22",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
+      "id": "tasveer|2026-12-23|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-23",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "15:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "tasveer|2026-12-23|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-23",
@@ -1586,6 +1658,30 @@
       "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
     },
     {
+      "id": "tasveer|2026-12-24|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-24",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
       "id": "tasveer|2026-12-24|minotaur",
       "venue_id": "tasveer",
       "date": "2026-12-24",
@@ -1598,7 +1694,7 @@
           "sold_out": false
         },
         {
-          "time": "19:10",
+          "time": "19:00",
           "ticket_url": null,
           "note": "English subtitles",
           "sold_out": false

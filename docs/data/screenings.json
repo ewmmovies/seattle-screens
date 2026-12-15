@@ -1,416 +1,10 @@
 {
-  "generated_at": "2026-12-14T18:55:24-08:00",
+  "generated_at": "2026-12-15T01:13:55-08:00",
   "range": {
-    "start": "2026-12-07",
-    "end": "2027-01-04"
+    "start": "2026-12-08",
+    "end": "2027-01-05"
   },
   "screenings": [
-    {
-      "id": "beacon|2026-12-07|cinema",
-      "venue_id": "beacon",
-      "date": "2026-12-07",
-      "title": "?????? Cinema",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "????"
-      ],
-      "year": null,
-      "runtime_min": null,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://thebeacon.film/calendar/movie/blindfold"
-    },
-    {
-      "id": "majestic-bay|2026-12-07|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-07",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36913?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36918?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Lawrence"
-      ],
-      "year": 2026,
-      "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-07|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-07",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36914?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 131,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-07|disneys-hexed",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-07",
-      "title": "Disney's Hexed",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36915?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36917?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Fawn Veerasunthorn",
-        "Jason Hand"
-      ],
-      "year": 2026,
-      "runtime_min": 106,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-07|you-can-see-everything",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-07",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "18:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36916?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "nwff|2026-12-07|the-apple",
-      "venue_id": "nwff",
-      "date": "2026-12-07",
-      "title": "The Apple",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6af7ae039dc8428e25a7d8b1",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Snow Day, 1980",
-      "directors": [
-        "Menahem Golan"
-      ],
-      "year": 1980,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/the-apple/"
-    },
-    {
-      "id": "nwff|2026-12-07|tokyo-godfathers",
-      "venue_id": "nwff",
-      "date": "2026-12-07",
-      "title": "Tokyo Godfathers",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6afb9334f9da7ba2a08793b4",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Evergreens",
-      "directors": [
-        "Satoshi Kon"
-      ],
-      "year": 2003,
-      "runtime_min": 92,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/tokyo-godfathers/"
-    },
-    {
-      "id": "siff-downtown|2026-12-07|elsinore",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-07",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-07|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-07",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-07|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-07",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-12-07|damnation",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-07",
-      "title": "Damnation",
-      "showtimes": [
-        {
-          "time": "18:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "SIFF Movie Club",
-      "directors": [
-        "Béla Tarr"
-      ],
-      "year": 1988,
-      "runtime_min": 116,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/siff-movie-club/damnation"
-    },
-    {
-      "id": "siff-uptown|2026-12-07|wild-horse-nine",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-07",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 118,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
-    },
-    {
-      "id": "tasveer|2026-12-07|wild-horse-nine",
-      "venue_id": "tasveer",
-      "date": "2026-12-07",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:05",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 117,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/wild-horse-nine-2/"
-    },
-    {
-      "id": "tasveer|2026-12-07|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-07",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-12-07|josephine",
-      "venue_id": "tasveer",
-      "date": "2026-12-07",
-      "title": "Josephine",
-      "showtimes": [
-        {
-          "time": "16:55",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Beth de Araújo"
-      ],
-      "year": 2026,
-      "runtime_min": 119,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/josephine/"
-    },
     {
       "id": "beacon|2026-12-08|girl-with-hyacinths",
       "venue_id": "beacon",
@@ -5134,6 +4728,54 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
+      "id": "tasveer|2026-12-18|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-18",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-18|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-18",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "beacon|2026-12-19|meet-me-in-st-louis",
       "venue_id": "beacon",
       "date": "2026-12-19",
@@ -5542,37 +5184,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/christmas-pop-up"
     },
     {
-      "id": "tasveer|2026-12-19|avengers-doomsday",
-      "venue_id": "tasveer",
-      "date": "2026-12-19",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
-    },
-    {
       "id": "tasveer|2026-12-19|tutu",
       "venue_id": "tasveer",
       "date": "2026-12-19",
@@ -5595,6 +5206,31 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
+    },
+    {
+      "id": "tasveer|2026-12-19|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-19",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
       "id": "tasveer|2026-12-19|minotaur",
@@ -6038,6 +5674,30 @@
       "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
+      "id": "tasveer|2026-12-20|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-20",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "13:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "tasveer|2026-12-20|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-20",
@@ -6067,6 +5727,30 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-20|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-20",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "16:25",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
     },
     {
       "id": "beacon|2026-12-21|midnight",
@@ -6839,6 +6523,54 @@
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
+      "id": "tasveer|2026-12-22|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-22",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-22|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-22",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "beacon|2026-12-23|meet-me-in-st-louis",
       "venue_id": "beacon",
       "date": "2026-12-23",
@@ -7178,6 +6910,30 @@
       "url": "https://www.siff.net/cinema/in-theaters/minotaur"
     },
     {
+      "id": "tasveer|2026-12-23|club-kid",
+      "venue_id": "tasveer",
+      "date": "2026-12-23",
+      "title": "Club Kid",
+      "showtimes": [
+        {
+          "time": "15:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jordan Firstman"
+      ],
+      "year": 2026,
+      "runtime_min": 122,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
+    },
+    {
       "id": "tasveer|2026-12-23|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-23",
@@ -7327,6 +7083,115 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-black-tavern"
+    },
+    {
+      "id": "majestic-bay|2026-12-24|avengers-doomsday",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-24",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "11:20",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37018?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37016?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37014?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-24|dune-part-three",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-24",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "11:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37019?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:20",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37017?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37015?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-24|dr-seuss-how-the-grinch-stole-christmas",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-24",
+      "title": "Dr. Seuss' How The Grinch Stole Christmas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37022?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37023?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37024?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ron Howard"
+      ],
+      "year": 2000,
+      "runtime_min": 104,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "north-bend|2026-12-24|its-a-wonderful-life",
@@ -7511,6 +7376,30 @@
       "url": "https://www.siff.net/cinema/in-theaters/the-debut"
     },
     {
+      "id": "tasveer|2026-12-24|elsinore",
+      "venue_id": "tasveer",
+      "date": "2026-12-24",
+      "title": "Elsinore",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Simon Stone"
+      ],
+      "year": 2026,
+      "runtime_min": 111,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
       "id": "tasveer|2026-12-24|minotaur",
       "venue_id": "tasveer",
       "date": "2026-12-24",
@@ -7523,7 +7412,7 @@
           "sold_out": false
         },
         {
-          "time": "19:10",
+          "time": "19:00",
           "ticket_url": null,
           "note": "English subtitles",
           "sold_out": false
@@ -7594,6 +7483,115 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "majestic-bay|2026-12-25|avengers-doomsday",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-25",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "11:20",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37025?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37028?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37031?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-25|dune-part-three",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-25",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "11:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37026?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:20",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37029?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37032?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2026-12-25|dr-seuss-how-the-grinch-stole-christmas",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-25",
+      "title": "Dr. Seuss' How The Grinch Stole Christmas",
+      "showtimes": [
+        {
+          "time": "12:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37027?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37030?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37033?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ron Howard"
+      ],
+      "year": 2000,
+      "runtime_min": 104,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "siff-downtown|2026-12-25|dune-part-three",
@@ -9752,6 +9750,126 @@
       "id": "siff-uptown|2027-01-04|werwulf",
       "venue_id": "siff-uptown",
       "date": "2027-01-04",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-downtown|2027-01-05|dune-part-three",
+      "venue_id": "siff-downtown",
+      "date": "2027-01-05",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2027-01-05|all-of-a-sudden",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-05",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 196,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
+    },
+    {
+      "id": "siff-uptown|2027-01-05|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-05",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2027-01-05|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-05",
       "title": "Werwulf",
       "showtimes": [
         {

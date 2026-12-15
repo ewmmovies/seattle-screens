@@ -313,7 +313,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/morvern-callar": {
-    "fetched": "2026-12-08",
+    "fetched": "2026-12-15",
     "data": {
       "directors": [
         "Lynne Ramsay"
@@ -403,7 +403,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/donovan-s-reef": {
-    "fetched": "2026-12-08",
+    "fetched": "2026-12-15",
     "data": {
       "directors": [
         "John Ford"
@@ -473,7 +473,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/ordet": {
-    "fetched": "2026-12-08",
+    "fetched": "2026-12-15",
     "data": {
       "directors": [
         "Carl Theodor Dreyer"
@@ -483,7 +483,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/the-apartment": {
-    "fetched": "2026-12-08",
+    "fetched": "2026-12-15",
     "data": {
       "directors": [
         "Billy Wilder"
