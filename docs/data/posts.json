@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-14T12:34:33-08:00",
+  "generated_at": "2026-12-14T18:55:24-08:00",
   "posts": [
+    {
+      "id": "siff|/media/blog/impact-report-2025",
+      "source": "siff",
+      "source_name": "SIFF",
+      "title": "Impact Report 2025",
+      "url": "https://www.siff.net/media/blog/impact-report-2025",
+      "published": "2026-12-14",
+      "category": "Industry",
+      "summary": "SIFF is pleased to share the 2025 Impact Report and an incredible year of programming, community partnerships, and connections with the local filmmaking community, all thanks to the generosity of our supporters.",
+      "first_seen": "2026-12-14T18:55:21-08:00",
+      "date_label": null,
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": null,
+      "image_fallback": null,
+      "byline": null,
+      "description": null,
+      "months": null,
+      "happening": false,
+      "venue_label": null,
+      "next_date": null,
+      "listed": true
+    },
     {
       "id": "siff|/media/blog/siff-bargaining-update",
       "source": "siff",
@@ -287,7 +311,7 @@
       "happening": false,
       "venue_label": null,
       "next_date": null,
-      "listed": true
+      "listed": false
     },
     {
       "id": "nwff|/news/local-sightings-film-festival-2026-jury-award-winners/",

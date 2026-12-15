@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-14T12:33:48-08:00",
+  "scraped_at": "2026-12-14T18:54:42-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-07|elsinore",
@@ -1997,7 +1997,7 @@
           "sold_out": false
         },
         {
-          "time": "16:10",
+          "time": "16:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -2021,7 +2021,7 @@
       "title": "Minotaur",
       "showtimes": [
         {
-          "time": "19:15",
+          "time": "19:45",
           "ticket_url": null,
           "note": null,
           "sold_out": false

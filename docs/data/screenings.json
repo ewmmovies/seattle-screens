@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T12:34:33-08:00",
+  "generated_at": "2026-12-14T18:55:24-08:00",
   "range": {
     "start": "2026-12-07",
     "end": "2027-01-04"
@@ -3049,30 +3049,6 @@
       "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
     },
     {
-      "id": "beacon|2026-12-14|bluebeards-eighth-wife",
-      "venue_id": "beacon",
-      "date": "2026-12-14",
-      "title": "Bluebeard's Eighth Wife",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife?showtime=TJZ7FKNUBURX5PEXYQ5FNWNO",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ernst Lubitsch"
-      ],
-      "year": 1938,
-      "runtime_min": 80,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/bluebeard-s-eighth-wife"
-    },
-    {
       "id": "beacon|2026-12-14|hardware",
       "venue_id": "beacon",
       "date": "2026-12-14",
@@ -3797,7 +3773,7 @@
         {
           "time": "17:15",
           "ticket_url": null,
-          "note": "Open captions",
+          "note": null,
           "sold_out": false
         }
       ],
@@ -4378,6 +4354,36 @@
       "url": "https://thebeacon.film/calendar/movie/peregrine-falcon"
     },
     {
+      "id": "majestic-bay|2026-12-17|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-17",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36930?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36931?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "majestic-bay|2026-12-17|avengers-doomsday",
       "venue_id": "majestic-bay",
       "date": "2026-12-17",
@@ -4792,6 +4798,42 @@
       "url": "https://thebeacon.film/calendar/movie/detective-bureau-2-3-go-to-hell-bastards"
     },
     {
+      "id": "majestic-bay|2026-12-18|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-18",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36993?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36994?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "21:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36995?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "majestic-bay|2026-12-18|avengers-doomsday",
       "venue_id": "majestic-bay",
       "date": "2026-12-18",
@@ -5138,6 +5180,48 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/vhs-ber-alles-presents"
+    },
+    {
+      "id": "majestic-bay|2026-12-19|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-19",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "10:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36996?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36997?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36998?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "21:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36999?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "majestic-bay|2026-12-19|avengers-doomsday",
@@ -5585,6 +5669,48 @@
       "url": "https://thebeacon.film/calendar/movie/tv-party-the-box-of-delights"
     },
     {
+      "id": "majestic-bay|2026-12-20|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-20",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "10:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37000?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37001?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37002?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "21:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37003?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "majestic-bay|2026-12-20|avengers-doomsday",
       "venue_id": "majestic-bay",
       "date": "2026-12-20",
@@ -5840,7 +5966,7 @@
           "sold_out": false
         },
         {
-          "time": "16:10",
+          "time": "16:00",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -5864,7 +5990,7 @@
       "title": "Minotaur",
       "showtimes": [
         {
-          "time": "19:15",
+          "time": "19:45",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -5989,6 +6115,48 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast"
+    },
+    {
+      "id": "majestic-bay|2026-12-21|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-21",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "10:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37004?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37005?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37006?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "21:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37007?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "majestic-bay|2026-12-21|avengers-doomsday",
@@ -6319,6 +6487,48 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/donovan-s-reef"
+    },
+    {
+      "id": "majestic-bay|2026-12-22|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-22",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "10:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37008?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37009?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37010?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "21:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37011?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "majestic-bay|2026-12-22|avengers-doomsday",
@@ -6675,6 +6885,42 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas"
+    },
+    {
+      "id": "majestic-bay|2026-12-23|the-hunger-games-sunrise-on-the-reaping",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-23",
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "showtimes": [
+        {
+          "time": "10:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37012?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "13:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37013?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:55",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36936?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Francis Lawrence"
+      ],
+      "year": 2026,
+      "runtime_min": 158,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     },
     {
       "id": "majestic-bay|2026-12-23|avengers-doomsday",
