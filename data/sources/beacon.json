@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-15T01:13:04-08:00",
+  "scraped_at": "2026-12-15T22:33:36-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-08|girl-with-hyacinths",
@@ -195,54 +195,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/hardware"
-    },
-    {
-      "id": "beacon|2026-12-15|2046",
-      "venue_id": "beacon",
-      "date": "2026-12-15",
-      "title": "2046",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/2046?showtime=DVLVTX53HKC4QBJBOBM4QKSG",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Wong Kar-wai"
-      ],
-      "year": 2004,
-      "runtime_min": 129,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/2046"
-    },
-    {
-      "id": "beacon|2026-12-15|morvern-callar",
-      "venue_id": "beacon",
-      "date": "2026-12-15",
-      "title": "Morvern Callar",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/morvern-callar?showtime=3MEMTWRLIYWPJPGIEAT725F6",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Lynne Ramsay"
-      ],
-      "year": 2002,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/morvern-callar"
     },
     {
       "id": "beacon|2026-12-16|hardware",

@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-15T01:13:11-08:00",
+  "scraped_at": "2026-12-15T22:33:39-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-08|elsinore",
@@ -968,132 +968,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
-      "id": "siff-downtown|2026-12-15|the-godfather-coda-the-death-of-michael-corleone",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-15",
-      "title": "The Godfather Coda: The Death of Michael Corleone",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1990,
-      "runtime_min": 158,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone"
-    },
-    {
-      "id": "siff-uptown|2026-12-15|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-15",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-12-15|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-15",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-15|cameron-winter-at-carnegie-hall",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-15",
-      "title": "Cameron Winter at Carnegie Hall",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "20:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Paul Thomas Anderson"
-      ],
-      "year": 2026,
-      "runtime_min": 72,
-      "format": "35mm",
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall"
-    },
-    {
-      "id": "siff-uptown|2026-12-15|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-15",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
       "id": "siff-uptown|2026-12-15|behemoth",
       "venue_id": "siff-uptown",
       "date": "2026-12-15",
@@ -1116,6 +990,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/behemoth"
+    },
+    {
+      "id": "siff-uptown|2026-12-15|cameron-winter-at-carnegie-hall",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-15",
+      "title": "Cameron Winter at Carnegie Hall",
+      "showtimes": [
+        {
+          "time": "20:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "year": 2026,
+      "runtime_min": 72,
+      "format": "35mm",
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall"
     },
     {
       "id": "siff-downtown|2026-12-16|the-godfather",
