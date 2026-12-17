@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:27:04-08:00",
+  "generated_at": "2026-12-17T14:49:21-08:00",
   "range": {
     "start": "2026-12-10",
     "end": "2027-01-07"
@@ -6659,6 +6659,30 @@
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
     },
     {
+      "id": "tasveer|2026-12-25|filipinana",
+      "venue_id": "tasveer",
+      "date": "2026-12-25",
+      "title": "Filipiñana",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Rafael Manuel"
+      ],
+      "year": 2026,
+      "runtime_min": 102,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/filipiana/"
+    },
+    {
       "id": "tasveer|2026-12-25|king",
       "venue_id": "tasveer",
       "date": "2026-12-25",
@@ -6964,6 +6988,31 @@
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
     },
     {
+      "id": "tasveer|2026-12-26|once-upon-a-time-in-harlem",
+      "venue_id": "tasveer",
+      "date": "2026-12-26",
+      "title": "Once Upon a Time in Harlem",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "William Greaves",
+        "David Greaves"
+      ],
+      "year": 2026,
+      "runtime_min": 100,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/once-upon-a-time-in-harlem/"
+    },
+    {
       "id": "tasveer|2026-12-26|king",
       "venue_id": "tasveer",
       "date": "2026-12-26",
@@ -7232,7 +7281,7 @@
         {
           "time": "13:00",
           "ticket_url": null,
-          "note": null,
+          "note": "Open captions",
           "sold_out": false
         },
         {
@@ -7263,7 +7312,7 @@
         {
           "time": "13:10",
           "ticket_url": null,
-          "note": null,
+          "note": "Open captions",
           "sold_out": false
         },
         {
@@ -7532,6 +7581,30 @@
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
     },
     {
+      "id": "tasveer|2026-12-28|filipinana",
+      "venue_id": "tasveer",
+      "date": "2026-12-28",
+      "title": "Filipiñana",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Rafael Manuel"
+      ],
+      "year": 2026,
+      "runtime_min": 102,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/filipiana/"
+    },
+    {
       "id": "tasveer|2026-12-28|king",
       "venue_id": "tasveer",
       "date": "2026-12-28",
@@ -7750,7 +7823,7 @@
         {
           "time": "15:40",
           "ticket_url": null,
-          "note": null,
+          "note": "Open captions",
           "sold_out": false
         },
         {
@@ -7781,7 +7854,7 @@
         {
           "time": "15:50",
           "ticket_url": null,
-          "note": null,
+          "note": "Open captions",
           "sold_out": false
         },
         {
@@ -7801,6 +7874,30 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-29|american-doctor",
+      "venue_id": "tasveer",
+      "date": "2026-12-29",
+      "title": "American Doctor",
+      "showtimes": [
+        {
+          "time": "17:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Poh Si Teng"
+      ],
+      "year": 2026,
+      "runtime_min": 93,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/american-doctor/"
     },
     {
       "id": "tasveer|2026-12-29|king",
@@ -8085,6 +8182,30 @@
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
     },
     {
+      "id": "tasveer|2026-12-30|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-30",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
       "id": "tasveer|2026-12-30|avengers-doomsday",
       "venue_id": "tasveer",
       "date": "2026-12-30",
@@ -8114,6 +8235,60 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-30|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-30",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-30|christmas-pop-up",
+      "venue_id": "tasveer",
+      "date": "2026-12-30",
+      "title": "Christmas Pop-Up",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Molly Muse"
+      ],
+      "year": 2026,
+      "runtime_min": 93,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/christmas-pop-up-2026-english-usa/"
     },
     {
       "id": "beacon|2026-12-31|ordet",
@@ -8347,6 +8522,115 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/programs-and-events/holiday-favorites/moulin-rouge-new-years-eve-sing-along"
+    },
+    {
+      "id": "tasveer|2026-12-31|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-31",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "14:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-31|christmas-pop-up",
+      "venue_id": "tasveer",
+      "date": "2026-12-31",
+      "title": "Christmas Pop-Up",
+      "showtimes": [
+        {
+          "time": "14:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Molly Muse"
+      ],
+      "year": 2026,
+      "runtime_min": 93,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/christmas-pop-up-2026-english-usa/"
+    },
+    {
+      "id": "tasveer|2026-12-31|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-31",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "14:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "17:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-31|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-31",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
     },
     {
       "id": "north-bend|2027-01-01|rise-of-the-guardians",

@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-17T10:27:04-08:00",
+  "generated_at": "2026-12-17T14:49:21-08:00",
   "posts": [
+    {
+      "id": "siff|/media/blog/bargaining-progress-and-commitment-to-a-fair-and-sustainable-agreement",
+      "source": "siff",
+      "source_name": "SIFF",
+      "title": "Bargaining Progress and Commitment to a Fair and Sustainable Agreement",
+      "url": "https://www.siff.net/media/blog/bargaining-progress-and-commitment-to-a-fair-and-sustainable-agreement",
+      "published": "2026-12-17",
+      "category": "",
+      "summary": "An update on bargaining progress.",
+      "first_seen": "2026-12-17T14:49:19-08:00",
+      "date_label": null,
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": null,
+      "image_fallback": null,
+      "byline": null,
+      "description": null,
+      "months": null,
+      "happening": false,
+      "venue_label": null,
+      "next_date": null,
+      "listed": true
+    },
     {
       "id": "siff|/media/blog/impact-report-2025",
       "source": "siff",
@@ -287,7 +311,7 @@
       "happening": false,
       "venue_label": null,
       "next_date": null,
-      "listed": true
+      "listed": false
     },
     {
       "id": "siff|/media/blog/film-notes-le-bonheur-(happiness-1965)",
