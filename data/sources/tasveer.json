@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-16T16:57:03-08:00",
+  "scraped_at": "2026-12-16T23:18:28-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-09|wild-horse-nine",
@@ -1758,6 +1758,462 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2026-12-25|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-25",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-25|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-25",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-25|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-25",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2026-12-26|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-26",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-26|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-26",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-26|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-26",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2026-12-27|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-27",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-27|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-27",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "13:10",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-27|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-27",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2026-12-28|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-28",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-28|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-28",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-28|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-28",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2026-12-29|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-29",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2026-12-29|the-debut",
+      "venue_id": "tasveer",
+      "date": "2026-12-29",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-29|king",
+      "venue_id": "tasveer",
+      "date": "2026-12-29",
+      "title": "King",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Siddharth Anand"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2026-12-30|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-30",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     }
   ]
 }
