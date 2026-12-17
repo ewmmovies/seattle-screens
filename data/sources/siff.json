@@ -1,135 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-16T23:18:07-08:00",
+  "scraped_at": "2026-12-17T10:26:20-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-12-09|elsinore",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-09",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-09|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-09",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-09|wild-horse-nine",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-09",
-      "title": "Wild Horse Nine",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Martin McDonagh"
-      ],
-      "year": 2026,
-      "runtime_min": 118,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/wild-horse-nine"
-    },
-    {
-      "id": "siff-uptown|2026-12-09|mountains-on-stage-winter-edition-2026",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-09",
-      "title": "Mountains on Stage - Winter Edition 2026",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "195 min. (including 10 min intermission)"
-      ],
-      "year": 2026,
-      "runtime_min": null,
-      "format": null,
-      "notes": [
-        "SIFF year-round passes and vouchers are not valid for this screening."
-      ],
-      "url": "https://www.siff.net/cinema/in-theaters/mountains-on-stage-winter-edition-2026"
-    },
-    {
-      "id": "siff-uptown|2026-12-09|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-09",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
     {
       "id": "siff-downtown|2026-12-10|elsinore",
       "venue_id": "siff-downtown",
@@ -3893,6 +3765,144 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-downtown|2027-01-07|dune-part-three",
+      "venue_id": "siff-downtown",
+      "date": "2027-01-07",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 150,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
+    },
+    {
+      "id": "siff-uptown|2027-01-07|all-of-a-sudden",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-07",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 196,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
+    },
+    {
+      "id": "siff-uptown|2027-01-07|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-07",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2027-01-07|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-07",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-uptown|2027-01-07|artificial",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-07",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadanigno"
+      ],
+      "year": 2026,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/artificial"
     }
   ]
 }
