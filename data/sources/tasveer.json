@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-17T14:48:52-08:00",
+  "scraped_at": "2026-12-17T22:35:14-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-10|club-kid",
@@ -1948,6 +1948,30 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2026-12-27|i-love-boosters",
+      "venue_id": "tasveer",
+      "date": "2026-12-27",
+      "title": "I Love Boosters",
+      "showtimes": [
+        {
+          "time": "14:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Boots Riley"
+      ],
+      "year": 2026,
+      "runtime_min": 113,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/i-love-boosters/"
     },
     {
       "id": "tasveer|2026-12-27|king",

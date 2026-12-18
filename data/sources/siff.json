@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-17T14:48:30-08:00",
+  "scraped_at": "2026-12-17T22:34:52-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-10|elsinore",
@@ -737,12 +737,6 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:30",
           "ticket_url": null,
           "note": null,
@@ -759,84 +753,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
-    },
-    {
-      "id": "siff-uptown|2026-12-17|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-17",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-17|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-17",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-17|cameron-winter-at-carnegie-hall",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-17",
-      "title": "Cameron Winter at Carnegie Hall",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "20:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Paul Thomas Anderson"
-      ],
-      "year": 2026,
-      "runtime_min": 72,
-      "format": "35mm",
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall"
     },
     {
       "id": "siff-uptown|2026-12-17|all-of-a-sudden",
@@ -885,6 +801,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/behemoth"
+    },
+    {
+      "id": "siff-uptown|2026-12-17|cameron-winter-at-carnegie-hall",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-17",
+      "title": "Cameron Winter at Carnegie Hall",
+      "showtimes": [
+        {
+          "time": "20:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Paul Thomas Anderson"
+      ],
+      "year": 2026,
+      "runtime_min": 72,
+      "format": "35mm",
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall"
     },
     {
       "id": "siff-downtown|2026-12-18|dune-part-three",
@@ -1298,7 +1238,7 @@
           "sold_out": false
         },
         {
-          "time": "19:45",
+          "time": "19:15",
           "ticket_url": null,
           "note": null,
           "sold_out": false
@@ -1880,7 +1820,7 @@
       "title": "Elsinore",
       "showtimes": [
         {
-          "time": "13:30",
+          "time": "13:15",
           "ticket_url": null,
           "note": null,
           "sold_out": false
