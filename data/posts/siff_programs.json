@@ -1,7 +1,31 @@
 {
   "source": "siff_programs",
-  "scraped_at": "2026-12-18T05:53:04-08:00",
+  "scraped_at": "2026-12-18T14:48:03-08:00",
   "posts": [
+    {
+      "id": "siff_programs|/nffty",
+      "source": "siff_programs",
+      "source_name": "SIFF",
+      "title": "National Film Festival for Talented Youth (NFFTY)",
+      "url": "https://www.siff.net/nffty",
+      "published": null,
+      "category": "Festival",
+      "summary": "",
+      "first_seen": "2026-12-18T14:48:03-08:00",
+      "date_label": null,
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": "https://www.siff.net/images/FESTIVAL/NFFTY/CIN_NFFTY27Promo_1600x900.png",
+      "image_fallback": null,
+      "byline": "The National Film Festival for Talented Youth (NFFTY) was founded by three Seattle teenagers in 2007, and has grown into the world’s largest film festival for emerging directors.",
+      "description": null,
+      "months": null,
+      "happening": true,
+      "venue_label": "SIFF",
+      "next_date": null,
+      "listed": true
+    },
     {
       "id": "siff_programs|/programs-and-events/scorsese-ii",
       "source": "siff_programs",
@@ -96,7 +120,7 @@
       "happening": true,
       "venue_label": "SIFF",
       "next_date": null,
-      "listed": true
+      "listed": false
     },
     {
       "id": "siff_programs|/programs-and-events/scarecrowber-2026",
