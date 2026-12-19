@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-19T09:39:34-08:00",
+  "scraped_at": "2026-12-19T14:07:29-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-12-13|warren-millers-days-off",
@@ -45,28 +45,6 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm"
-    },
-    {
-      "id": "north-bend|2026-12-19|the-polar-express",
-      "venue_id": "north-bend",
-      "date": "2026-12-19",
-      "title": "The Polar Express",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Movie Series",
-      "directors": [],
-      "year": 2004,
-      "runtime_min": 99,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-polar-express-saturday-dec-19th-11am"
     },
     {
       "id": "north-bend|2026-12-19|avengers-doomsday",
