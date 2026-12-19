@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-18T14:47:42-08:00",
+  "scraped_at": "2026-12-18T22:11:52-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-11|elsinore",
@@ -1244,37 +1244,6 @@
       "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
     },
     {
-      "id": "tasveer|2026-12-22|avengers-doomsday",
-      "venue_id": "tasveer",
-      "date": "2026-12-22",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "16:25",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
-    },
-    {
       "id": "tasveer|2026-12-22|elsinore",
       "venue_id": "tasveer",
       "date": "2026-12-22",
@@ -1297,6 +1266,31 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/elsinore/"
+    },
+    {
+      "id": "tasveer|2026-12-22|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2026-12-22",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
     },
     {
       "id": "tasveer|2026-12-22|club-kid",
@@ -1620,28 +1614,28 @@
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
     },
     {
-      "id": "tasveer|2026-12-25|filipinana",
+      "id": "tasveer|2026-12-25|the-cycle-of-love",
       "venue_id": "tasveer",
       "date": "2026-12-25",
-      "title": "Filipiñana",
+      "title": "The Cycle of Love",
       "showtimes": [
         {
           "time": "17:00",
           "ticket_url": null,
-          "note": "English subtitles",
+          "note": null,
           "sold_out": false
         }
       ],
       "kind": "film",
       "series": null,
       "directors": [
-        "Rafael Manuel"
+        "Orlando von Einsiedel"
       ],
       "year": 2026,
-      "runtime_min": 102,
+      "runtime_min": 98,
       "format": null,
       "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/filipiana/"
+      "url": "https://filmcenter.tasveer.org/movie/the-cycle-of-love/"
     },
     {
       "id": "tasveer|2026-12-25|king",
@@ -2321,6 +2315,601 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/king/"
+    },
+    {
+      "id": "tasveer|2027-01-01|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-01",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-01|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-01",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-01|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-01",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-02|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-02",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-02|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-02",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-02|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-02",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-03|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-03",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "13:20",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-03|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-03",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "13:35",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-03|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-03",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-04|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-04",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-04|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-04",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-04|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-04",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-05|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-05",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-05|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-05",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-05|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-05",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-06|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-06",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-06|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-06",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-06|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-06",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-07|avengers-doomsday",
+      "venue_id": "tasveer",
+      "date": "2027-01-07",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:05",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
+    },
+    {
+      "id": "tasveer|2027-01-07|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-07",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-07|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-07",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
     }
   ]
 }
