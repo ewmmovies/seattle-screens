@@ -1,133 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-18T22:11:30-08:00",
+  "scraped_at": "2026-12-19T05:14:45-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-12-11|the-godfather",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-11",
-      "title": "The Godfather",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1972,
-      "runtime_min": 175,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather"
-    },
-    {
-      "id": "siff-uptown|2026-12-11|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-11",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
-    {
-      "id": "siff-uptown|2026-12-11|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-11",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-11|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-11",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-11|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-11",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
     {
       "id": "siff-downtown|2026-12-12|the-godfather-part-ii",
       "venue_id": "siff-downtown",
@@ -3766,6 +3640,162 @@
       "date": "2027-01-08",
       "title": "Werwulf",
       "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-film-center|2027-01-09|part-ii-exile-chapters-1-3",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-09",
+      "title": "Part II - Exile (Chapters 1-3)",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "My Undesirable Friends",
+      "directors": [
+        "Julia Loktev"
+      ],
+      "year": 2026,
+      "runtime_min": 191,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/my-undesirable-friends-part-ii-exile/my-undesirable-friends-part-ii-exile-(chapters-1-3)"
+    },
+    {
+      "id": "siff-film-center|2027-01-09|part-ii-exile-chapters-4-5",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-09",
+      "title": "Part II - Exile (Chapters 4-5)",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "My Undesirable Friends",
+      "directors": [
+        "Julia Loktev"
+      ],
+      "year": 2026,
+      "runtime_min": 164,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/my-undesirable-friends-part-ii-exile/my-undesirable-friends-part-ii-exile-(chapters-4-5)"
+    },
+    {
+      "id": "siff-uptown|2027-01-09|artificial",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-09",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadanigno"
+      ],
+      "year": 2026,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/artificial"
+    },
+    {
+      "id": "siff-uptown|2027-01-09|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-09",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "13:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2027-01-09|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-09",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
         {
           "time": "16:30",
           "ticket_url": null,
