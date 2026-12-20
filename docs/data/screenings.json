@@ -1,518 +1,10 @@
 {
-  "generated_at": "2026-12-19T22:19:34-08:00",
+  "generated_at": "2026-12-20T05:19:35-08:00",
   "range": {
-    "start": "2026-12-12",
-    "end": "2027-01-09"
+    "start": "2026-12-13",
+    "end": "2027-01-10"
   },
   "screenings": [
-    {
-      "id": "beacon|2026-12-12|goodbye-20th-century",
-      "venue_id": "beacon",
-      "date": "2026-12-12",
-      "title": "Goodbye, 20Th Century!",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/goodbye-20th-century?showtime=YAJLRGV6NNZS2XLIIKRUC5DX",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Darko Mitrevski",
-        "Aleksandar Popovski"
-      ],
-      "year": 1998,
-      "runtime_min": 83,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/goodbye-20th-century"
-    },
-    {
-      "id": "beacon|2026-12-12|secs-fest-presents-marquis",
-      "venue_id": "beacon",
-      "date": "2026-12-12",
-      "title": "Secs Fest Presents Marquis",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis?showtime=YI4WY65SMEK5ID7J7AAVEKRQ",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Henri Xhonneux"
-      ],
-      "year": 1989,
-      "runtime_min": 83,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis"
-    },
-    {
-      "id": "majestic-bay|2026-12-12|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-12",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36962?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36963?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Lawrence"
-      ],
-      "year": 2026,
-      "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-12|wildwood",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-12",
-      "title": "Wildwood",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36968?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Travis Knight"
-      ],
-      "year": 2026,
-      "runtime_min": 132,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-12|i-play-rocky",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-12",
-      "title": "I Play Rocky",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36965?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36966?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Peter Farrelly"
-      ],
-      "year": 2026,
-      "runtime_min": 128,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-12|you-can-see-everything",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-12",
-      "title": "You Can See Everything",
-      "showtimes": [
-        {
-          "time": "18:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36969?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nathan Fielder",
-        "Lance Oppenheim"
-      ],
-      "year": 2026,
-      "runtime_min": 174,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "nwff|2026-12-12|xanadu",
-      "venue_id": "nwff",
-      "date": "2026-12-12",
-      "title": "Xanadu",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6af7af4732e78760b9fb8b75",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Snow Day, 1980",
-      "directors": [
-        "Robert Greenwald"
-      ],
-      "year": 1980,
-      "runtime_min": 96,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/xanadu/"
-    },
-    {
-      "id": "nwff|2026-12-12|castration-movie-3-5-year-of-the-hyaena",
-      "venue_id": "nwff",
-      "date": "2026-12-12",
-      "title": "Castration Movie ⅗ Year of the Hyaena",
-      "showtimes": [
-        {
-          "time": "15:00",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6aee46dbcd402002ac9f99e6",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Louise Weard"
-      ],
-      "year": 2026,
-      "runtime_min": 311,
-      "format": null,
-      "notes": [
-        "Visiting artist"
-      ],
-      "url": "https://nwfilmforum.org/films/castration-movie-year-of-the-hyaena/"
-    },
-    {
-      "id": "nwff|2026-12-12|cant-stop-the-music",
-      "venue_id": "nwff",
-      "date": "2026-12-12",
-      "title": "Can't Stop The Music",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6af7ad70a8a147c738efb6ab",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Snow Day, 1980",
-      "directors": [
-        "Nancy Walker"
-      ],
-      "year": 1980,
-      "runtime_min": 124,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/cant-stop-the-music/"
-    },
-    {
-      "id": "nwff|2026-12-12|the-apple",
-      "venue_id": "nwff",
-      "date": "2026-12-12",
-      "title": "The Apple",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://nwfilmforum.eventive.org/films/6af7ae039dc8428e25a7d8b1",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Snow Day, 1980",
-      "directors": [
-        "Menahem Golan"
-      ],
-      "year": 1980,
-      "runtime_min": 97,
-      "format": null,
-      "notes": [],
-      "url": "https://nwfilmforum.org/films/the-apple/"
-    },
-    {
-      "id": "siff-downtown|2026-12-12|the-godfather-part-ii",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-12",
-      "title": "The Godfather Part II",
-      "showtimes": [
-        {
-          "time": "15:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1974,
-      "runtime_min": 200,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii"
-    },
-    {
-      "id": "siff-downtown|2026-12-12|the-godfather-coda-the-death-of-michael-corleone",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-12",
-      "title": "The Godfather Coda: The Death of Michael Corleone",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1990,
-      "runtime_min": 158,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-coda-the-death-of-michael-corleone"
-    },
-    {
-      "id": "siff-uptown|2026-12-12|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-12",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-12|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-12",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
-    {
-      "id": "siff-uptown|2026-12-12|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-12",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-12|the-debut",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-12",
-      "title": "The Debut",
-      "showtimes": [
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jesse Eisenberg"
-      ],
-      "year": 2026,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
-    },
-    {
-      "id": "tasveer|2026-12-12|elsinore",
-      "venue_id": "tasveer",
-      "date": "2026-12-12",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "17:05",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
-    },
-    {
-      "id": "tasveer|2026-12-12|soul-patrol",
-      "venue_id": "tasveer",
-      "date": "2026-12-12",
-      "title": "Soul Patrol",
-      "showtimes": [
-        {
-          "time": "17:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "J.M. Harper"
-      ],
-      "year": 2026,
-      "runtime_min": 100,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/"
-    },
-    {
-      "id": "tasveer|2026-12-12|ramayana-rise-of-a-legend",
-      "venue_id": "tasveer",
-      "date": "2026-12-12",
-      "title": "Ramayana: Rise of a Legend",
-      "showtimes": [
-        {
-          "time": "18:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nitesh Tiwari"
-      ],
-      "year": 2026,
-      "runtime_min": 168,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
-    },
-    {
-      "id": "tasveer|2026-12-12|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-12",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
     {
       "id": "majestic-bay|2026-12-13|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "majestic-bay",
@@ -5795,8 +5287,8 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "David Greaves",
-        "William Greaves"
+        "William Greaves",
+        "David Greaves"
       ],
       "year": 2026,
       "runtime_min": 100,
@@ -10551,6 +10043,114 @@
       "id": "siff-uptown|2027-01-09|werwulf",
       "venue_id": "siff-uptown",
       "date": "2027-01-09",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-uptown|2027-01-10|artificial",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-10",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadanigno"
+      ],
+      "year": 2026,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/artificial"
+    },
+    {
+      "id": "siff-uptown|2027-01-10|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-10",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "13:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2027-01-10|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-10",
       "title": "Werwulf",
       "showtimes": [
         {

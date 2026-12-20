@@ -1,56 +1,7 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-19T22:18:37-08:00",
+  "scraped_at": "2026-12-20T05:18:35-08:00",
   "screenings": [
-    {
-      "id": "beacon|2026-12-12|goodbye-20th-century",
-      "venue_id": "beacon",
-      "date": "2026-12-12",
-      "title": "Goodbye, 20Th Century!",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/goodbye-20th-century?showtime=YAJLRGV6NNZS2XLIIKRUC5DX",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Darko Mitrevski",
-        "Aleksandar Popovski"
-      ],
-      "year": 1998,
-      "runtime_min": 83,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/goodbye-20th-century"
-    },
-    {
-      "id": "beacon|2026-12-12|secs-fest-presents-marquis",
-      "venue_id": "beacon",
-      "date": "2026-12-12",
-      "title": "Secs Fest Presents Marquis",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis?showtime=YI4WY65SMEK5ID7J7AAVEKRQ",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Henri Xhonneux"
-      ],
-      "year": 1989,
-      "runtime_min": 83,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/secs-fest-presents-marquis"
-    },
     {
       "id": "beacon|2026-12-14|hardware",
       "venue_id": "beacon",

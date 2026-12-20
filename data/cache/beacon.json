@@ -373,7 +373,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/midnight": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-20",
     "data": {
       "directors": [
         "Mitchell Leisen"
@@ -383,7 +383,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/tv-party-the-box-of-delights": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-20",
     "data": {
       "directors": [
         "Renny Rye"
@@ -453,7 +453,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/11-x-14": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-20",
     "data": {
       "directors": [
         "James Benning"
@@ -463,7 +463,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/the-palm-beach-story": {
-    "fetched": "2026-12-13",
+    "fetched": "2026-12-20",
     "data": {
       "directors": [
         "Preston Sturges"
