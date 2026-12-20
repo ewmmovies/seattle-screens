@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-20T05:18:35-08:00",
+  "scraped_at": "2026-12-20T14:23:34-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-14|hardware",
@@ -25,30 +25,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/hardware"
-    },
-    {
-      "id": "beacon|2026-12-20|midnight",
-      "venue_id": "beacon",
-      "date": "2026-12-20",
-      "title": "Midnight",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/midnight?showtime=DHION2QLDEPART6IRQSBQ2XC",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Mitchell Leisen"
-      ],
-      "year": 1939,
-      "runtime_min": 94,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/midnight"
     },
     {
       "id": "beacon|2026-12-20|tv-party-the-box-of-delights",

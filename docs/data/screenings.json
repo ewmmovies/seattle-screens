@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T05:19:35-08:00",
+  "generated_at": "2026-12-20T14:24:27-08:00",
   "range": {
     "start": "2026-12-13",
     "end": "2027-01-10"
@@ -2234,30 +2234,6 @@
       "url": "https://filmcenter.tasveer.org/movie/elsinore/"
     },
     {
-      "id": "beacon|2026-12-20|midnight",
-      "venue_id": "beacon",
-      "date": "2026-12-20",
-      "title": "Midnight",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/midnight?showtime=DHION2QLDEPART6IRQSBQ2XC",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Mitchell Leisen"
-      ],
-      "year": 1939,
-      "runtime_min": 94,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/midnight"
-    },
-    {
       "id": "beacon|2026-12-20|tv-party-the-box-of-delights",
       "venue_id": "beacon",
       "date": "2026-12-20",
@@ -2407,28 +2383,6 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "north-bend|2026-12-20|love-war-the-holiday",
-      "venue_id": "north-bend",
-      "date": "2026-12-20",
-      "title": "♡Love & War☆ The Holiday",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-holiday-2026",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Movie Series",
-      "directors": [],
-      "year": 2006,
-      "runtime_min": 131,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-holiday-2026"
     },
     {
       "id": "north-bend|2026-12-20|avengers-doomsday",

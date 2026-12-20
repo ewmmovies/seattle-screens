@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-20T05:18:41-08:00",
+  "scraped_at": "2026-12-20T14:23:36-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-12-13|warren-millers-days-off",
@@ -45,28 +45,6 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm"
-    },
-    {
-      "id": "north-bend|2026-12-20|love-war-the-holiday",
-      "venue_id": "north-bend",
-      "date": "2026-12-20",
-      "title": "♡Love & War☆ The Holiday",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/the-holiday-2026",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Movie Series",
-      "directors": [],
-      "year": 2006,
-      "runtime_min": 131,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/the-holiday-2026"
     },
     {
       "id": "north-bend|2026-12-20|avengers-doomsday",
