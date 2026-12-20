@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-19T14:07:27-08:00",
+  "scraped_at": "2026-12-19T22:18:37-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-12|goodbye-20th-century",
@@ -74,54 +74,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/hardware"
-    },
-    {
-      "id": "beacon|2026-12-19|meet-me-in-st-louis",
-      "venue_id": "beacon",
-      "date": "2026-12-19",
-      "title": "Meet Me in St. Louis",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis?showtime=6CNJGEUNVXFPRNLQYQOOQWCJ",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Vincente Minnelli"
-      ],
-      "year": 1944,
-      "runtime_min": 113,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis"
-    },
-    {
-      "id": "beacon|2026-12-19|vhs-uber-alles-presents",
-      "venue_id": "beacon",
-      "date": "2026-12-19",
-      "title": "Vhs Über Alles Presents",
-      "showtimes": [
-        {
-          "time": "22:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/vhs-ber-alles-presents?showtime=2IXCOYFPVTAF6EY33UEJKB6F",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "???"
-      ],
-      "year": 1989,
-      "runtime_min": 89,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/vhs-ber-alles-presents"
     },
     {
       "id": "beacon|2026-12-20|midnight",
