@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T23:16:59-08:00",
+  "generated_at": "2026-12-21T08:56:11-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -37,6 +37,18 @@
       "description": "",
       "months": "",
       "image": "https://www.siff.net/images/CINEMA/2025/Film%20Jun-Dec/CIN_HolidayFavorites25_960x520.jpg",
+      "image_fallback": null
+    },
+    {
+      "title": "Movie Club",
+      "url": "https://www.siff.net/programs-and-events/siff-movie-club",
+      "venue": "SIFF",
+      "kind": "Program",
+      "when": "Next: Jan 11",
+      "byline": "A monthly meet-up with fellow movie-lovers for classic flicks followed by lively discussion.",
+      "description": "",
+      "months": "",
+      "image": "https://www.siff.net/images/Generic_Images/CIN_MovieClubGen_960x520.jpg",
       "image_fallback": null
     }
   ]

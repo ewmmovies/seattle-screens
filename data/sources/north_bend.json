@@ -1,29 +1,7 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-20T23:16:07-08:00",
+  "scraped_at": "2026-12-21T08:55:22-08:00",
   "screenings": [
-    {
-      "id": "north-bend|2026-12-13|warren-millers-days-off",
-      "venue_id": "north-bend",
-      "date": "2026-12-13",
-      "title": "Warren Miller's Days Off",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/warren-millers-days-off-sunday-dec-13th-7pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Mountain Film Festival",
-      "directors": [],
-      "year": null,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/warren-millers-days-off-sunday-dec-13th-7pm"
-    },
     {
       "id": "north-bend|2026-12-17|sneak-peek-avengers-doomsday",
       "venue_id": "north-bend",
