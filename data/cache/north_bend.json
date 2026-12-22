@@ -493,5 +493,14 @@
       "year": 2012,
       "runtime_min": 97
     }
+  },
+  "https://tix.northbendtheatre.com/event/a-simple-machine-screening--qa-with-filmmaker": {
+    "fetched": "2026-12-22",
+    "data": {
+      "date": "2027-01-29",
+      "time": "19:00",
+      "year": null,
+      "runtime_min": null
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:00:20-08:00",
+  "generated_at": "2026-12-22T15:50:50-08:00",
   "range": {
     "start": "2026-12-15",
     "end": "2027-01-12"
@@ -2163,30 +2163,6 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "north-bend|2026-12-22|christmas-classics",
-      "venue_id": "north-bend",
-      "date": "2026-12-22",
-      "title": "Christmas Classics",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Free Matinees Sponsored By Si View Parks",
-      "directors": [],
-      "year": 1970,
-      "runtime_min": 51,
-      "format": null,
-      "notes": [
-        "Free admission"
-      ],
-      "url": "https://tix.northbendtheatre.com/event/christmas-classics-tuesday-dec-22nd-11am"
     },
     {
       "id": "siff-downtown|2026-12-22|dune-part-three",
