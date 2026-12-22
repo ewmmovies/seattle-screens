@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:56:11-08:00",
+  "generated_at": "2026-12-21T17:25:11-08:00",
   "range": {
     "start": "2026-12-14",
     "end": "2027-01-11"
@@ -1995,30 +1995,6 @@
       "url": "https://filmcenter.tasveer.org/movie/elsinore/"
     },
     {
-      "id": "beacon|2026-12-21|midnight",
-      "venue_id": "beacon",
-      "date": "2026-12-21",
-      "title": "Midnight",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/midnight?showtime=5PSMFNYCKVGIDK5W3GIRONQS",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Mitchell Leisen"
-      ],
-      "year": 1939,
-      "runtime_min": 94,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/midnight"
-    },
-    {
       "id": "beacon|2026-12-21|the-day-of-the-beast",
       "venue_id": "beacon",
       "date": "2026-12-21",
@@ -2168,28 +2144,6 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "north-bend|2026-12-21|gremlins",
-      "venue_id": "north-bend",
-      "date": "2026-12-21",
-      "title": "Gremlins",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Movie Series",
-      "directors": [],
-      "year": 1984,
-      "runtime_min": 106,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/gremlins-monday-dec-21st-11am"
     },
     {
       "id": "siff-downtown|2026-12-21|dune-part-three",
@@ -2886,9 +2840,9 @@
       "showtimes": [
         {
           "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas?showtime=YBQ4T6DDNLVWFDKYZGOLUOWE",
+          "ticket_url": null,
           "note": null,
-          "sold_out": false
+          "sold_out": true
         }
       ],
       "kind": "film",
