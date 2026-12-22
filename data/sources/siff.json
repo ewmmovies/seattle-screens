@@ -1,151 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-21T17:24:23-08:00",
+  "scraped_at": "2026-12-22T06:59:31-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-12-14|the-godfather-part-ii",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-14",
-      "title": "The Godfather Part II",
-      "showtimes": [
-        {
-          "time": "18:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Ford Coppola"
-      ],
-      "year": 1974,
-      "runtime_min": 200,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/the-godfather-trilogy/the-godfather-part-ii"
-    },
-    {
-      "id": "siff-uptown|2026-12-14|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-14",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
-    {
-      "id": "siff-uptown|2026-12-14|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-14",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-14|the-muppet-christmas-carol",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-14",
-      "title": "The Muppet Christmas Carol",
-      "showtimes": [
-        {
-          "time": "18:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Favorites",
-      "directors": [
-        "Brian Henson"
-      ],
-      "year": 1992,
-      "runtime_min": 85,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/programs-and-events/holiday-favorites/the-muppet-christmas-carol"
-    },
-    {
-      "id": "siff-uptown|2026-12-14|club-kid",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-14",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/club-kid"
-    },
-    {
-      "id": "siff-uptown|2026-12-14|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-14",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
     {
       "id": "siff-uptown|2026-12-15|behemoth",
       "venue_id": "siff-uptown",
@@ -3478,6 +3334,96 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/programs-and-events/siff-movie-club/20000-species-of-bees"
+    },
+    {
+      "id": "siff-uptown|2027-01-12|artificial",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-12",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadanigno"
+      ],
+      "year": 2026,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/artificial"
+    },
+    {
+      "id": "siff-uptown|2027-01-12|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-12",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2027-01-12|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-12",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
     }
   ]
 }

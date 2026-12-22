@@ -1,109 +1,7 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-21T17:24:44-08:00",
+  "scraped_at": "2026-12-22T06:59:52-08:00",
   "screenings": [
-    {
-      "id": "tasveer|2026-12-14|elsinore",
-      "venue_id": "tasveer",
-      "date": "2026-12-14",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "17:05",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
-    },
-    {
-      "id": "tasveer|2026-12-14|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-14",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "17:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-12-14|ramayana-rise-of-a-legend",
-      "venue_id": "tasveer",
-      "date": "2026-12-14",
-      "title": "Ramayana: Rise of a Legend",
-      "showtimes": [
-        {
-          "time": "18:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Nitesh Tiwari"
-      ],
-      "year": 2026,
-      "runtime_min": 168,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/ramayana-rise-of-a-legend-2026-india-english/"
-    },
-    {
-      "id": "tasveer|2026-12-14|soul-patrol",
-      "venue_id": "tasveer",
-      "date": "2026-12-14",
-      "title": "Soul Patrol",
-      "showtimes": [
-        {
-          "time": "20:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "J.M. Harper"
-      ],
-      "year": 2026,
-      "runtime_min": 100,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/soul-patrol-2026-us-english/"
-    },
     {
       "id": "tasveer|2026-12-15|elsinore",
       "venue_id": "tasveer",
@@ -1432,8 +1330,8 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "David Greaves",
-        "William Greaves"
+        "William Greaves",
+        "David Greaves"
       ],
       "year": 2026,
       "runtime_min": 100,
