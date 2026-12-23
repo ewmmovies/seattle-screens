@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:56:42-08:00",
+  "generated_at": "2026-12-23T15:44:25-08:00",
   "range": {
     "start": "2026-12-16",
     "end": "2027-01-13"
@@ -2128,28 +2128,6 @@
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "north-bend|2026-12-23|little-women",
-      "venue_id": "north-bend",
-      "date": "2026-12-23",
-      "title": "Little Women",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Movie Series",
-      "directors": [],
-      "year": 2019,
-      "runtime_min": 135,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/little-women-wednesday-dec-23rd-11am"
     },
     {
       "id": "north-bend|2026-12-23|avengers-doomsday",
