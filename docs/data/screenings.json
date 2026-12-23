@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:50:50-08:00",
+  "generated_at": "2026-12-22T23:15:29-08:00",
   "range": {
     "start": "2026-12-15",
     "end": "2027-01-12"
@@ -2014,47 +2014,11 @@
       "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
     },
     {
-      "id": "beacon|2026-12-22|donovans-reef",
-      "venue_id": "beacon",
-      "date": "2026-12-22",
-      "title": "Donovan's Reef",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/donovan-s-reef?showtime=CPLZSHALGYE7U7ZWF4CYJLRI",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "John Ford"
-      ],
-      "year": 1963,
-      "runtime_min": 109,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/donovan-s-reef"
-    },
-    {
       "id": "majestic-bay|2026-12-22|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "majestic-bay",
       "date": "2026-12-22",
       "title": "The Hunger Games: Sunrise on the Reaping",
       "showtimes": [
-        {
-          "time": "10:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37008?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "13:55",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37009?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "17:55",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37010?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
@@ -2085,18 +2049,6 @@
       "date": "2026-12-22",
       "title": "Avengers: Doomsday",
       "showtimes": [
-        {
-          "time": "10:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36704?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36705?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "18:15",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36706?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
@@ -2129,18 +2081,6 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "10:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36701?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:35",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36702?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "18:35",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36703?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -2165,47 +2105,11 @@
       "url": "https://www.majesticbay.com/"
     },
     {
-      "id": "siff-downtown|2026-12-22|dune-part-three",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-22",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 150,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
-    },
-    {
       "id": "siff-uptown|2026-12-22|all-of-a-sudden",
       "venue_id": "siff-uptown",
       "date": "2026-12-22",
       "title": "All of a Sudden",
       "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "19:00",
           "ticket_url": null,
@@ -2223,84 +2127,6 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
-    {
-      "id": "siff-uptown|2026-12-22|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-22",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
-    {
-      "id": "siff-uptown|2026-12-22|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-22",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
-    {
-      "id": "siff-uptown|2026-12-22|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-22",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
     },
     {
       "id": "tasveer|2026-12-22|minotaur",

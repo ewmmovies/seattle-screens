@@ -1,6 +1,6 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-22T15:49:59-08:00",
+  "scraped_at": "2026-12-22T23:14:39-08:00",
   "screenings": [
     {
       "id": "majestic-bay|2026-12-15|the-hunger-games-sunrise-on-the-reaping",
@@ -694,18 +694,6 @@
       "title": "The Hunger Games: Sunrise on the Reaping",
       "showtimes": [
         {
-          "time": "10:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37008?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "13:55",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37009?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "17:55",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37010?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -735,18 +723,6 @@
       "date": "2026-12-22",
       "title": "Avengers: Doomsday",
       "showtimes": [
-        {
-          "time": "10:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36704?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36705?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "18:15",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36706?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
@@ -778,18 +754,6 @@
       "date": "2026-12-22",
       "title": "Dune: Part Three",
       "showtimes": [
-        {
-          "time": "10:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36701?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:35",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36702?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "18:35",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/36703?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
