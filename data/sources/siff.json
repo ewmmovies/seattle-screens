@@ -1,55 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-22T23:14:42-08:00",
+  "scraped_at": "2026-12-23T06:55:52-08:00",
   "screenings": [
-    {
-      "id": "siff-uptown|2026-12-15|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-15",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
-    {
-      "id": "siff-uptown|2026-12-15|cameron-winter-at-carnegie-hall",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-15",
-      "title": "Cameron Winter at Carnegie Hall",
-      "showtimes": [
-        {
-          "time": "20:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Paul Thomas Anderson"
-      ],
-      "year": 2026,
-      "runtime_min": 72,
-      "format": "35mm",
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/cameron-winter-at-carnegie-hall"
-    },
     {
       "id": "siff-downtown|2026-12-17|dune-part-three",
       "venue_id": "siff-downtown",
@@ -3285,6 +3237,96 @@
       "id": "siff-uptown|2027-01-12|werwulf",
       "venue_id": "siff-uptown",
       "date": "2027-01-12",
+      "title": "Werwulf",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Robert Eggers"
+      ],
+      "year": 2026,
+      "runtime_min": 120,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-uptown|2027-01-13|artificial",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-13",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadanigno"
+      ],
+      "year": 2026,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/artificial"
+    },
+    {
+      "id": "siff-uptown|2027-01-13|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-13",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
+    },
+    {
+      "id": "siff-uptown|2027-01-13|werwulf",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-13",
       "title": "Werwulf",
       "showtimes": [
         {
