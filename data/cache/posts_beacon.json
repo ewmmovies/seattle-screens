@@ -174,5 +174,52 @@
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1792950181821-zz.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1792950181821-zz.png"
     }
+  },
+  "detail3:https://thebeacon.film/programs/rat-poison-american-animation-antagonism": {
+    "fetched": "2026-12-23",
+    "data": {
+      "description": "“The art of cartooning is vulgarity. The only reason for cartooning to exist is to be on the edge.",
+      "films": [
+        "https://thebeacon.film/calendar/movie/drawn-to-life-the-dawn-of-cartoons",
+        "https://thebeacon.film/calendar/movie/death-to-the-mouse-upa-and-the-hubleys",
+        "https://thebeacon.film/calendar/movie/a-night-with-joanna-priestley-and-bill-plympton",
+        "https://thebeacon.film/calendar/movie/fritz-the-cat-and-other-naughty-toons",
+        "https://thebeacon.film/calendar/movie/rat-acid-trippy-animation-of-the-70-s"
+      ],
+      "first": "“The art of cartooning is vulgarity.",
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1797984388558-ig-ratpoison.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1797984388558-ig-ratpoison.png"
+    }
+  },
+  "detail3:https://thebeacon.film/programs/hippies-kill-all": {
+    "fetched": "2026-12-23",
+    "data": {
+      "description": "Somewhere between the first acid trip and the first oil shock, freedom was everywhere and nobody could figure out what the fuck to do with it.",
+      "films": [
+        "https://thebeacon.film/calendar/movie/gimme-shelter",
+        "https://thebeacon.film/calendar/movie/taking-off",
+        "https://thebeacon.film/calendar/movie/eggshells",
+        "https://thebeacon.film/calendar/movie/eros-massacre",
+        "https://thebeacon.film/calendar/movie/gas-s-s-s",
+        "https://thebeacon.film/calendar/movie/themroc",
+        "https://thebeacon.film/calendar/movie/little-murders",
+        "https://thebeacon.film/calendar/movie/early-works",
+        "https://thebeacon.film/calendar/movie/a-clockwork-orange",
+        "https://thebeacon.film/calendar/movie/bone",
+        "https://thebeacon.film/calendar/movie/pigsty",
+        "https://thebeacon.film/calendar/movie/privilege",
+        "https://thebeacon.film/calendar/movie/beyond-the-valley-of-the-dolls",
+        "https://thebeacon.film/calendar/movie/performance",
+        "https://thebeacon.film/calendar/movie/beware-of-a-holy-whore",
+        "https://thebeacon.film/calendar/movie/awakening-of-the-beast",
+        "https://thebeacon.film/calendar/movie/the-last-movie",
+        "https://thebeacon.film/calendar/movie/hi-mom",
+        "https://thebeacon.film/calendar/movie/blue-sunshine",
+        "https://thebeacon.film/calendar/movie/milestones"
+      ],
+      "first": "Somewhere between the first acid trip and the first oil shock, freedom was everywhere and nobody could figure out what the fuck to do with it.",
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1798071936038-tb-hippieskillall.png&w=1080&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1798071936038-tb-hippieskillall.png"
+    }
   }
 }

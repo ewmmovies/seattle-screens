@@ -491,5 +491,130 @@
       "year": 1960,
       "runtime_min": 125
     }
+  },
+  "https://thebeacon.film/calendar/movie/drawn-to-life-the-dawn-of-cartoons": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Winsor McCay",
+        "Dave Fleischer",
+        "Mary Ellen Bute",
+        "Alexander Alexeieff"
+      ],
+      "year": 1906,
+      "runtime_min": 80
+    }
+  },
+  "https://thebeacon.film/calendar/movie/early-works": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Želimir Žilnik"
+      ],
+      "year": 1969,
+      "runtime_min": 77
+    }
+  },
+  "https://thebeacon.film/calendar/movie/eggshells": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Tobe Hooper"
+      ],
+      "year": 1969,
+      "runtime_min": 89
+    }
+  },
+  "https://thebeacon.film/calendar/movie/eros-massacre": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Kijū Yoshida"
+      ],
+      "year": 1970,
+      "runtime_min": 216
+    }
+  },
+  "https://thebeacon.film/calendar/movie/gas-s-s-s": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Roger Corman"
+      ],
+      "year": 1970,
+      "runtime_min": 79
+    }
+  },
+  "https://thebeacon.film/calendar/movie/gimme-shelter": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Albert Maysles",
+        "David Maysles",
+        "Charlotte Zwerin"
+      ],
+      "year": 1970,
+      "runtime_min": 91
+    }
+  },
+  "https://thebeacon.film/calendar/movie/little-murders": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Alan Arkin"
+      ],
+      "year": 1971,
+      "runtime_min": 108
+    }
+  },
+  "https://thebeacon.film/calendar/movie/only-angels-have-wings": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Howard Hawks"
+      ],
+      "year": 1939,
+      "runtime_min": 121
+    }
+  },
+  "https://thebeacon.film/calendar/movie/pepe-le-moko": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Julien Duvivier"
+      ],
+      "year": 1937,
+      "runtime_min": 94
+    }
+  },
+  "https://thebeacon.film/calendar/movie/spring-in-a-small-town": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Fei Mu"
+      ],
+      "year": 1948,
+      "runtime_min": 93
+    }
+  },
+  "https://thebeacon.film/calendar/movie/taking-off": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Miloš Forman"
+      ],
+      "year": 1971,
+      "runtime_min": 93
+    }
+  },
+  "https://thebeacon.film/calendar/movie/themroc": {
+    "fetched": "2026-12-23",
+    "data": {
+      "directors": [
+        "Claude Faraldo"
+      ],
+      "year": 1973,
+      "runtime_min": 106
+    }
   }
 }

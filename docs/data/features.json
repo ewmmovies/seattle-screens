@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:44:25-08:00",
+  "generated_at": "2026-12-23T23:27:09-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -24,6 +24,30 @@
       "months": "December 2026",
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_TIMEASASYMPTOM_%25281%2529.png&w=2048&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_TIMEASASYMPTOM_%281%29.png"
+    },
+    {
+      "title": "Hippies Kill All: The Failure of Liberated Behavior to Produce an Emancipated Society",
+      "url": "https://thebeacon.film/programs/hippies-kill-all",
+      "venue": "The Beacon",
+      "kind": "Program",
+      "when": "Coming soon",
+      "byline": "20 films",
+      "description": "Somewhere between the first acid trip and the first oil shock, freedom was everywhere and nobody could figure out what the fuck to do with it.",
+      "months": "January 2027 – February 2027",
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1798071936038-tb-hippieskillall.png&w=1080&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1798071936038-tb-hippieskillall.png"
+    },
+    {
+      "title": "Rat Poison: American Animation Antagonism",
+      "url": "https://thebeacon.film/programs/rat-poison-american-animation-antagonism",
+      "venue": "The Beacon",
+      "kind": "Program",
+      "when": "Coming soon",
+      "byline": "5 films",
+      "description": "“The art of cartooning is vulgarity. The only reason for cartooning to exist is to be on the edge.",
+      "months": "January 2027",
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1797984388558-ig-ratpoison.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1797984388558-ig-ratpoison.png"
     }
   ],
   "row": [

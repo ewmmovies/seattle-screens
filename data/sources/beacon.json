@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-23T15:43:33-08:00",
+  "scraped_at": "2026-12-23T23:26:06-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-21|the-day-of-the-beast",
@@ -25,54 +25,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast"
-    },
-    {
-      "id": "beacon|2026-12-23|meet-me-in-st-louis",
-      "venue_id": "beacon",
-      "date": "2026-12-23",
-      "title": "Meet Me in St. Louis",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis?showtime=FITXYDA3JYMD35ODLL6TKH67",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Vincente Minnelli"
-      ],
-      "year": 1944,
-      "runtime_min": 113,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/meet-me-in-st-louis"
-    },
-    {
-      "id": "beacon|2026-12-23|ghost-stories-for-christmas",
-      "venue_id": "beacon",
-      "date": "2026-12-23",
-      "title": "Ghost Stories for Christmas",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": true
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Lawrence Gordon Clark"
-      ],
-      "year": 1972,
-      "runtime_min": 85,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/ghost-stories-for-christmas"
     },
     {
       "id": "beacon|2026-12-24|the-day-of-the-beast",
@@ -385,6 +337,497 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-apartment"
+    },
+    {
+      "id": "beacon|2027-01-03|only-angels-have-wings",
+      "venue_id": "beacon",
+      "date": "2027-01-03",
+      "title": "Only Angels Have Wings",
+      "showtimes": [
+        {
+          "time": "14:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/only-angels-have-wings?showtime=HK6DILOOK47F6YI3K2GMQDEU",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Howard Hawks"
+      ],
+      "year": 1939,
+      "runtime_min": 121,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/only-angels-have-wings"
+    },
+    {
+      "id": "beacon|2027-01-04|only-angels-have-wings",
+      "venue_id": "beacon",
+      "date": "2027-01-04",
+      "title": "Only Angels Have Wings",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/only-angels-have-wings?showtime=VYD53GBEK37TSM3JENSS6JU5",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Howard Hawks"
+      ],
+      "year": 1939,
+      "runtime_min": 121,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/only-angels-have-wings"
+    },
+    {
+      "id": "beacon|2027-01-04|gimme-shelter",
+      "venue_id": "beacon",
+      "date": "2027-01-04",
+      "title": "Gimme Shelter",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=6ZQSQV6U67OHQ5Q2IAR65J6R",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Albert Maysles",
+        "David Maysles",
+        "Charlotte Zwerin"
+      ],
+      "year": 1970,
+      "runtime_min": 91,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/gimme-shelter"
+    },
+    {
+      "id": "beacon|2027-01-05|gimme-shelter",
+      "venue_id": "beacon",
+      "date": "2027-01-05",
+      "title": "Gimme Shelter",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=FW7HIMENZQKO4TJCKHTBIC7W",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Albert Maysles",
+        "David Maysles",
+        "Charlotte Zwerin"
+      ],
+      "year": 1970,
+      "runtime_min": 91,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/gimme-shelter"
+    },
+    {
+      "id": "beacon|2027-01-05|taking-off",
+      "venue_id": "beacon",
+      "date": "2027-01-05",
+      "title": "Taking Off",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/taking-off?showtime=PBUJK6V4KX6Y6P7JQIFCK24C",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Miloš Forman"
+      ],
+      "year": 1971,
+      "runtime_min": 93,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/taking-off"
+    },
+    {
+      "id": "beacon|2027-01-06|taking-off",
+      "venue_id": "beacon",
+      "date": "2027-01-06",
+      "title": "Taking Off",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/taking-off?showtime=WPAVQCVJYURBGK5LXX2LFSXF",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Miloš Forman"
+      ],
+      "year": 1971,
+      "runtime_min": 93,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/taking-off"
+    },
+    {
+      "id": "beacon|2027-01-06|gimme-shelter",
+      "venue_id": "beacon",
+      "date": "2027-01-06",
+      "title": "Gimme Shelter",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=EPEP4CW7SUTHLI5E4HZQWYVU",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Albert Maysles",
+        "David Maysles",
+        "Charlotte Zwerin"
+      ],
+      "year": 1970,
+      "runtime_min": 91,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/gimme-shelter"
+    },
+    {
+      "id": "beacon|2027-01-07|gimme-shelter",
+      "venue_id": "beacon",
+      "date": "2027-01-07",
+      "title": "Gimme Shelter",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/gimme-shelter?showtime=CHPMUTKPGFUUTY6LYB7B6IYF",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Albert Maysles",
+        "David Maysles",
+        "Charlotte Zwerin"
+      ],
+      "year": 1970,
+      "runtime_min": 91,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/gimme-shelter"
+    },
+    {
+      "id": "beacon|2027-01-07|eggshells",
+      "venue_id": "beacon",
+      "date": "2027-01-07",
+      "title": "Eggshells",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/eggshells?showtime=UNIRKCH47DYGLMHQS72UZXGA",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Tobe Hooper"
+      ],
+      "year": 1969,
+      "runtime_min": 89,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/eggshells"
+    },
+    {
+      "id": "beacon|2027-01-08|eros-massacre",
+      "venue_id": "beacon",
+      "date": "2027-01-08",
+      "title": "Eros + Massacre",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/eros-massacre?showtime=OL2ZWI5SELDWGQZ7MR6KFWTG",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Kijū Yoshida"
+      ],
+      "year": 1970,
+      "runtime_min": 216,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/eros-massacre"
+    },
+    {
+      "id": "beacon|2027-01-09|drawn-to-life-the-dawn-of-cartoons",
+      "venue_id": "beacon",
+      "date": "2027-01-09",
+      "title": "Drawn to Life: The Dawn of Cartoons",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/drawn-to-life-the-dawn-of-cartoons?showtime=XRJ6DZQPDMDHV4Y2NVLQLHXX",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Winsor McCay",
+        "Dave Fleischer",
+        "Mary Ellen Bute",
+        "Alexander Alexeieff"
+      ],
+      "year": 1906,
+      "runtime_min": 80,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/drawn-to-life-the-dawn-of-cartoons"
+    },
+    {
+      "id": "beacon|2027-01-09|spring-in-a-small-town",
+      "venue_id": "beacon",
+      "date": "2027-01-09",
+      "title": "Spring in a Small Town",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/spring-in-a-small-town?showtime=HK6C5TZ3Z273WP7PCEGBATVL",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Fei Mu"
+      ],
+      "year": 1948,
+      "runtime_min": 93,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/spring-in-a-small-town"
+    },
+    {
+      "id": "beacon|2027-01-09|gas-s-s-s",
+      "venue_id": "beacon",
+      "date": "2027-01-09",
+      "title": "Gas-S-S-S!",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/gas-s-s-s?showtime=ABSI2QYS6GXGQ7PVUUN2KOGE",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Roger Corman"
+      ],
+      "year": 1970,
+      "runtime_min": 79,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/gas-s-s-s"
+    },
+    {
+      "id": "beacon|2027-01-10|pepe-le-moko",
+      "venue_id": "beacon",
+      "date": "2027-01-10",
+      "title": "Pépé Le Moko",
+      "showtimes": [
+        {
+          "time": "14:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/pepe-le-moko?showtime=JMPCFAH7NPYLVZRKQOELWGTW",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Julien Duvivier"
+      ],
+      "year": 1937,
+      "runtime_min": 94,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/pepe-le-moko"
+    },
+    {
+      "id": "beacon|2027-01-10|themroc",
+      "venue_id": "beacon",
+      "date": "2027-01-10",
+      "title": "Themroc",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/themroc?showtime=BE3DSSGWPELUQ2ZJPCCFQKVT",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Claude Faraldo"
+      ],
+      "year": 1973,
+      "runtime_min": 106,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/themroc"
+    },
+    {
+      "id": "beacon|2027-01-11|pepe-le-moko",
+      "venue_id": "beacon",
+      "date": "2027-01-11",
+      "title": "Pépé Le Moko",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/pepe-le-moko?showtime=DJCMHGJODESYK65VHF5RTBBQ",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Julien Duvivier"
+      ],
+      "year": 1937,
+      "runtime_min": 94,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/pepe-le-moko"
+    },
+    {
+      "id": "beacon|2027-01-11|early-works",
+      "venue_id": "beacon",
+      "date": "2027-01-11",
+      "title": "Early Works",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/early-works?showtime=ASBET7QNXRBSBETWPNHJO36I",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Želimir Žilnik"
+      ],
+      "year": 1969,
+      "runtime_min": 77,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/early-works"
+    },
+    {
+      "id": "beacon|2027-01-12|themroc",
+      "venue_id": "beacon",
+      "date": "2027-01-12",
+      "title": "Themroc",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/themroc?showtime=EQBFXTJAWAEQLJV32KTSPI7Q",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Claude Faraldo"
+      ],
+      "year": 1973,
+      "runtime_min": 106,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/themroc"
+    },
+    {
+      "id": "beacon|2027-01-12|little-murders",
+      "venue_id": "beacon",
+      "date": "2027-01-12",
+      "title": "Little Murders",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/little-murders?showtime=IWUEK3RNRU6DVD7QRBB2JHJM",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Alan Arkin"
+      ],
+      "year": 1971,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/little-murders"
+    },
+    {
+      "id": "beacon|2027-01-13|little-murders",
+      "venue_id": "beacon",
+      "date": "2027-01-13",
+      "title": "Little Murders",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/little-murders?showtime=3KR5O6BDZAGROLGLIB5MWDVN",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Alan Arkin"
+      ],
+      "year": 1971,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/little-murders"
     }
   ]
 }
