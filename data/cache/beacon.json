@@ -221,7 +221,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/blindfold": {
-    "fetched": "2026-12-07",
+    "fetched": "2026-12-24",
     "data": {
       "directors": [
         "????"
@@ -423,7 +423,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/the-black-tavern": {
-    "fetched": "2026-12-17",
+    "fetched": "2026-12-24",
     "data": {
       "directors": [
         "Teddy Yip"
