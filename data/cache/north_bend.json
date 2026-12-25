@@ -207,7 +207,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/accessibility-screening-avengers-doomsday-sunday-dec-27th-3pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-27",
       "time": "15:00",
@@ -234,7 +234,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-friday-jan-1st-3pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-01",
       "time": "15:00",
@@ -243,7 +243,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-friday-jan-1st-7pm-": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-01",
       "time": "19:00",
@@ -270,7 +270,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-3pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-26",
       "time": "15:00",
@@ -279,7 +279,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-dec-26th-7pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-26",
       "time": "19:00",
@@ -288,7 +288,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-jan-2nd-3pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-02",
       "time": "15:00",
@@ -297,7 +297,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-saturday-jan-2nd-7pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-02",
       "time": "19:00",
@@ -324,7 +324,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-dec-27th-7pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-27",
       "time": "19:00",
@@ -333,7 +333,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-sunday-jan-3rd-3pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-03",
       "time": "15:00",
@@ -351,7 +351,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-31st-7pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-31",
       "time": "19:00",
@@ -369,7 +369,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/last-show-avengers-doomsday-sunday-jan-3rd-7pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-03",
       "time": "19:00",
@@ -459,7 +459,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/santa-claws-wednesday-dec-30th-7pm": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-30",
       "time": "19:00",
@@ -468,7 +468,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/rise-of-the-guardians-wednesday-dec-30th-11am": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-30",
       "time": "11:00",
@@ -477,7 +477,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/rise-of-the-guardians-thursday-dec-31st-11am": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2026-12-31",
       "time": "11:00",
@@ -486,7 +486,7 @@
     }
   },
   "https://tix.northbendtheatre.com/event/rise-of-the-guardians-friday-jan-1st-11am": {
-    "fetched": "2026-12-18",
+    "fetched": "2026-12-25",
     "data": {
       "date": "2027-01-01",
       "time": "11:00",

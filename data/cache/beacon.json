@@ -616,5 +616,25 @@
       "year": 1973,
       "runtime_min": 106
     }
+  },
+  "https://thebeacon.film/calendar/movie/a-clockwork-orange": {
+    "fetched": "2026-12-25",
+    "data": {
+      "directors": [
+        "Stanley Kubrick"
+      ],
+      "year": 1971,
+      "runtime_min": 136
+    }
+  },
+  "https://thebeacon.film/calendar/movie/bone": {
+    "fetched": "2026-12-25",
+    "data": {
+      "directors": [
+        "Larry Cohen"
+      ],
+      "year": 1972,
+      "runtime_min": 95
+    }
   }
 }
