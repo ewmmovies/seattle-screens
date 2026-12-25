@@ -1,6 +1,6 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-24T11:31:44-08:00",
+  "scraped_at": "2026-12-24T23:40:05-08:00",
   "screenings": [
     {
       "id": "majestic-bay|2026-12-17|the-hunger-games-sunrise-on-the-reaping",
@@ -646,12 +646,6 @@
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "11:20",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37018?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:00",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37016?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -683,12 +677,6 @@
       "title": "Dune: Part Three",
       "showtimes": [
         {
-          "time": "11:40",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37019?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "15:20",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37017?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
           "note": null,
@@ -718,12 +706,6 @@
       "date": "2026-12-24",
       "title": "Dr. Seuss' How The Grinch Stole Christmas",
       "showtimes": [
-        {
-          "time": "12:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37022?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "15:40",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37023?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",

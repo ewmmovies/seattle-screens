@@ -1,6 +1,6 @@
 {
   "source": "north_bend",
-  "scraped_at": "2026-12-24T11:31:45-08:00",
+  "scraped_at": "2026-12-24T23:40:06-08:00",
   "screenings": [
     {
       "id": "north-bend|2026-12-17|sneak-peek-avengers-doomsday",
@@ -23,50 +23,6 @@
       "format": null,
       "notes": [],
       "url": "https://tix.northbendtheatre.com/event/sneak-peek-avengers-doomsday-thursday-dec-17th-1130pm"
-    },
-    {
-      "id": "north-bend|2026-12-24|its-a-wonderful-life",
-      "venue_id": "north-bend",
-      "date": "2026-12-24",
-      "title": "It's A Wonderful Life",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": "Holiday Movie Series",
-      "directors": [],
-      "year": 1946,
-      "runtime_min": 131,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/its-a-wonderful-life-thursday-december-24th-11am"
-    },
-    {
-      "id": "north-bend|2026-12-24|avengers-doomsday",
-      "venue_id": "north-bend",
-      "date": "2026-12-24",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "15:00",
-          "ticket_url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-24th-3pm",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [],
-      "year": 2026,
-      "runtime_min": 150,
-      "format": null,
-      "notes": [],
-      "url": "https://tix.northbendtheatre.com/event/avengers-doomsday-thursday-dec-24th-3pm"
     },
     {
       "id": "north-bend|2026-12-26|avengers-doomsday",

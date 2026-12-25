@@ -1,39 +1,39 @@
 {
   "sources": {
     "siff": {
-      "last_attempt": "2026-12-24T11:31:47-08:00",
+      "last_attempt": "2026-12-24T23:40:07-08:00",
       "venue_ids": [
         "siff-uptown",
         "siff-downtown",
         "siff-film-center"
       ],
-      "last_success": "2026-12-24T11:31:47-08:00",
-      "count": 90,
+      "last_success": "2026-12-24T23:40:07-08:00",
+      "count": 85,
       "ok": true,
       "error": null
     },
     "beacon": {
-      "last_attempt": "2026-12-24T11:31:42-08:00",
+      "last_attempt": "2026-12-24T23:40:05-08:00",
       "venue_ids": [
         "beacon"
       ],
-      "last_success": "2026-12-24T11:31:42-08:00",
-      "count": 34,
+      "last_success": "2026-12-24T23:40:05-08:00",
+      "count": 32,
       "ok": true,
       "error": null
     },
     "majestic_bay": {
-      "last_attempt": "2026-12-24T11:31:44-08:00",
+      "last_attempt": "2026-12-24T23:40:05-08:00",
       "venue_ids": [
         "majestic-bay"
       ],
-      "last_success": "2026-12-24T11:31:44-08:00",
+      "last_success": "2026-12-24T23:40:05-08:00",
       "count": 50,
       "ok": true,
       "error": null
     },
     "nwff": {
-      "last_attempt": "2026-12-24T11:31:47-08:00",
+      "last_attempt": "2026-12-24T23:40:07-08:00",
       "venue_ids": [
         "nwff"
       ],
@@ -43,7 +43,7 @@
       "error": "ParseError: unreadable start date '2026-12-23T'"
     },
     "admiral": {
-      "last_attempt": "2026-12-24T11:31:42-08:00",
+      "last_attempt": "2026-12-24T23:40:04-08:00",
       "venue_ids": [
         "admiral"
       ],
@@ -53,21 +53,21 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://api-v3.mobilemoviegoing.cloud/include/app/getShowtimesByDayDisplay.php"
     },
     "north_bend": {
-      "last_attempt": "2026-12-24T11:31:45-08:00",
+      "last_attempt": "2026-12-24T23:40:06-08:00",
       "venue_ids": [
         "north-bend"
       ],
-      "last_success": "2026-12-24T11:31:45-08:00",
-      "count": 14,
+      "last_success": "2026-12-24T23:40:06-08:00",
+      "count": 12,
       "ok": true,
       "error": null
     },
     "tasveer": {
-      "last_attempt": "2026-12-24T11:32:09-08:00",
+      "last_attempt": "2026-12-24T23:40:28-08:00",
       "venue_ids": [
         "tasveer"
       ],
-      "last_success": "2026-12-24T11:32:09-08:00",
+      "last_success": "2026-12-24T23:40:28-08:00",
       "count": 52,
       "ok": true,
       "error": null
@@ -75,47 +75,47 @@
   },
   "posts": {
     "nwff": {
-      "last_attempt": "2026-12-24T11:32:28-08:00",
-      "last_success": "2026-12-24T11:32:28-08:00",
+      "last_attempt": "2026-12-24T23:40:48-08:00",
+      "last_success": "2026-12-24T23:40:48-08:00",
       "count": 10,
       "ok": true,
       "error": null
     },
     "siff": {
-      "last_attempt": "2026-12-24T11:32:30-08:00",
-      "last_success": "2026-12-24T11:32:30-08:00",
+      "last_attempt": "2026-12-24T23:40:52-08:00",
+      "last_success": "2026-12-24T23:40:52-08:00",
       "count": 58,
       "ok": true,
       "error": null
     },
     "beacon": {
-      "last_attempt": "2026-12-24T11:32:24-08:00",
-      "last_success": "2026-12-24T11:32:24-08:00",
+      "last_attempt": "2026-12-24T23:40:44-08:00",
+      "last_success": "2026-12-24T23:40:44-08:00",
       "count": 47,
       "ok": true,
       "error": null
     },
     "nwff_programs": {
-      "last_attempt": "2026-12-24T11:32:28-08:00",
-      "last_success": "2026-12-24T11:32:28-08:00",
+      "last_attempt": "2026-12-24T23:40:48-08:00",
+      "last_success": "2026-12-24T23:40:48-08:00",
       "count": 16,
       "ok": true,
       "error": null
     },
     "siff_programs": {
-      "last_attempt": "2026-12-24T11:32:32-08:00",
-      "last_success": "2026-12-24T11:32:32-08:00",
+      "last_attempt": "2026-12-24T23:40:53-08:00",
+      "last_success": "2026-12-24T23:40:53-08:00",
       "count": 13,
       "ok": true,
       "error": null
     },
     "beacon_past": {
-      "last_attempt": "2026-12-24T11:32:26-08:00",
-      "last_success": "2026-12-24T11:32:26-08:00",
+      "last_attempt": "2026-12-24T23:40:46-08:00",
+      "last_success": "2026-12-24T23:40:46-08:00",
       "count": 44,
       "ok": true,
       "error": null
     }
   },
-  "generated_at": "2026-12-24T11:32:33-08:00"
+  "generated_at": "2026-12-24T23:40:54-08:00"
 }
