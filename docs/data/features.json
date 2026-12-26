@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T11:20:38-08:00",
+  "generated_at": "2026-12-25T23:16:46-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -51,18 +51,6 @@
     }
   ],
   "row": [
-    {
-      "title": "Holiday Favorites",
-      "url": "https://www.siff.net/programs-and-events/holiday-favorites",
-      "venue": "SIFF",
-      "kind": "Series",
-      "when": "Next: Dec 25",
-      "byline": "Annual selection of holiday movies including sing-along screenings and more.",
-      "description": "",
-      "months": "",
-      "image": "https://www.siff.net/images/CINEMA/2025/Film%20Jun-Dec/CIN_HolidayFavorites25_960x520.jpg",
-      "image_fallback": null
-    },
     {
       "title": "Movie Club",
       "url": "https://www.siff.net/programs-and-events/siff-movie-club",
