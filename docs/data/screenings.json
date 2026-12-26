@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:15:42-08:00",
+  "generated_at": "2026-12-26T14:48:09-08:00",
   "range": {
     "start": "2026-12-19",
     "end": "2027-01-16"
@@ -1734,30 +1734,6 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/king/"
-    },
-    {
-      "id": "beacon|2026-12-26|fanny-and-alexander",
-      "venue_id": "beacon",
-      "date": "2026-12-26",
-      "title": "Fanny and Alexander",
-      "showtimes": [
-        {
-          "time": "11:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": true
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ingmar Bergman"
-      ],
-      "year": 1983,
-      "runtime_min": 312,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/fanny-and-alexander"
     },
     {
       "id": "beacon|2026-12-26|five-minutes-to-live",
