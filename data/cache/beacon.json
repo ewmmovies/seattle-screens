@@ -70,7 +70,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/five-minutes-to-live": {
-    "fetched": "2026-12-19",
+    "fetched": "2026-12-26",
     "data": {
       "directors": [
         "???"
@@ -443,7 +443,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/fanny-and-alexander": {
-    "fetched": "2026-12-19",
+    "fetched": "2026-12-26",
     "data": {
       "directors": [
         "Ingmar Bergman"
@@ -635,6 +635,19 @@
       ],
       "year": 1972,
       "runtime_min": 95
+    }
+  },
+  "https://thebeacon.film/calendar/movie/death-to-the-mouse-upa-and-the-hubleys": {
+    "fetched": "2026-12-26",
+    "data": {
+      "directors": [
+        "John Hubley",
+        "Faith Hubley",
+        "Robert Cannon",
+        "Ted Parmelee"
+      ],
+      "year": 1951,
+      "runtime_min": 78
     }
   }
 }
