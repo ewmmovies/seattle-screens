@@ -104,7 +104,7 @@
     }
   },
   "detail3:https://thebeacon.film/series/time-as-a-symptom": {
-    "fetched": "2026-12-20",
+    "fetched": "2026-12-27",
     "data": {
       "description": "What happens after all the time is spent?",
       "films": [
@@ -116,12 +116,16 @@
     }
   },
   "detail3:https://thebeacon.film/series/shadowland": {
-    "fetched": "2026-12-20",
+    "fetched": "2026-12-27",
     "data": {
       "description": "The emotional otherworlds of classic cinema. Unspooling the ribbon of dreams every Sunday afternoon.",
       "films": [
-        "https://thebeacon.film/calendar/movie/midnight",
-        "https://thebeacon.film/calendar/movie/the-palm-beach-story"
+        "https://thebeacon.film/calendar/movie/the-palm-beach-story",
+        "https://thebeacon.film/calendar/movie/only-angels-have-wings",
+        "https://thebeacon.film/calendar/movie/pepe-le-moko",
+        "https://thebeacon.film/calendar/movie/safe-in-hell",
+        "https://thebeacon.film/calendar/movie/the-shanghai-gesture",
+        "https://thebeacon.film/calendar/movie/the-third-man"
       ],
       "first": "The emotional otherworlds of classic cinema.",
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_SHADOWLAND2.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",

@@ -1,79 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-26T23:13:43-08:00",
+  "scraped_at": "2026-12-27T06:36:09-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-12-19|dune-part-three",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-19",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 150,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
-    },
-    {
-      "id": "siff-uptown|2026-12-19|all-of-a-sudden",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-19",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 196,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
-    {
-      "id": "siff-uptown|2026-12-19|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-19",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
     {
       "id": "siff-uptown|2026-12-20|all-of-a-sudden",
       "venue_id": "siff-uptown",
@@ -2666,6 +2594,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-downtown|2027-01-17|steel-magnolias",
+      "venue_id": "siff-downtown",
+      "date": "2027-01-17",
+      "title": "Steel Magnolias",
+      "showtimes": [
+        {
+          "time": "11:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": "Community Screening",
+      "directors": [
+        "Herbert Ross"
+      ],
+      "year": 1989,
+      "runtime_min": 118,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/programs-and-events/community-screenings/steel-magnolias"
     }
   ]
 }

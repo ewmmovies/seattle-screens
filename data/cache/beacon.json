@@ -453,7 +453,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/11-x-14": {
-    "fetched": "2026-12-20",
+    "fetched": "2026-12-27",
     "data": {
       "directors": [
         "James Benning"
@@ -463,7 +463,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/the-palm-beach-story": {
-    "fetched": "2026-12-20",
+    "fetched": "2026-12-27",
     "data": {
       "directors": [
         "Preston Sturges"
@@ -648,6 +648,26 @@
       ],
       "year": 1951,
       "runtime_min": 78
+    }
+  },
+  "https://thebeacon.film/calendar/movie/pigsty": {
+    "fetched": "2026-12-27",
+    "data": {
+      "directors": [
+        "Pier Paolo Pasolini"
+      ],
+      "year": 1969,
+      "runtime_min": 99
+    }
+  },
+  "https://thebeacon.film/calendar/movie/safe-in-hell": {
+    "fetched": "2026-12-27",
+    "data": {
+      "directors": [
+        "William A. Wellman"
+      ],
+      "year": 1931,
+      "runtime_min": 73
     }
   }
 }

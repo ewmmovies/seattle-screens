@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:14:28-08:00",
+  "generated_at": "2026-12-27T06:36:53-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -9,7 +9,7 @@
       "when": "Now playing",
       "byline": "The emotional otherworlds of classic cinema.",
       "description": "The emotional otherworlds of classic cinema. Unspooling the ribbon of dreams every Sunday afternoon.",
-      "months": "December 2026",
+      "months": "December 2026 – February 2027",
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_SHADOWLAND2.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_SHADOWLAND2.png"
     },
@@ -61,6 +61,18 @@
       "description": "",
       "months": "",
       "image": "https://www.siff.net/images/Generic_Images/CIN_MovieClubGen_960x520.jpg",
+      "image_fallback": null
+    },
+    {
+      "title": "Community Screenings",
+      "url": "https://www.siff.net/programs-and-events/community-screenings",
+      "venue": "SIFF",
+      "kind": "Program",
+      "when": "Next: Jan 17",
+      "byline": "Tickets to this series are available $7 for adults and $5 for children!",
+      "description": "",
+      "months": "",
+      "image": "https://www.siff.net/images/CINEMA/2026/CIN_CommunityScreenings26_1600x900.png",
       "image_fallback": null
     }
   ]
