@@ -1,6 +1,6 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-26T14:47:22-08:00",
+  "scraped_at": "2026-12-26T23:13:41-08:00",
   "screenings": [
     {
       "id": "majestic-bay|2026-12-19|the-hunger-games-sunrise-on-the-reaping",
@@ -658,60 +658,11 @@
       "url": "https://www.majesticbay.com/"
     },
     {
-      "id": "majestic-bay|2026-12-26|avengers-doomsday",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-26",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "11:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37034?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37035?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37036?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "21:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37043?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
       "id": "majestic-bay|2026-12-26|dune-part-three",
       "venue_id": "majestic-bay",
       "date": "2026-12-26",
       "title": "Dune: Part Three",
       "showtimes": [
-        {
-          "time": "11:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37037?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "15:00",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37038?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
@@ -743,23 +694,42 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "majestic-bay|2026-12-26|avengers-doomsday",
+      "venue_id": "majestic-bay",
+      "date": "2026-12-26",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "18:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37036?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "21:45",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37043?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "majestic-bay|2026-12-26|dr-seuss-how-the-grinch-stole-christmas",
       "venue_id": "majestic-bay",
       "date": "2026-12-26",
       "title": "Dr. Seuss' How The Grinch Stole Christmas",
       "showtimes": [
-        {
-          "time": "11:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37040?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37041?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
         {
           "time": "18:50",
           "ticket_url": "https://ticketing.us.veezi.com/purchase/37042?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
