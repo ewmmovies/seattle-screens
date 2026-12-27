@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-27T06:36:03-08:00",
+  "scraped_at": "2026-12-27T14:52:34-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-21|the-day-of-the-beast",
@@ -25,30 +25,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-day-of-the-beast"
-    },
-    {
-      "id": "beacon|2026-12-27|the-palm-beach-story",
-      "venue_id": "beacon",
-      "date": "2026-12-27",
-      "title": "The Palm Beach Story",
-      "showtimes": [
-        {
-          "time": "14:00",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-palm-beach-story?showtime=IUQOYZ36CKIN34RSJUWJ5YGQ",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Preston Sturges"
-      ],
-      "year": 1942,
-      "runtime_min": 88,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-palm-beach-story"
     },
     {
       "id": "beacon|2026-12-27|11-x-14",
