@@ -1,31 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-27T14:52:37-08:00",
+  "scraped_at": "2026-12-28T00:06:12-08:00",
   "screenings": [
-    {
-      "id": "siff-uptown|2026-12-20|all-of-a-sudden",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-20",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 196,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
     {
       "id": "siff-downtown|2026-12-21|dune-part-three",
       "venue_id": "siff-downtown",
@@ -2618,6 +2594,30 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/programs-and-events/community-screenings/steel-magnolias"
+    },
+    {
+      "id": "siff-uptown|2027-01-18|welcome-space-brothers-w-q-a",
+      "venue_id": "siff-uptown",
+      "date": "2027-01-18",
+      "title": "Welcome Space Brothers w/ Q&A",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jodi Wille"
+      ],
+      "year": 2023,
+      "runtime_min": 100,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/welcome-space-brothers-w/-qanda"
     }
   ]
 }

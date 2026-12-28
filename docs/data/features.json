@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T14:53:20-08:00",
+  "generated_at": "2026-12-28T00:06:53-08:00",
   "lead": [
     {
       "title": "Shadowland",
@@ -21,7 +21,7 @@
       "when": "Now playing",
       "byline": "Slow cinema and its reverberations.",
       "description": "What happens after all the time is spent?",
-      "months": "December 2026",
+      "months": "",
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_TIMEASASYMPTOM_%25281%2529.png&w=2048&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_TIMEASASYMPTOM_%281%29.png"
     },
