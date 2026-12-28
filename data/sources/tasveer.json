@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-28T00:06:33-08:00",
+  "scraped_at": "2026-12-28T15:22:24-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-21|minotaur",
@@ -1525,7 +1525,7 @@
       "title": "Avengers: Doomsday",
       "showtimes": [
         {
-          "time": "16:30",
+          "time": "16:25",
           "ticket_url": null,
           "note": "Open captions",
           "sold_out": false
@@ -1757,6 +1757,342 @@
       "showtimes": [
         {
           "time": "18:25",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-08|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-08",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-08|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-08",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-08|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-08",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:20",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-09|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-09",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-09|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-09",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-09|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-09",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:20",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-10|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-10",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "13:00",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-10|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-10",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "13:20",
+          "ticket_url": null,
+          "note": "Open captions",
+          "sold_out": false
+        },
+        {
+          "time": "16:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-10|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-10",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-11|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-11",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-11|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-11",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "16:55",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-11|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-11",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:20",
           "ticket_url": null,
           "note": "English subtitles",
           "sold_out": false

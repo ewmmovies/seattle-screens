@@ -1,6 +1,6 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-28T00:06:12-08:00",
+  "scraped_at": "2026-12-28T15:22:03-08:00",
   "screenings": [
     {
       "id": "siff-downtown|2026-12-21|dune-part-three",
@@ -375,42 +375,6 @@
       "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
     },
     {
-      "id": "siff-uptown|2026-12-28|the-debut",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-28",
-      "title": "The Debut",
-      "showtimes": [
-        {
-          "time": "12:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jesse Eisenberg"
-      ],
-      "year": 2026,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
-    },
-    {
       "id": "siff-uptown|2026-12-28|werwulf",
       "venue_id": "siff-uptown",
       "date": "2026-12-28",
@@ -445,6 +409,36 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-uptown|2026-12-28|the-debut",
+      "venue_id": "siff-uptown",
+      "date": "2026-12-28",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
     },
     {
       "id": "siff-downtown|2026-12-29|dune-part-three",
