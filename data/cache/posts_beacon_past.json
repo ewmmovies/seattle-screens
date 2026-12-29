@@ -4,7 +4,7 @@
     "data": "2026-12-01"
   },
   "seen:https://thebeacon.film/series/shadowland": {
-    "fetched": "2026-12-28",
+    "fetched": "2026-12-29",
     "data": "2026-12-01"
   },
   "past:https://thebeacon.film/series/double-features": {
@@ -357,6 +357,14 @@
       "first": "Population: YOU AND ME, BABY .",
       "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fprograms%2F1792950181821-zz.png&w=1920&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/programs/1792950181821-zz.png"
+    }
+  },
+  "past:https://thebeacon.film/series/time-as-a-symptom": {
+    "fetched": "2026-12-29",
+    "data": {
+      "first": "What happens after all the time is spent?",
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_TIMEASASYMPTOM_%25281%2529.png&w=2048&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_TIMEASASYMPTOM_%281%29.png"
     }
   }
 }

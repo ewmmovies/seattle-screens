@@ -1,7 +1,31 @@
 {
   "source": "beacon_past",
-  "scraped_at": "2026-12-28T15:22:41-08:00",
+  "scraped_at": "2026-12-29T00:20:44-08:00",
   "posts": [
+    {
+      "id": "beacon_past|/series/time-as-a-symptom",
+      "source": "beacon_past",
+      "source_name": "The Beacon",
+      "title": "Time as a Symptom",
+      "url": "https://thebeacon.film/series/time-as-a-symptom",
+      "published": "2026-12-01",
+      "category": "Series",
+      "summary": "What happens after all the time is spent?",
+      "first_seen": "2026-12-29T00:20:44-08:00",
+      "date_label": "December 2026",
+      "current": false,
+      "now_playing": false,
+      "coming_soon": false,
+      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_TIMEASASYMPTOM_%25281%2529.png&w=2048&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
+      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_TIMEASASYMPTOM_%281%29.png",
+      "byline": null,
+      "description": "What happens after all the time is spent?",
+      "months": null,
+      "happening": true,
+      "venue_label": "The Beacon",
+      "next_date": null,
+      "listed": true
+    },
     {
       "id": "beacon_past|/programs/the-very-living-end-frank-tashlin-and-the-american-nervous-breakdown",
       "source": "beacon_past",

@@ -1,145 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-28T15:22:03-08:00",
+  "scraped_at": "2026-12-29T00:20:07-08:00",
   "screenings": [
-    {
-      "id": "siff-downtown|2026-12-21|dune-part-three",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-21",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 150,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
-    },
-    {
-      "id": "siff-uptown|2026-12-21|all-of-a-sudden",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-21",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "15:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 196,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
-    {
-      "id": "siff-uptown|2026-12-21|behemoth",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-21",
-      "title": "Behemoth!",
-      "showtimes": [
-        {
-          "time": "15:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Tony Gilroy"
-      ],
-      "year": 2026,
-      "runtime_min": 127,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/behemoth"
-    },
-    {
-      "id": "siff-uptown|2026-12-21|elsinore",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-21",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/elsinore"
-    },
-    {
-      "id": "siff-uptown|2026-12-21|minotaur",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-21",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrey Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 141,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/minotaur"
-    },
     {
       "id": "siff-uptown|2026-12-22|all-of-a-sudden",
       "venue_id": "siff-uptown",
@@ -1834,6 +1696,37 @@
       "url": "https://www.siff.net/cinema/in-theaters/artificial"
     },
     {
+      "id": "siff-film-center|2027-01-08|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-08",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
+    },
+    {
       "id": "siff-uptown|2027-01-08|artificial",
       "venue_id": "siff-uptown",
       "date": "2027-01-08",
@@ -1972,6 +1865,31 @@
       "url": "https://www.siff.net/cinema/in-theaters/my-undesirable-friends-part-ii-exile/my-undesirable-friends-part-ii-exile-(chapters-4-5)"
     },
     {
+      "id": "siff-film-center|2027-01-09|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-09",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
+    },
+    {
       "id": "siff-uptown|2027-01-09|artificial",
       "venue_id": "siff-uptown",
       "date": "2027-01-09",
@@ -2078,6 +1996,43 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-film-center|2027-01-10|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-10",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "12:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "15:15",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
     },
     {
       "id": "siff-uptown|2027-01-10|artificial",
@@ -2188,6 +2143,37 @@
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
     },
     {
+      "id": "siff-film-center|2027-01-11|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-11",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
+    },
+    {
       "id": "siff-uptown|2027-01-11|the-debut",
       "venue_id": "siff-uptown",
       "date": "2027-01-11",
@@ -2296,6 +2282,37 @@
       "url": "https://www.siff.net/programs-and-events/siff-movie-club/20000-species-of-bees"
     },
     {
+      "id": "siff-film-center|2027-01-12|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-12",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
+    },
+    {
       "id": "siff-uptown|2027-01-12|artificial",
       "venue_id": "siff-uptown",
       "date": "2027-01-12",
@@ -2386,6 +2403,37 @@
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
     },
     {
+      "id": "siff-film-center|2027-01-13|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-13",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
+    },
+    {
       "id": "siff-uptown|2027-01-13|artificial",
       "venue_id": "siff-uptown",
       "date": "2027-01-13",
@@ -2474,6 +2522,37 @@
       "format": null,
       "notes": [],
       "url": "https://www.siff.net/cinema/in-theaters/werwulf"
+    },
+    {
+      "id": "siff-film-center|2027-01-14|the-friends-house-is-here",
+      "venue_id": "siff-film-center",
+      "date": "2027-01-14",
+      "title": "The Friend's House is Here",
+      "showtimes": [
+        {
+          "time": "16:45",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Hossein Keshavarz",
+        "Maryam Ataei"
+      ],
+      "year": 2026,
+      "runtime_min": 97,
+      "format": null,
+      "notes": [],
+      "url": "https://www.siff.net/cinema/in-theaters/the-friends-house-is-here-yr"
     },
     {
       "id": "siff-uptown|2027-01-14|artificial",

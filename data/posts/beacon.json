@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-28T15:22:39-08:00",
+  "scraped_at": "2026-12-29T00:20:42-08:00",
   "posts": [
     {
       "id": "beacon|/programs/rat-poison-american-animation-antagonism",
@@ -915,23 +915,23 @@
       "listed": true
     },
     {
-      "id": "beacon|/series/time-as-a-symptom",
+      "id": "beacon|/programs/the-revolt-of-the-artist-against-the-real-michelangelo-antonioni",
       "source": "beacon",
       "source_name": "The Beacon",
-      "title": "Time as a Symptom",
-      "url": "https://thebeacon.film/series/time-as-a-symptom",
-      "published": null,
-      "category": "Series",
-      "summary": "Slow cinema and its reverberations.",
-      "first_seen": "2026-11-15T19:38:01-08:00",
-      "date_label": "Now playing",
-      "current": true,
-      "now_playing": true,
+      "title": "The Revolt of the Artist Against the Real: Michelangelo Antonioni",
+      "url": "https://thebeacon.film/programs/the-revolt-of-the-artist-against-the-real-michelangelo-antonioni",
+      "published": "2024-06-01",
+      "category": "Program",
+      "summary": "",
+      "first_seen": "2026-12-29T00:20:42-08:00",
+      "date_label": "June 2024",
+      "current": false,
+      "now_playing": false,
       "coming_soon": false,
-      "image": "https://thebeacon.film/_vercel/image?url=https%3A%2F%2Fv4sbluaw4a7zyg44.public.blob.vercel-storage.com%2Fbeacon%2Fcommon%2FTB_TIMEASASYMPTOM_%25281%2529.png&w=2048&q=78&dpl=dpl_5qcamuCPnGAeaZE5f9ddUz7NM7zs",
-      "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_TIMEASASYMPTOM_%281%29.png",
-      "byline": "Slow cinema and its reverberations.",
-      "description": "What happens after all the time is spent?",
+      "image": null,
+      "image_fallback": null,
+      "byline": null,
+      "description": null,
       "months": null,
       "happening": true,
       "venue_label": "The Beacon",
@@ -956,10 +956,10 @@
       "image_fallback": "https://v4sbluaw4a7zyg44.public.blob.vercel-storage.com/beacon/common/TB_SHADOWLAND2.png",
       "byline": "The emotional otherworlds of classic cinema.",
       "description": "The emotional otherworlds of classic cinema. Unspooling the ribbon of dreams every Sunday afternoon.",
-      "months": "December 2026 – February 2027",
+      "months": "January 2027 – February 2027",
       "happening": true,
       "venue_label": "The Beacon",
-      "next_date": "2026-12-28",
+      "next_date": "2027-01-03",
       "listed": true
     }
   ]

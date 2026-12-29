@@ -1,134 +1,7 @@
 {
   "source": "majestic_bay",
-  "scraped_at": "2026-12-28T15:22:00-08:00",
+  "scraped_at": "2026-12-29T00:20:03-08:00",
   "screenings": [
-    {
-      "id": "majestic-bay|2026-12-21|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-21",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "10:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37004?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "13:55",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37005?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "17:55",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37006?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "21:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37007?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Lawrence"
-      ],
-      "year": 2026,
-      "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-21|avengers-doomsday",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-21",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "10:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36699?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36695?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36697?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "22:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36875?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-21|dune-part-three",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-21",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "10:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36700?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "14:35",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36696?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:35",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36698?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "22:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36876?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
     {
       "id": "majestic-bay|2026-12-22|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "majestic-bay",
@@ -1645,6 +1518,61 @@
       "url": "https://www.majesticbay.com/"
     },
     {
+      "id": "majestic-bay|2027-01-06|avengers-doomsday",
+      "venue_id": "majestic-bay",
+      "date": "2027-01-06",
+      "title": "Avengers: Doomsday",
+      "showtimes": [
+        {
+          "time": "15:15",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37187?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joe Russo",
+        "Anthony Russo"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
+      "id": "majestic-bay|2027-01-06|dune-part-three",
+      "venue_id": "majestic-bay",
+      "date": "2027-01-06",
+      "title": "Dune: Part Three",
+      "showtimes": [
+        {
+          "time": "15:30",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37189?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "18:40",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/37191?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Denis Villeneuve"
+      ],
+      "year": 2026,
+      "runtime_min": 151,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
+    },
+    {
       "id": "majestic-bay|2027-01-06|club-kid",
       "venue_id": "majestic-bay",
       "date": "2027-01-06",
@@ -1699,10 +1627,10 @@
       "url": "https://www.majesticbay.com/"
     },
     {
-      "id": "majestic-bay|2027-01-07|club-kid",
+      "id": "majestic-bay|2027-01-07|the-debut",
       "venue_id": "majestic-bay",
       "date": "2027-01-07",
-      "title": "Club Kid",
+      "title": "The Debut",
       "showtimes": [
         {
           "time": "15:45",
@@ -1720,10 +1648,10 @@
       "kind": "film",
       "series": null,
       "directors": [
-        "Jordan Firstman"
+        "Jesse Eisenberg"
       ],
       "year": 2026,
-      "runtime_min": 122,
+      "runtime_min": 105,
       "format": "Digital",
       "notes": [],
       "url": "https://www.majesticbay.com/"
