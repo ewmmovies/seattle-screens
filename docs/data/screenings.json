@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T12:47:46-08:00",
+  "generated_at": "2026-12-29T23:55:26-08:00",
   "range": {
     "start": "2026-12-22",
     "end": "2027-01-19"
@@ -1833,301 +1833,6 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/king/"
-    },
-    {
-      "id": "beacon|2026-12-29|the-apartment",
-      "venue_id": "beacon",
-      "date": "2026-12-29",
-      "title": "The Apartment",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-apartment?showtime=A22AADLZCFCXVOAAXQF6P6A2",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Billy Wilder"
-      ],
-      "year": 1960,
-      "runtime_min": 125,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-apartment"
-    },
-    {
-      "id": "beacon|2026-12-29|ordet",
-      "venue_id": "beacon",
-      "date": "2026-12-29",
-      "title": "Ordet",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/ordet?showtime=ADWK37EHWU6PJ6UXXTHEXPOC",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Carl Theodor Dreyer"
-      ],
-      "year": 1955,
-      "runtime_min": 126,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/ordet"
-    },
-    {
-      "id": "majestic-bay|2026-12-29|avengers-doomsday",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-29",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "11:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37067?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37068?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:40",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37069?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-29|dune-part-three",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-29",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "12:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37070?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:30",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37071?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37073?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-29|dr-seuss-how-the-grinch-stole-christmas",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-29",
-      "title": "Dr. Seuss' How The Grinch Stole Christmas",
-      "showtimes": [
-        {
-          "time": "12:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37075?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37074?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37072?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ron Howard"
-      ],
-      "year": 2000,
-      "runtime_min": 104,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "siff-downtown|2026-12-29|dune-part-three",
-      "venue_id": "siff-downtown",
-      "date": "2026-12-29",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "15:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 150,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/dune-part-three"
-    },
-    {
-      "id": "siff-uptown|2026-12-29|all-of-a-sudden",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-29",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "12:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "18:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 196,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
-    {
-      "id": "siff-uptown|2026-12-29|the-debut",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-29",
-      "title": "The Debut",
-      "showtimes": [
-        {
-          "time": "12:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "15:50",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jesse Eisenberg"
-      ],
-      "year": 2026,
-      "runtime_min": null,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/the-debut"
-    },
-    {
-      "id": "siff-uptown|2026-12-29|werwulf",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-29",
-      "title": "Werwulf",
-      "showtimes": [
-        {
-          "time": "12:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "16:35",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Robert Eggers"
-      ],
-      "year": 2026,
-      "runtime_min": 120,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/werwulf"
     },
     {
       "id": "tasveer|2026-12-29|avengers-doomsday",
@@ -5946,60 +5651,6 @@
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
     },
     {
-      "id": "tasveer|2027-01-08|the-debut",
-      "venue_id": "tasveer",
-      "date": "2027-01-08",
-      "title": "The Debut",
-      "showtimes": [
-        {
-          "time": "16:45",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jesse Eisenberg"
-      ],
-      "year": 2026,
-      "runtime_min": 105,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
-    },
-    {
-      "id": "tasveer|2027-01-08|all-of-a-sudden",
-      "venue_id": "tasveer",
-      "date": "2027-01-08",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "18:20",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 197,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
-    },
-    {
       "id": "beacon|2027-01-09|drawn-to-life-the-dawn-of-cartoons",
       "venue_id": "beacon",
       "date": "2027-01-09",
@@ -6328,12 +5979,6 @@
       "title": "The Debut",
       "showtimes": [
         {
-          "time": "16:55",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
           "time": "19:40",
           "ticket_url": null,
           "note": null,
@@ -6350,30 +5995,6 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/the-debut/"
-    },
-    {
-      "id": "tasveer|2027-01-09|all-of-a-sudden",
-      "venue_id": "tasveer",
-      "date": "2027-01-09",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "18:20",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 197,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
     },
     {
       "id": "beacon|2027-01-10|pepe-le-moko",
@@ -7583,6 +7204,28 @@
       "url": "https://thebeacon.film/calendar/movie/bone"
     },
     {
+      "id": "north-bend|2027-01-15|dirty-rotten-scoundrels",
+      "venue_id": "north-bend",
+      "date": "2027-01-15",
+      "title": "Dirty Rotten Scoundrels",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/dirty-rotten-scoundrels-friday-jan-15th-7pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": 1988,
+      "runtime_min": 110,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/dirty-rotten-scoundrels-friday-jan-15th-7pm"
+    },
+    {
       "id": "beacon|2027-01-16|death-to-the-mouse-upa-and-the-hubleys",
       "venue_id": "beacon",
       "date": "2027-01-16",
@@ -7680,6 +7323,28 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/pigsty"
+    },
+    {
+      "id": "north-bend|2027-01-17|metropolis-100th-anniversary",
+      "venue_id": "north-bend",
+      "date": "2027-01-17",
+      "title": "Metropolis 100th Anniversary",
+      "showtimes": [
+        {
+          "time": "15:00",
+          "ticket_url": "https://tix.northbendtheatre.com/event/metropolis-100th-anniversary-sunday-jan-17th-3pm",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [],
+      "year": null,
+      "runtime_min": null,
+      "format": null,
+      "notes": [],
+      "url": "https://tix.northbendtheatre.com/event/metropolis-100th-anniversary-sunday-jan-17th-3pm"
     },
     {
       "id": "siff-downtown|2027-01-17|steel-magnolias",
