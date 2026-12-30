@@ -1,228 +1,10 @@
 {
-  "generated_at": "2026-12-29T23:55:26-08:00",
+  "generated_at": "2026-12-30T12:15:26-08:00",
   "range": {
-    "start": "2026-12-22",
-    "end": "2027-01-19"
+    "start": "2026-12-23",
+    "end": "2027-01-20"
   },
   "screenings": [
-    {
-      "id": "majestic-bay|2026-12-22|the-hunger-games-sunrise-on-the-reaping",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-22",
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "showtimes": [
-        {
-          "time": "17:55",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37010?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "21:45",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/37011?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Francis Lawrence"
-      ],
-      "year": 2026,
-      "runtime_min": 158,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-22|avengers-doomsday",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-22",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "18:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36706?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "22:00",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36879?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "majestic-bay|2026-12-22|dune-part-three",
-      "venue_id": "majestic-bay",
-      "date": "2026-12-22",
-      "title": "Dune: Part Three",
-      "showtimes": [
-        {
-          "time": "18:35",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36703?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "22:15",
-          "ticket_url": "https://ticketing.us.veezi.com/purchase/36880?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Denis Villeneuve"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": "Digital",
-      "notes": [],
-      "url": "https://www.majesticbay.com/"
-    },
-    {
-      "id": "siff-uptown|2026-12-22|all-of-a-sudden",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-22",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 196,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
-    {
-      "id": "tasveer|2026-12-22|minotaur",
-      "venue_id": "tasveer",
-      "date": "2026-12-22",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:10",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        },
-        {
-          "time": "19:10",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrei Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 142,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
-    },
-    {
-      "id": "tasveer|2026-12-22|elsinore",
-      "venue_id": "tasveer",
-      "date": "2026-12-22",
-      "title": "Elsinore",
-      "showtimes": [
-        {
-          "time": "16:35",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Simon Stone"
-      ],
-      "year": 2026,
-      "runtime_min": 111,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/elsinore/"
-    },
-    {
-      "id": "tasveer|2026-12-22|avengers-doomsday",
-      "venue_id": "tasveer",
-      "date": "2026-12-22",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
-    },
-    {
-      "id": "tasveer|2026-12-22|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-22",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
     {
       "id": "majestic-bay|2026-12-23|the-hunger-games-sunrise-on-the-reaping",
       "venue_id": "majestic-bay",
@@ -5669,7 +5451,7 @@
         "Winsor McCay",
         "Dave Fleischer",
         "Mary Ellen Bute",
-        "Alexander Alexeieff"
+        "Claire Parker"
       ],
       "year": 1906,
       "runtime_min": 80,
@@ -6256,36 +6038,6 @@
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
     },
     {
-      "id": "tasveer|2027-01-10|the-debut",
-      "venue_id": "tasveer",
-      "date": "2027-01-10",
-      "title": "The Debut",
-      "showtimes": [
-        {
-          "time": "13:20",
-          "ticket_url": null,
-          "note": "Open captions",
-          "sold_out": false
-        },
-        {
-          "time": "16:20",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jesse Eisenberg"
-      ],
-      "year": 2026,
-      "runtime_min": 105,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
-    },
-    {
       "id": "tasveer|2027-01-10|all-of-a-sudden",
       "venue_id": "tasveer",
       "date": "2027-01-10",
@@ -6531,36 +6283,6 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
-    },
-    {
-      "id": "tasveer|2027-01-11|the-debut",
-      "venue_id": "tasveer",
-      "date": "2027-01-11",
-      "title": "The Debut",
-      "showtimes": [
-        {
-          "time": "16:55",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jesse Eisenberg"
-      ],
-      "year": 2026,
-      "runtime_min": 105,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
     },
     {
       "id": "tasveer|2027-01-11|all-of-a-sudden",
@@ -7489,6 +7211,61 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/privilege"
+    },
+    {
+      "id": "beacon|2027-01-20|fire-walk-without-me",
+      "venue_id": "beacon",
+      "date": "2027-01-20",
+      "title": "Fire Walk Without Me",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": true
+        },
+        {
+          "time": "21:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": true
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "David Lynch",
+        "Corey J. Brewer"
+      ],
+      "year": 2027,
+      "runtime_min": 90,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/fire-walk-without-me"
+    },
+    {
+      "id": "majestic-bay|2027-01-20|the-last-picture-shows-live-q-a-with-filmmaker-rustin-thompson",
+      "venue_id": "majestic-bay",
+      "date": "2027-01-20",
+      "title": "The Last Picture Shows (live Q&A with Filmmaker Rustin Thompson)",
+      "showtimes": [
+        {
+          "time": "19:00",
+          "ticket_url": "https://ticketing.us.veezi.com/purchase/36991?siteToken=Z6qUv91cr0aCDg%2bCM%2bZ7zQ%3d%3d",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Rustin Thompson"
+      ],
+      "year": 2026,
+      "runtime_min": 78,
+      "format": "Digital",
+      "notes": [],
+      "url": "https://www.majesticbay.com/"
     }
   ]
 }

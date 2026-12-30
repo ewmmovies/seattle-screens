@@ -493,13 +493,13 @@
     }
   },
   "https://thebeacon.film/calendar/movie/drawn-to-life-the-dawn-of-cartoons": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Winsor McCay",
         "Dave Fleischer",
         "Mary Ellen Bute",
-        "Alexander Alexeieff"
+        "Claire Parker"
       ],
       "year": 1906,
       "runtime_min": 80
@@ -516,7 +516,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/eggshells": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Tobe Hooper"
@@ -526,7 +526,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/eros-massacre": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Kijū Yoshida"
@@ -536,7 +536,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/gas-s-s-s": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Roger Corman"
@@ -546,7 +546,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/gimme-shelter": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Albert Maysles",
@@ -558,7 +558,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/little-murders": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Alan Arkin"
@@ -568,7 +568,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/only-angels-have-wings": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Howard Hawks"
@@ -578,7 +578,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/pepe-le-moko": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Julien Duvivier"
@@ -588,7 +588,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/spring-in-a-small-town": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Fei Mu"
@@ -598,7 +598,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/taking-off": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Miloš Forman"
@@ -608,7 +608,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/themroc": {
-    "fetched": "2026-12-23",
+    "fetched": "2026-12-30",
     "data": {
       "directors": [
         "Claude Faraldo"
@@ -678,6 +678,17 @@
       ],
       "year": 1967,
       "runtime_min": 103
+    }
+  },
+  "https://thebeacon.film/calendar/movie/fire-walk-without-me": {
+    "fetched": "2026-12-30",
+    "data": {
+      "directors": [
+        "David Lynch",
+        "Corey J. Brewer"
+      ],
+      "year": 2027,
+      "runtime_min": 90
     }
   }
 }

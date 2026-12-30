@@ -1,31 +1,7 @@
 {
   "source": "siff",
-  "scraped_at": "2026-12-29T23:54:40-08:00",
+  "scraped_at": "2026-12-30T12:14:39-08:00",
   "screenings": [
-    {
-      "id": "siff-uptown|2026-12-22|all-of-a-sudden",
-      "venue_id": "siff-uptown",
-      "date": "2026-12-22",
-      "title": "All of a Sudden",
-      "showtimes": [
-        {
-          "time": "19:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Ryusuke Hamaguchi"
-      ],
-      "year": 2026,
-      "runtime_min": 196,
-      "format": null,
-      "notes": [],
-      "url": "https://www.siff.net/cinema/in-theaters/all-of-a-sudden"
-    },
     {
       "id": "siff-downtown|2026-12-27|dune-part-three",
       "venue_id": "siff-downtown",
