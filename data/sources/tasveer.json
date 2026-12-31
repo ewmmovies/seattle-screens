@@ -1,134 +1,7 @@
 {
   "source": "tasveer",
-  "scraped_at": "2026-12-30T23:57:50-08:00",
+  "scraped_at": "2026-12-31T12:32:28-08:00",
   "screenings": [
-    {
-      "id": "tasveer|2026-12-23|club-kid",
-      "venue_id": "tasveer",
-      "date": "2026-12-23",
-      "title": "Club Kid",
-      "showtimes": [
-        {
-          "time": "15:55",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Jordan Firstman"
-      ],
-      "year": 2026,
-      "runtime_min": 122,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/club-kid-2026-usa-english/"
-    },
-    {
-      "id": "tasveer|2026-12-23|avengers-doomsday",
-      "venue_id": "tasveer",
-      "date": "2026-12-23",
-      "title": "Avengers: Doomsday",
-      "showtimes": [
-        {
-          "time": "16:10",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:15",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Joe Russo",
-        "Anthony Russo"
-      ],
-      "year": 2026,
-      "runtime_min": 151,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/avengers-doomsday/"
-    },
-    {
-      "id": "tasveer|2026-12-23|minotaur",
-      "venue_id": "tasveer",
-      "date": "2026-12-23",
-      "title": "Minotaur",
-      "showtimes": [
-        {
-          "time": "16:40",
-          "ticket_url": null,
-          "note": "English subtitles",
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Andrei Zvyagintsev"
-      ],
-      "year": 2026,
-      "runtime_min": 142,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/minotaur-2026/"
-    },
-    {
-      "id": "tasveer|2026-12-23|king",
-      "venue_id": "tasveer",
-      "date": "2026-12-23",
-      "title": "King",
-      "showtimes": [
-        {
-          "time": "18:30",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Siddharth Anand"
-      ],
-      "year": 2026,
-      "runtime_min": 197,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/king/"
-    },
-    {
-      "id": "tasveer|2026-12-23|tutu",
-      "venue_id": "tasveer",
-      "date": "2026-12-23",
-      "title": "Tutu",
-      "showtimes": [
-        {
-          "time": "19:40",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Sam Pollard"
-      ],
-      "year": 2026,
-      "runtime_min": 101,
-      "format": null,
-      "notes": [],
-      "url": "https://filmcenter.tasveer.org/movie/tutu-2026-uk-ireland-english/"
-    },
     {
       "id": "tasveer|2026-12-24|elsinore",
       "venue_id": "tasveer",
@@ -1538,6 +1411,36 @@
       "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
     },
     {
+      "id": "tasveer|2027-01-08|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-08",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
+    },
+    {
       "id": "tasveer|2027-01-08|artificial",
       "venue_id": "tasveer",
       "date": "2027-01-08",
@@ -1566,6 +1469,78 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-08|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-08",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "17:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-08|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-08",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "18:20",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-09|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-09",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:50",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
     },
     {
       "id": "tasveer|2027-01-09|artificial",
@@ -1598,6 +1573,36 @@
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
     },
     {
+      "id": "tasveer|2027-01-09|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-09",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
+    },
+    {
       "id": "tasveer|2027-01-09|the-debut",
       "venue_id": "tasveer",
       "date": "2027-01-09",
@@ -1607,6 +1612,30 @@
           "time": "19:40",
           "ticket_url": null,
           "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-10|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-10",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "12:45",
+          "ticket_url": null,
+          "note": "Open captions",
           "sold_out": false
         }
       ],
@@ -1652,6 +1681,36 @@
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
     },
     {
+      "id": "tasveer|2027-01-10|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-10",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "13:30",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "16:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
+    },
+    {
       "id": "tasveer|2027-01-10|all-of-a-sudden",
       "venue_id": "tasveer",
       "date": "2027-01-10",
@@ -1674,6 +1733,36 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-11|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-11",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
     },
     {
       "id": "tasveer|2027-01-11|artificial",
@@ -1706,6 +1795,30 @@
       "url": "https://filmcenter.tasveer.org/movie/artificial/"
     },
     {
+      "id": "tasveer|2027-01-11|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-11",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
       "id": "tasveer|2027-01-11|all-of-a-sudden",
       "venue_id": "tasveer",
       "date": "2027-01-11",
@@ -1728,6 +1841,330 @@
       "format": null,
       "notes": [],
       "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-12|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-12",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "16:05",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-12|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-12",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-12|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-12",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:40",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
+    },
+    {
+      "id": "tasveer|2027-01-12|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-12",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "20:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-13|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-13",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "16:00",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-13|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-13",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-13|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-13",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
+    },
+    {
+      "id": "tasveer|2027-01-13|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-13",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "19:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
+    },
+    {
+      "id": "tasveer|2027-01-14|all-of-a-sudden",
+      "venue_id": "tasveer",
+      "date": "2027-01-14",
+      "title": "All of a Sudden",
+      "showtimes": [
+        {
+          "time": "15:55",
+          "ticket_url": null,
+          "note": "English subtitles",
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Ryusuke Hamaguchi"
+      ],
+      "year": 2026,
+      "runtime_min": 197,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/all-of-a-sudden/"
+    },
+    {
+      "id": "tasveer|2027-01-14|artificial",
+      "venue_id": "tasveer",
+      "date": "2027-01-14",
+      "title": "Artificial",
+      "showtimes": [
+        {
+          "time": "16:35",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:20",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Luca Guadagnino"
+      ],
+      "year": 2027,
+      "runtime_min": 140,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/artificial/"
+    },
+    {
+      "id": "tasveer|2027-01-14|tender-loving-care",
+      "venue_id": "tasveer",
+      "date": "2027-01-14",
+      "title": "Tender Loving Care",
+      "showtimes": [
+        {
+          "time": "17:00",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        },
+        {
+          "time": "19:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Mike Leigh"
+      ],
+      "year": 2026,
+      "runtime_min": 108,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/tender-loving-care/"
+    },
+    {
+      "id": "tasveer|2027-01-14|the-debut",
+      "venue_id": "tasveer",
+      "date": "2027-01-14",
+      "title": "The Debut",
+      "showtimes": [
+        {
+          "time": "19:50",
+          "ticket_url": null,
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Jesse Eisenberg"
+      ],
+      "year": 2026,
+      "runtime_min": 105,
+      "format": null,
+      "notes": [],
+      "url": "https://filmcenter.tasveer.org/movie/the-debut/"
     }
   ]
 }

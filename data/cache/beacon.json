@@ -221,7 +221,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/blindfold": {
-    "fetched": "2026-12-24",
+    "fetched": "2026-12-31",
     "data": {
       "directors": [
         "????"
@@ -699,6 +699,17 @@
       ],
       "year": 1986,
       "runtime_min": 82
+    }
+  },
+  "https://thebeacon.film/calendar/movie/a-night-with-joanna-priestley-and-bill-plympton": {
+    "fetched": "2026-12-31",
+    "data": {
+      "directors": [
+        "Joanna Priestley",
+        "Bill Plympton"
+      ],
+      "year": 2027,
+      "runtime_min": 100
     }
   }
 }

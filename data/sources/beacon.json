@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-30T23:57:26-08:00",
+  "scraped_at": "2026-12-31T12:32:02-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-27|11-x-14",
@@ -936,6 +936,55 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/fire-walk-without-me"
+    },
+    {
+      "id": "beacon|2027-01-21|privilege",
+      "venue_id": "beacon",
+      "date": "2027-01-21",
+      "title": "Privilege",
+      "showtimes": [
+        {
+          "time": "16:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/privilege?showtime=B4QIQLESYOZBT5XALHIZUE7Z",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Peter Watkins"
+      ],
+      "year": 1967,
+      "runtime_min": 103,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/privilege"
+    },
+    {
+      "id": "beacon|2027-01-21|a-night-with-joanna-priestley-and-bill-plympton",
+      "venue_id": "beacon",
+      "date": "2027-01-21",
+      "title": "A Night with Joanna Priestley and Bill Plympton",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/a-night-with-joanna-priestley-and-bill-plympton?showtime=T5JEPNUBZGYU6CRTZB45NX2U",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Joanna Priestley",
+        "Bill Plympton"
+      ],
+      "year": 2027,
+      "runtime_min": 100,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/a-night-with-joanna-priestley-and-bill-plympton"
     }
   ]
 }
