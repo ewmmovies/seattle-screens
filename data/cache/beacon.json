@@ -690,5 +690,15 @@
       "year": 2027,
       "runtime_min": 90
     }
+  },
+  "https://thebeacon.film/calendar/movie/athens-ga-inside-out": {
+    "fetched": "2026-12-30",
+    "data": {
+      "directors": [
+        "Tony Gayton"
+      ],
+      "year": 1986,
+      "runtime_min": 82
+    }
   }
 }

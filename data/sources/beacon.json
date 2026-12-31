@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-30T12:14:24-08:00",
+  "scraped_at": "2026-12-30T23:57:26-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-27|11-x-14",
@@ -49,54 +49,6 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/the-palm-beach-story"
-    },
-    {
-      "id": "beacon|2026-12-30|ordet",
-      "venue_id": "beacon",
-      "date": "2026-12-30",
-      "title": "Ordet",
-      "showtimes": [
-        {
-          "time": "16:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/ordet?showtime=M7PNQPORMN5HMRV5HE2HPYY2",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Carl Theodor Dreyer"
-      ],
-      "year": 1955,
-      "runtime_min": 126,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/ordet"
-    },
-    {
-      "id": "beacon|2026-12-30|the-apartment",
-      "venue_id": "beacon",
-      "date": "2026-12-30",
-      "title": "The Apartment",
-      "showtimes": [
-        {
-          "time": "19:30",
-          "ticket_url": "https://thebeacon.film/calendar/movie/the-apartment?showtime=HX5DXKXWPGCSUUQQN5FRPDPP",
-          "note": null,
-          "sold_out": false
-        }
-      ],
-      "kind": "film",
-      "series": null,
-      "directors": [
-        "Billy Wilder"
-      ],
-      "year": 1960,
-      "runtime_min": 125,
-      "format": null,
-      "notes": [],
-      "url": "https://thebeacon.film/calendar/movie/the-apartment"
     },
     {
       "id": "beacon|2026-12-31|ordet",
@@ -542,6 +494,30 @@
       "url": "https://thebeacon.film/calendar/movie/pepe-le-moko"
     },
     {
+      "id": "beacon|2027-01-11|athens-ga-inside-out",
+      "venue_id": "beacon",
+      "date": "2027-01-11",
+      "title": "Athens, Ga - Inside/out",
+      "showtimes": [
+        {
+          "time": "19:30",
+          "ticket_url": "https://thebeacon.film/calendar/movie/athens-ga-inside-out?showtime=BBPKUHKLUGOQ7TX4M6LSQXAU",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Tony Gayton"
+      ],
+      "year": 1986,
+      "runtime_min": 82,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/athens-ga-inside-out"
+    },
+    {
       "id": "beacon|2027-01-12|themroc",
       "venue_id": "beacon",
       "date": "2027-01-12",
@@ -761,6 +737,30 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/a-clockwork-orange"
+    },
+    {
+      "id": "beacon|2027-01-16|athens-ga-inside-out",
+      "venue_id": "beacon",
+      "date": "2027-01-16",
+      "title": "Athens, Ga - Inside/out",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/athens-ga-inside-out?showtime=BD2N5AJL7OK2SBZXQQPAJIDV",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Tony Gayton"
+      ],
+      "year": 1986,
+      "runtime_min": 82,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/athens-ga-inside-out"
     },
     {
       "id": "beacon|2027-01-17|safe-in-hell",
