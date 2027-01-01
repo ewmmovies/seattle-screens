@@ -1,6 +1,6 @@
 {
   "source": "beacon",
-  "scraped_at": "2026-12-31T12:32:02-08:00",
+  "scraped_at": "2027-01-01T00:17:47-08:00",
   "screenings": [
     {
       "id": "beacon|2026-12-27|11-x-14",
@@ -985,6 +985,30 @@
       "format": null,
       "notes": [],
       "url": "https://thebeacon.film/calendar/movie/a-night-with-joanna-priestley-and-bill-plympton"
+    },
+    {
+      "id": "beacon|2027-01-22|beyond-the-valley-of-the-dolls",
+      "venue_id": "beacon",
+      "date": "2027-01-22",
+      "title": "Beyond the Valley of the Dolls",
+      "showtimes": [
+        {
+          "time": "22:00",
+          "ticket_url": "https://thebeacon.film/calendar/movie/beyond-the-valley-of-the-dolls?showtime=IWFHF6HCYKQXKVCFROYFHRIW",
+          "note": null,
+          "sold_out": false
+        }
+      ],
+      "kind": "film",
+      "series": null,
+      "directors": [
+        "Russ Meyer"
+      ],
+      "year": 1970,
+      "runtime_min": 109,
+      "format": null,
+      "notes": [],
+      "url": "https://thebeacon.film/calendar/movie/beyond-the-valley-of-the-dolls"
     }
   ]
 }

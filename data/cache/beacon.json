@@ -618,7 +618,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/a-clockwork-orange": {
-    "fetched": "2026-12-25",
+    "fetched": "2027-01-01",
     "data": {
       "directors": [
         "Stanley Kubrick"
@@ -628,7 +628,7 @@
     }
   },
   "https://thebeacon.film/calendar/movie/bone": {
-    "fetched": "2026-12-25",
+    "fetched": "2027-01-01",
     "data": {
       "directors": [
         "Larry Cohen"
@@ -710,6 +710,16 @@
       ],
       "year": 2027,
       "runtime_min": 100
+    }
+  },
+  "https://thebeacon.film/calendar/movie/beyond-the-valley-of-the-dolls": {
+    "fetched": "2027-01-01",
+    "data": {
+      "directors": [
+        "Russ Meyer"
+      ],
+      "year": 1970,
+      "runtime_min": 109
     }
   }
 }
