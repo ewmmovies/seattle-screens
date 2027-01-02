@@ -1,6 +1,6 @@
 {
   "source": "tasveer",
-  "scraped_at": "2027-01-01T12:52:38-08:00",
+  "scraped_at": "2027-01-01T23:44:56-08:00",
   "screenings": [
     {
       "id": "tasveer|2026-12-25|avengers-doomsday",
@@ -1795,12 +1795,6 @@
       "showtimes": [
         {
           "time": "17:00",
-          "ticket_url": null,
-          "note": null,
-          "sold_out": false
-        },
-        {
-          "time": "19:40",
           "ticket_url": null,
           "note": null,
           "sold_out": false

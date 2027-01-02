@@ -520,5 +520,14 @@
       "year": null,
       "runtime_min": null
     }
+  },
+  "https://tix.northbendtheatre.com/event/the-blues-brothers-wednesday-jan-13th-7pm28": {
+    "fetched": "2027-01-01",
+    "data": {
+      "date": "2027-01-13",
+      "time": "19:00",
+      "year": 1980,
+      "runtime_min": 151
+    }
   }
 }
